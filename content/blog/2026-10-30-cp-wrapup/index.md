@@ -145,6 +145,20 @@ Presentó RAMEN en [LatinR](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) y 
 - **Mauro** presentó una [charla regular sobre el paquete en LatinR 2025](https://youtu.be/Z1Xzm48juT4?si=hC0KLSz4pwrcd6IL) y un póster sobre la arquitectura de su paquete en [useR! 2026](https://user2026.r-project.org), en Varsovia.
 
 
+<div class="row">
+<div class="col-md-6">
+
+{{< figure src="valentina_talk.png" alt="Valentina parada dando su charla con la proyeccion de sus slides en un monitor a su lado" >}}
+
+</div>
+
+<div class="col-md-6">
+
+{{< figure src="posit_conf.jpg" alt="Participantes del programa de rOpenSci presentes en Posit::Conf">}}
+
+</div>
+</div>
+
 ## Actividades más allá del programa
 
 Uno de los objetivos del programa es ser un puente a nuevas oportunidades, no solo para las personas que participan del programa directamente, si no para rOpenSci en general. **Diana** ha tomado su rol de embajadora y campeona con mucho entusiasmo: participó como revisora del paquete [ibger](https://github.com/ropensci/software-review/issues/787), que da acceso a datos censales de Brasil y ahora es parte del equipo de revisores que realiza [el piloto de revision grupal](https://github.com/ropensci/software-review/issues/796). También ha colaborado y participado activamente de [LatinR 2025 brindando el taller](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy) [_Automatización de workflows en R y Python con targets y snakemake_](https://github.com/ddiannae/latinr-targets)  en castellano, ha participado de los [minihackathons y traslathons](https://ropensci.org/blog/2025/01/24/coworking-hackathons/) de rOpenSci y en [LatinR 2026](https://latinr.org/cronograma/hackear/) donde contribuyó a diversos paquetes. Finalmente ofreció horas de oficina para la cohorte 2026-2027 del programa de campeon(a|e)s. 
