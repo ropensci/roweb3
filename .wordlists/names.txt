@@ -26,14 +26,17 @@ Andreas
 Andy
 Antal
 antanym
+Antioquia
 antiword
 aorsf
 April
 Araya-Salas
 Archer
 Arcos
+Ardila
 Aria
 arkdb
+Armin
 Arnold
 aRxiv
 assertr
@@ -49,9 +52,11 @@ B.
 babeldown
 babelquarto
 babette
+Bacher
 Baio
 Baker
 Balamuta
+Balasubramaniam
 Baliga
 Baranek
 baRcodeR
@@ -82,6 +87,7 @@ Bocinsky
 Boettiger
 Bojanowski
 bold
+Böllenrücher
 Bosch-Matas
 bowerbird
 Bradford
@@ -101,8 +107,10 @@ Byron
 c14bazAAR
 c3dr
 Camara
+Campitelli
 camsRad
 canaper
+Cañizares
 Carl
 Carlos
 Carolina
@@ -160,6 +168,7 @@ daiquiri
 Dallas
 DAndrea
 Daniel
+Daniela
 dataaimsr
 datapack
 DataPackageR
@@ -185,6 +194,7 @@ dittodb
 DoOR.data
 DoOR.functions
 Dorothea
+Dragoș
 drake
 Drost
 Dubois
@@ -193,16 +203,20 @@ Durga
 dwctaxon
 Dylan
 dynamite
+Ebrahimi
 EDIutils
 eDNAjoint
 Edward
 eia
+Elham
 Eli
 Elin
+Elio
 Emilio
 EML
 emld
 emodnet.wfs
+Emrah
 EndoMineR
 epair
 eph
@@ -213,6 +227,7 @@ Erika
 Eryk
 essurvey
 Estefania
+Etienne
 Eunseop
 europepmc
 Evan
@@ -220,6 +235,7 @@ Evelia
 excluder
 exoplanets
 ezknitr
+Fairhurst
 Farach
 fastMatMR
 FedData
@@ -236,6 +252,7 @@ Florian
 fluidsynth
 Forbes
 forcis
+Formoso
 FOSS
 Foster
 Francois
@@ -270,6 +287,7 @@ gitignore
 gittargets
 Gladys
 GLMMcosinor
+Gómez
 Gonzalez-Akre
 Goodman
 goodpractice
@@ -281,6 +299,7 @@ gpg
 Graham
 grainchanger
 graphql
+Grünfeld
 Gruson
 GSODR
 gtexr
@@ -292,18 +311,22 @@ gutenbergr
 H.
 hackathon
 hackathons
+Hadley
 Hajk-Georg
 handlr
 Haneca
 Hannah
 Hanss
+Harrap
 hdcuremodels
 hddtools
 He
+Heiss
 Hellwig
 helminthR
 Hennicke
 Henry
+Herrera
 Hernangómez
 Herold
 Herrera
@@ -314,6 +337,8 @@ Hocking
 Hoey
 Hoff
 Hogervorst
+Hollister
+Hornik
 Hug
 Hughes
 Hugo
@@ -339,6 +364,7 @@ Jason
 Jeffrey
 jenkins
 Jeroen
+Jesica
 Jesús
 Jingning
 Joan
@@ -387,6 +413,7 @@ LaZerte
 Le
 LeBauer
 Leonawicz
+Lepore
 Li
 lightr
 Lim
@@ -427,6 +454,7 @@ Massicotte
 Massimo
 Mathew
 Matthew
+Mattia
 mauricer
 Mauricio
 Maxwell
@@ -437,6 +465,7 @@ McCall
 McLean
 mctq
 Mecum
+Medellín
 medrxivr
 melt
 Mendelssohn
@@ -451,6 +480,7 @@ Mohammed
 Morgan
 Moritz
 Moroz
+Mowinckel
 mregions2
 MtreeRing
 Münch
@@ -458,6 +488,7 @@ Munoz
 N.
 naijR
 Najko
+Nantz
 nasapower
 Nathan
 natserv
@@ -512,16 +543,19 @@ Parker
 Parsons
 partialling.out
 parzer
+Pascale
 patentsview
 pathviewr
 Paul
 Pavez
+Payton
 pdftools
 Pearse
 Pérez
 Perlin
 Peter
 PFW
+Philipp
 Philippe
 phonfieldwork
 phruta
@@ -558,6 +592,7 @@ qualR
 qualtRics
 Quan
 quartificate
+Quiroga
 R
 R.
 Rachael
@@ -568,6 +603,7 @@ ramlegacy
 Ranghetti
 rangr
 Ranzolin
+Rauschenberger
 Raymond
 rb3
 rcites
@@ -607,6 +643,7 @@ Richèl
 riem
 rinat
 ritis
+Riva
 rix
 rixpress
 rmangal
@@ -652,6 +689,7 @@ ruODK
 rvertnet
 Ryan
 rzmq
+Saderi
 Sagouis
 Saibene
 Salix
@@ -675,6 +713,7 @@ Sebastian
 Selby
 Senyondo
 Sepulveda
+Shandiya
 Shaun
 Shi
 Shixiang
@@ -723,6 +762,7 @@ tabulapdf
 tacmagic
 Tad
 Tamás
+Tanaka
 tarchetypes
 targets
 taxa
@@ -806,6 +846,8 @@ weathercan
 weatherOz
 webchem
 webmockr
+Wegmueller
+Wickham
 Widgren
 Wiernik
 wikitaxa
@@ -820,12 +862,14 @@ worrms
 Wright
 writexl
 xslt
+Yani
 Yanina
 Yaoxiang
 yfR
 Yu
 Zachary
 Zeki
+Zhang
 Zhian
 Zhiang
 Ziebert
