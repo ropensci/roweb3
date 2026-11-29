@@ -51,6 +51,8 @@ El trabajo tiene dos repositorios: uno de preparación, con un pipeline document
 Su mentora fue [Carolina Pradier](/author/carolina-pradier/) de Argentina.
 El proyecto dio origen a dos artículos, uno sobre un flujo de trabajo para evaluar las limitaciones de los modelos de procesamiento de lenguaje natural en corpus subrepresentados, y otro sobre el pipeline de limpieza y creación del paquete.
 
+
+
 - **Valentina Clavijo**, de Colombia, estudiante de doctorado en el Politécnico de Milán (Italia), creó el paquete [HazardMaps](https://github.com/Valentina9619/HazardMaps), para el modelado de dependencia espacial y la generación de pseudoescenarios de desastres naturales que afectan a infraestructuras críticas como las redes de energía, transporte, agua e hidrocarburos.
 El paquete ofrece un flujo unificado que va desde la recolección y preparación de los datos, pasando por el ajuste de distribuciones marginales y la selección de modelos de correlación espacial, hasta la generación de escenarios con cópulas o campos estocásticos.
 Funciona con distintos tipos de grillas, como las rectangulares y las rotadas.
@@ -86,6 +88,20 @@ Su mentor fue [Ronny Hernandez Mora](/author/ronny-hernandez-mora/) de Costa Ric
 La sumisión también fue [un ejemplo de cómo declarar el uso de IA generativa en el desarrollo](https://github.com/ropensci/software-review/issues/752#issuecomment-3938097125), un punto que hoy tiene una sección específica en el proceso de revision.
 Además, rOpenSci planea probar con su paquete un formato de revisión grupal: varias personas harán un trabajo previo y luego se reunirán durante una hora y media para una revisión técnica en conjunto.
 
+
+<div class="row">
+<div class="col-md-6">
+
+{{< figure src="Erik_LatinR.png" alt="Erick presentando RAMEN en LatinR" caption="Erick presentando RAMEN en LatinR" >}}
+
+</div>
+
+<div class="col-md-6">
+
+{{< figure src="poster_metasurvey.png" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
+
+</div>
+</div>
 - **Ana Carolina Moreno** de Brasil, participa del programa para formarse como revisora. Su proyecto incluye realizar todo el proceso de revision de un paquete de R en portugués y en grupo. Para ello, Ana estuvo trabajando con desarrolladores de paquetes de Brasil para elegir un paquete que pueda ser usando en el piloto en portugués. Participantes del programa de cohortes anteriores van a participar en esta iniciativa y documentar ambas experiencias para incorporar lo aprendido en los procesos y guias de rOpenSci. 
 
 - **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable.  
@@ -108,7 +124,7 @@ Presentó RAMEN en [LatinR](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) y 
 
 ## Actividades más allá del programa
 
-Uno de los objetivos del programa es ser un puente a nuevas oportunidades, no solo para las personas que participan del programa directamente, si no para rOpenSci en general. **Diana** ha tomado su rol de embajadora y campeona con mucho entusiasmo: participó como revisora del paquete [ibger](https://github.com/ropensci/software-review/issues/787), que da acceso a datos censales de Brasil y ahora es parte del equipo de revisores que realiza [el piloto de revision grupal](https://github.com/ropensci/software-review/issues/796). También ha colaborado y participado activamente de [LatinR 2025]() brindando el taller _Automatización de workflows en R y Python con [targets](https://books.ropensci.org/targets/) y snakemake_  en castellano, ha participado de los [minihackathons y traslathons](https://ropensci.org/blog/2025/01/24/coworking-hackathons/) de rOpenSci y en [LatinR 2026](https://latinr.org/cronograma/hackear/) donde contribuyó a diversos paquetes. Finalmente ofreció horas de oficina para la cohorte 2026-2027 del programa de campeon(a|e)s. 
+Uno de los objetivos del programa es ser un puente a nuevas oportunidades, no solo para las personas que participan del programa directamente, si no para rOpenSci en general. **Diana** ha tomado su rol de embajadora y campeona con mucho entusiasmo: participó como revisora del paquete [ibger](https://github.com/ropensci/software-review/issues/787), que da acceso a datos censales de Brasil y ahora es parte del equipo de revisores que realiza [el piloto de revision grupal](https://github.com/ropensci/software-review/issues/796). También ha colaborado y participado activamente de [LatinR 2025 brindando el taller](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy) [_Automatización de workflows en R y Python con targets y snakemake_](https://github.com/ddiannae/latinr-targets)  en castellano, ha participado de los [minihackathons y traslathons](https://ropensci.org/blog/2025/01/24/coworking-hackathons/) de rOpenSci y en [LatinR 2026](https://latinr.org/cronograma/hackear/) donde contribuyó a diversos paquetes. Finalmente ofreció horas de oficina para la cohorte 2026-2027 del programa de campeon(a|e)s. 
 
 **Erik**, **Monika** y **Gudalupe** se sumaron como [mentoras y mentores de la cohorte 2026-2027 del programa](https://ropensci.org/blog/2026/05/06/mentors-2026/)
 
