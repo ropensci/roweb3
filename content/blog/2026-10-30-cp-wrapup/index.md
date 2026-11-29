@@ -121,13 +121,10 @@ Además, rOpenSci planea probar con su paquete un formato de revisión grupal: v
 
 - **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable.  
 
-<div class="row">
-<div class="col-md-6">
 
-{{< figure src="poster_metasurvey.png" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
 
-</div>
-</div>
+{{< figure src="poster_metasurvey.png" class="center" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
+
 
 ## Actividades de difusión
 
