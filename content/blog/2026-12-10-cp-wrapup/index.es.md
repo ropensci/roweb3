@@ -3,7 +3,7 @@ title: "Tercera cohorte del Programa de Campeones de rOpenSci: resumen de proyec
 author:
   - Yanina Bellini Saibene
 editor:
-date: 2026-10-30
+date: 2026-11-10
 slug: champions-program-projects-cohort3
 description: Un resumen de los proyectos, logros y actividades de difusión de la tercera cohorte de Campeonas y Campeones de rOpenSci.
 tags:

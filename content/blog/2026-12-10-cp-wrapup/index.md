@@ -3,7 +3,7 @@ title: 'Third Cohort of the rOpenSci Champions Program: Project Summary'
 author:
 - Yanina Bellini Saibene
 editor: ~
-date: '2026-10-30'
+date: '2026-12-10'
 slug: champions-program-projects-cohort3
 description: A summary of the projects, achievements, and outreach activities of the
   third cohort of rOpenSci Champions.
