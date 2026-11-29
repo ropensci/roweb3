@@ -117,23 +117,17 @@ Su mentor fue [Ronny Hernandez Mora](/author/ronny-hernandez-mora/) de Costa Ric
 La sumisión también fue [un ejemplo de cómo declarar el uso de IA generativa en el desarrollo](https://github.com/ropensci/software-review/issues/752#issuecomment-3938097125), un punto que hoy tiene una sección específica en el proceso de revision.
 Además, rOpenSci planea probar con su paquete un formato de revisión grupal: varias personas harán un trabajo previo y luego se reunirán durante una hora y media para una revisión técnica en conjunto.
 
+- **Ana Carolina Moreno** de Brasil, participa del programa para formarse como revisora. Su proyecto incluye realizar todo el proceso de revision de un paquete de R en portugués y en grupo. Para ello, Ana estuvo trabajando con desarrolladores de paquetes de Brasil para elegir un paquete que pueda ser usando en el piloto en portugués. Participantes del programa de cohortes anteriores van a participar en esta iniciativa y documentar ambas experiencias para incorporar lo aprendido en los procesos y guias de rOpenSci. 
+
+- **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable.  
 
 <div class="row">
-<div class="col-md-6">
-
-{{< figure src="Erik_LatinR.png" alt="Erick presentando RAMEN en LatinR" caption="Erick presentando RAMEN en LatinR" >}}
-
-</div>
-
 <div class="col-md-6">
 
 {{< figure src="poster_metasurvey.png" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
 
 </div>
 </div>
-- **Ana Carolina Moreno** de Brasil, participa del programa para formarse como revisora. Su proyecto incluye realizar todo el proceso de revision de un paquete de R en portugués y en grupo. Para ello, Ana estuvo trabajando con desarrolladores de paquetes de Brasil para elegir un paquete que pueda ser usando en el piloto en portugués. Participantes del programa de cohortes anteriores van a participar en esta iniciativa y documentar ambas experiencias para incorporar lo aprendido en los procesos y guias de rOpenSci. 
-
-- **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable.  
 
 ## Actividades de difusión
 
