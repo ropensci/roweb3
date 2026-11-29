@@ -103,7 +103,7 @@ Después de la aprobación de la revision de rOpenSci, Erick sometió RAMEN a Bi
 
 <div class="col-md-6">
 
-{{< figure src="" alt="" >}}
+{{< figure src="Diana_LatinR.png" alt="Diana dando su curso sobre targets en LatinR" caption="Diana dando su curso sobre targets en LatinR">}}
 
 </div>
 </div>
