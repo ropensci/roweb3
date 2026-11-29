@@ -123,7 +123,7 @@ Además, rOpenSci planea probar con su paquete un formato de revisión grupal: v
 
 
 
-{{< figure src="poster_metasurvey.png" class="center" with=500 alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
+{{< figure src="poster_metasurvey.png" class="center" width="300" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
 
 
 ## Actividades de difusión
