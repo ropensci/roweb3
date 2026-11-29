@@ -52,12 +52,26 @@ Su mentora fue [Carolina Pradier](/author/carolina-pradier/) de Argentina.
 El proyecto dio origen a dos artículos, uno sobre un flujo de trabajo para evaluar las limitaciones de los modelos de procesamiento de lenguaje natural en corpus subrepresentados, y otro sobre el pipeline de limpieza y creación del paquete.
 
 
-
 - **Valentina Clavijo**, de Colombia, estudiante de doctorado en el Politécnico de Milán (Italia), creó el paquete [HazardMaps](https://github.com/Valentina9619/HazardMaps), para el modelado de dependencia espacial y la generación de pseudoescenarios de desastres naturales que afectan a infraestructuras críticas como las redes de energía, transporte, agua e hidrocarburos.
 El paquete ofrece un flujo unificado que va desde la recolección y preparación de los datos, pasando por el ajuste de distribuciones marginales y la selección de modelos de correlación espacial, hasta la generación de escenarios con cópulas o campos estocásticos.
 Funciona con distintos tipos de grillas, como las rectangulares y las rotadas.
 Su mentor fue [Pablo Tiscornia](/author/pablo-tiscornia/) de Argentina.
 El [paquete está abierto en GitHub](https://github.com/Valentina9619/HazardMaps), tiene un [sitio web con documentación](https://valentina9619.github.io/HazardMaps/) y una viñeta de siete pasos, y ya inició [el proceso de revisión por pares de rOpenSci](https://github.com/ropensci/software-review/issues/814).
+
+<div class="row">
+<div class="col-md-6">
+
+{{< figure src="cohort_meeting.png" alt="Reunión de Zoom con los participantes de esta cohorte" caption="Reunión de Zoom con los participantes de esta cohorte">}}
+
+</div>
+
+<div class="col-md-6">
+
+{{< figure src="second_cohort_meeting.png" alt="Reunión de Zoom con los participantes de esta cohorte" caption="Reunión de Zoom con los participantes de esta cohorte">}}
+
+</div>
+</div>
+
 
 - **Mónica Ávila**, de Bolivia, viviendo en Suiza, creó el paquete SelectRE4 como parte de su posdoctorado.
 El paquete ayuda a elegir la estructura de efectos aleatorios en modelos mixtos con diseños cruzados (por ejemplo, participantes e ítems en experimentos de psicología o psicolingüística), usando el criterio de información de Akaike condicional.
@@ -79,6 +93,21 @@ La revisión se extendió de enero a agosto de 2026, con [Mauro Lepore como edit
 Su mentora fue [Pao Corrales](/author/pao-corrales/), de Argentina.
 Como resultado, el paquete incorporó muchos más tests, programación defensiva, funciones internas, mejor documentación, menos dependencias y checks de integración continua en varios sistemas operativos.
 Después de la aprobación de la revision de rOpenSci, Erick sometió RAMEN a Bioconductor, donde el proceso se vio beneficiado por la revision ya realizada.
+
+<div class="row">
+<div class="col-md-6">
+
+{{< figure src="Erik_LatinR.png" alt="Erick presentando RAMEN en LatinR" caption="Erick presentando RAMEN en LatinR" >}}
+
+</div>
+
+<div class="col-md-6">
+
+{{< figure src="" alt="" >}}
+
+</div>
+</div>
+
 
 - **Mauro Loprete**, de Uruguay, licenciado en Estadística por la Universidad de la República, sometió a revisión su paquete MetaSurvey, desarrollado en su trabajo final de grado.
 El paquete es un motor para procesar datos de encuestas por muestreo, que registra cada paso de transformación junto con el diseño muestral y permite exportar el procedimiento como "recetas" reutilizables.
