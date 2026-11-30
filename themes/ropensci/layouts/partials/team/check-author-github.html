@@ -1,0 +1,27 @@
+{{- /*
+  Fails the build for a person in a data/team file who has an author file (same
+  name or same GitHub handle) whose GitHub handle differs from theirs, or who has
+  no GitHub handle in the data file: author pages find people by GitHub handle
+  (partials/team/author-roles.html), so such an author page would miss their role.
+  Context: a dict with "people" (entries of a data/team file), "role" (what they
+  are, e.g. "Editor", for the message) and "dataFile" (e.g. "data/team/team.json").
+  Call it with partialCached, with a variant per data file, so that it runs once
+  per build.
+*/ -}}
+{{- $role := .role -}}
+{{- $dataFile := .dataFile -}}
+{{- $authorPages := slice -}}
+{{- range $languageSite := hugo.Sites -}}
+  {{- $authorPages = $authorPages | append (where $languageSite.Pages "Section" "author") -}}
+{{- end -}}
+{{- range $person := .people -}}
+  {{- $personGithub := lower ($person.github | default "") -}}
+  {{- range $authorPage := $authorPages -}}
+    {{- $authorGithub := lower ($authorPage.Params.github | default "") -}}
+    {{- $sameName := eq $authorPage.Params.name $person.name -}}
+    {{- $sameGithub := and $personGithub (eq $authorGithub $personGithub) -}}
+    {{- if and (or $sameName $sameGithub) (or (not $personGithub) (ne $authorGithub $personGithub)) -}}
+      {{- errorf `%s %q has GitHub handle %q in %s but %q in their author file content/%s: use the same handle in both (add a "github" entry to %s if it is missing), so that their author page shows their role.` $role $person.name ($person.github | default "") $dataFile ($authorPage.Params.github | default "") $authorPage.File.Path $dataFile -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

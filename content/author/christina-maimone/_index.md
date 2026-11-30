@@ -1,6 +1,6 @@
 ---
 name: Christina Maimone
 link: 
-bio: Northwestern University - rOpenSci Mentor
+bio: Northwestern University
 github: cmaimone
 ---

@@ -12,3 +12,9 @@
 
 [now]
   other = 'atualmente'
+
+[Champion-of-champions-program]
+  other = 'Campeã(o) da rOpenSci'
+
+[Mentor-of-champions-program]
+  other = 'Mentor(a) no Programa de Campeãs e Campeões da rOpenSci'

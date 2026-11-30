@@ -1,5 +1,5 @@
 ---
 name: Zebulun Arendsee
-bio: Regeneron Pharmaceuticals. rOpenSci mentor.
+bio: Regeneron Pharmaceuticals.
 github: arendsee
 ---

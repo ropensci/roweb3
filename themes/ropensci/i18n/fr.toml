@@ -111,3 +111,9 @@
 
 [now]
   other = "aujourd'hui"
+
+[Champion-of-champions-program]
+  other = 'Champion·ne rOpenSci'
+
+[Mentor-of-champions-program]
+  other = 'Mentor·e du programme Champions de rOpenSci'

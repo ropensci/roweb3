@@ -1,7 +1,7 @@
 ---
 name: Monika Avila Marquez
 link: https://www.monikaavila.com
-bio: Doctora en Econometría, Postdoc en Estadística en la Universidad de Ginebra, Campeona rOpenSci 2025
+bio: Doctora en Econometría, Postdoc en Estadística en la Universidad de Ginebra
 github: monikavila
 linkedin: monika-avila-márquez
 orcid: 0009-0004-7720-6135
