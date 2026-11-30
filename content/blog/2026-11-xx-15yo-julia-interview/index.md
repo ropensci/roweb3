@@ -1,11 +1,11 @@
 ---
-slug: ""
+slug: "15yo-julia-silge"
 title: ""
 author:
   - Yanina Bellini Saibene
 interviewee:
-    - Athanasia Mo Mowinckel
-date: 2026-11-xx
+  - Julia Silge
+date: 2026-12-03
 tags:
 - community
 - Software Peer Review
@@ -16,7 +16,7 @@ tags:
 preface: This post is part of our 15th anniversary celebration series, in which community members share their stories with rOpenSci.
 description: " "
 params:
-  doi: 
+  doi: 10.59350/trk6a-vnv27
 ---
 
 Julia has been part of the rOpenSci community since the 2016 unconference, where the tidytext package started\! (You can read more about that story in [Julia’s .rprofile interview in 2018](https://ropensci.org/blog/2018/06/08/rprofile-julia-silge/)) and over the years has reviewed, developed, and maintained packages within the rOpenSci ecosystem. For this post, we’re focusing specifically on that side of her story: her role as a package author and maintainer under the rOpenSci umbrella.
