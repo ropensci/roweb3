@@ -642,6 +642,9 @@
 
 # Volunteer confirmation email (partials/volunteer/confirmation-email.html), plain text
 
+[Volunteer-form-confirmation-subject]
+  other = 'Tu respuesta al formulario de voluntariado de rOpenSci'
+
 [Volunteer-form-confirmation-greeting]
   other = 'Hola, {name}:'
 

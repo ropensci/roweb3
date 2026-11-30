@@ -2,8 +2,9 @@
   The volunteer form, posted to Formspree, which passes submissions on to Airtable.
   Labels are translated (i18n keys "Volunteer-form-*" and "Volunteer-option-*"), but field names and values
   are the Airtable columns and choices, in English; the hidden "language" field says which page was used.
-  The hidden "confirmation-email" field holds the email Airtable sends to the volunteer, in the page language,
-  written by the script below on submission (texts from partials/volunteer/confirmation-email.html).
+  The hidden "confirmation-email-subject" and "confirmation-email" fields hold the subject and text of the email
+  Airtable sends to the volunteer, in the page language; the text is written by the script below on submission
+  (texts from partials/volunteer/confirmation-email.html).
   The script sends the form in the background and shows a thank-you message instead of Formspree's page
   (without JavaScript, the form is posted as usual).
   The ways to help and their options are in data/volunteer.yaml.
@@ -24,6 +25,7 @@
           <input type="hidden" name="language" value="{{ .Language.Lang | upper }}" />
           <input type="hidden" name="_subject" value="New volunteer offer" />
           <input type="hidden" id="volunteer-confirmation-email" name="confirmation-email" value="" />
+          <input type="hidden" name="confirmation-email-subject" value="{{ partial "volunteer/label.html" "confirmation-subject" }}" />
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
           <p><small><span class="text-danger" aria-hidden="true">*</span> {{ partial "volunteer/label.html" "required-field" }}</small></p>
