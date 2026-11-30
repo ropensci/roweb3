@@ -2,6 +2,8 @@
   The volunteer form, posted to Formspree, which passes submissions on to Airtable.
   Labels are translated (i18n keys "Volunteer-form-*" and "Volunteer-option-*"), but field names and values
   are the Airtable columns and choices, in English; the hidden "language" field says which page was used.
+  The hidden "confirmation-email" field holds the email Airtable sends to the volunteer, in the page language,
+  written by the script below on submission (texts from partials/volunteer/confirmation-email.html).
   The ways to help and their options are in data/volunteer.yaml.
 */ -}}
 {{ define "main" }}
@@ -19,6 +21,7 @@
         <form id="volunteer-form" action="https://formspree.io/f/xdegvnzz" method="POST">
           <input type="hidden" name="language" value="{{ .Language.Lang | upper }}" />
           <input type="hidden" name="_subject" value="New volunteer offer" />
+          <input type="hidden" id="volunteer-confirmation-email" name="confirmation-email" value="" />
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
           <p><small><span class="text-danger" aria-hidden="true">*</span> {{ partial "volunteer/label.html" "required-field" }}</small></p>
@@ -108,6 +111,62 @@
     }
     github.addEventListener("change", cleanGitHub);
     form.addEventListener("submit", cleanGitHub);
+
+    var confirmationTexts = {{ partial "volunteer/confirmation-email.html" hugo.Data.volunteer.sections }};
+
+    function fieldValue(name) {
+      var field = form.elements[name];
+      return field ? field.value.trim() : "";
+    }
+
+    // The labels of the ticked options, as shown on the page.
+    function tickedLabels(field) {
+      var boxes = form.querySelectorAll('input[name="' + field + '"]:checked:enabled');
+      return Array.prototype.map.call(boxes, function (box) {
+        return form.querySelector('label[for="' + box.id + '"]').textContent.trim();
+      });
+    }
+
+    function confirmationEmail() {
+      var texts = confirmationTexts;
+      var chosenTasks = texts.tasks.filter(function (task) { return form.elements[task.field].checked; });
+      var lines = [texts.greeting.replace("{name}", fieldValue("Name")), "", texts.intro, "", texts.volunteeredFor];
+
+      chosenTasks.forEach(function (task) {
+        var line = "- " + task.name;
+        var options = task.inlineGroup ? tickedLabels(task.inlineGroup) : [];
+        if (options.length) line += " (" + options.join(", ") + ")";
+        var why = fieldValue(task.field + " why");
+        if (why) line += ' -- "' + why + '"';
+        lines.push(line);
+      });
+
+      chosenTasks.forEach(function (task) {
+        var details = [];
+        task.detailsGroups.forEach(function (group) {
+          var options = tickedLabels(group.field);
+          if (options.length) details.push("- " + group.question + " " + options.join(", "));
+        });
+        if (details.length) lines.push("", task.detailsHeading, details.join("\n"));
+      });
+
+      var githubUsername = fieldValue("GitHub username");
+      if (githubUsername) lines.push("", texts.github + " " + githubUsername);
+      var comments = fieldValue("Comments");
+      if (comments) lines.push("", texts.comments + " " + comments);
+
+      lines.push("", texts.resources);
+      chosenTasks.forEach(function (task) {
+        lines.push("- " + task.resourceName + ": " + task.resourceUrl);
+      });
+
+      lines.push("", texts.closing);
+      return lines.join("\n");
+    }
+
+    form.addEventListener("submit", function () {
+      document.getElementById("volunteer-confirmation-email").value = confirmationEmail();
+    });
 
     taskBoxes.forEach(function (taskBox) {
       taskBox.addEventListener("change", function () { showDetails(taskBox); });

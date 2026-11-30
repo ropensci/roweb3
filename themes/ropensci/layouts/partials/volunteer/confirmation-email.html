@@ -1,0 +1,60 @@
+{{- /*
+  Returns the texts of the confirmation email, in the page language (i18n keys "Volunteer-form-confirmation-*").
+  The script in layouts/volunteer/list.html puts them together with the answers, and sends the email in the hidden field "confirmation-email".
+  Context: the sections from data/volunteer.yaml.
+  Returns a dict with "greeting" (containing "{name}"), "intro", "volunteeredFor", "github", "comments", "resources", "closing",
+  and "tasks", one dict per task with:
+  - "field" (the Airtable column), "name", "resourceName" and "resourceUrl" ("resource" in data/volunteer.yaml, else the task's page or url);
+  - "inlineGroup": for a task with one group, the group's field, whose ticked options are shown after the task; else "";
+  - "detailsHeading" and "detailsGroups": for a task with several groups, the heading of their section and a dict per group ("field", and "question", its label in the form); else "" and an empty slice.
+  Fails the build when a label is missing (see label.html).
+*/ -}}
+{{- $sections := . -}}
+{{- $tasks := slice -}}
+{{- range $section := $sections -}}
+  {{- range $task := $section.tasks -}}
+    {{- $resourceUrl := "" -}}
+    {{- if $task.resource -}}
+      {{- $resourceUrl = $task.resource -}}
+    {{- else if $task.page -}}
+      {{- $resourceUrl = (partial "localized-page.html" $task.page).Permalink -}}
+    {{- else -}}
+      {{- $resourceUrl = $task.url -}}
+    {{- end -}}
+    {{- $groups := $task.groups | default (slice) -}}
+    {{- $inlineGroup := "" -}}
+    {{- $detailsHeading := "" -}}
+    {{- $detailsGroups := slice -}}
+    {{- if eq (len $groups) 1 -}}
+      {{- $inlineGroup = (index $groups 0).field -}}
+    {{- else if gt (len $groups) 1 -}}
+      {{- $detailsHeading = partial "volunteer/label.html" (printf "confirmation-%s-details" $task.key) -}}
+      {{- range $group := $groups -}}
+        {{- $detailsGroups = $detailsGroups | append (dict
+          "field" $group.field
+          "question" (partial "volunteer/label.html" $group.key)
+        ) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $tasks = $tasks | append (dict
+      "field" $task.field
+      "name" (partial "volunteer/label.html" (printf "confirmation-%s" $task.key))
+      "resourceName" (partial "volunteer/label.html" (printf "confirmation-%s-resource" $task.key))
+      "resourceUrl" $resourceUrl
+      "inlineGroup" $inlineGroup
+      "detailsHeading" $detailsHeading
+      "detailsGroups" $detailsGroups
+    ) -}}
+  {{- end -}}
+{{- end -}}
+{{- $result := dict
+  "greeting" (partial "volunteer/label.html" "confirmation-greeting")
+  "intro" (partial "volunteer/label.html" "confirmation-intro")
+  "volunteeredFor" (partial "volunteer/label.html" "confirmation-volunteered-for")
+  "github" (partial "volunteer/label.html" "confirmation-github")
+  "comments" (partial "volunteer/label.html" "confirmation-comments")
+  "resources" (partial "volunteer/label.html" "confirmation-resources")
+  "closing" (partial "volunteer/label.html" "confirmation-closing")
+  "tasks" $tasks
+-}}
+{{- return $result -}}
