@@ -572,7 +572,7 @@
   other = 'Selecciona todos los que correspondan. ¡También está bien no marcar ninguno!'
 
 [Volunteer-form-human-languages]
-  other = '¿Te sentirías a gusto revisando paquetes en...'
+  other = '¿Te sentirías a gusto revisando paquetes en...?'
 
 [Volunteer-form-developing-packages]
   other = '¿Contribuir a paquetes?'
