@@ -4,6 +4,7 @@
 # Labels are i18n keys "Volunteer-form-<key>-..." (see layouts/volunteer/list.html);
 # option labels are i18n keys "Volunteer-option-<value | urlize>", falling back to the English value.
 # "page" is a path under content/ (linked in the current language), "url" an external link.
+# A group's options are shown in two columns, or in one with "columns: 1".
 
 sections:
   - key: software
@@ -132,6 +133,7 @@ sections:
           - key: human-languages
             field: Human languages
             required: true
+            columns: 1
             options:
               - English
               - Spanish
