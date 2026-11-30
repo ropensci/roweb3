@@ -1,6 +1,6 @@
 ---
 slug: "15yo-julia-silge"
-title: ""
+title: "From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages"
 author:
   - Yanina Bellini Saibene
 interviewee:
