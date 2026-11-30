@@ -654,26 +654,47 @@
 [Volunteer-form-confirmation-reviewing-packages]
   other = 'Reviewing packages'
 
+[Volunteer-form-confirmation-reviewing-packages-resource]
+  other = 'Software Peer-Review'
+
 [Volunteer-form-confirmation-reviewing-packages-details]
   other = 'Reviewing expertise and languages:'
 
 [Volunteer-form-confirmation-developing-packages]
   other = 'Contributing to packages'
 
+[Volunteer-form-confirmation-developing-packages-resource]
+  other = 'Packages needing contributions'
+
 [Volunteer-form-confirmation-reviewing-translations]
   other = 'Reviewing translations'
+
+[Volunteer-form-confirmation-reviewing-translations-resource]
+  other = 'Translation guide'
 
 [Volunteer-form-confirmation-coc]
   other = 'Code of Conduct committee'
 
+[Volunteer-form-confirmation-coc-resource]
+  other = 'Code of conduct'
+
 [Volunteer-form-confirmation-coworking]
   other = 'Co-hosting coworking'
+
+[Volunteer-form-confirmation-coworking-resource]
+  other = 'Coworking'
 
 [Volunteer-form-confirmation-updating-use-cases]
   other = 'Contributing use cases'
 
+[Volunteer-form-confirmation-updating-use-cases-resource]
+  other = 'Use cases'
+
 [Volunteer-form-confirmation-documenting-r-universe]
   other = 'Documenting R-universe'
+
+[Volunteer-form-confirmation-documenting-r-universe-resource]
+  other = 'R-universe docs'
 
 [Volunteer-form-confirmation-github]
   other = 'GitHub:'
@@ -681,8 +702,11 @@
 [Volunteer-form-confirmation-comments]
   other = 'Comments:'
 
+[Volunteer-form-confirmation-resources]
+  other = 'Resources:'
+
 [Volunteer-form-confirmation-closing]
-  other = "Best wishes\n\nThe rOpenSci team"
+  other = "Best wishes\n\nThe rOpenSci team (https://ropensci.org/)"
 
 # Volunteer form options: key is the English value (data/volunteer.yaml) through urlize
 # Options without a key (e.g. programming languages, Docker) are shown in English
