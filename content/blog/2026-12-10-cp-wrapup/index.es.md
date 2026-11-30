@@ -11,7 +11,7 @@ tags:
   - programa de campeones
   - paquetes
 params:
-  doi: 10.59350/dm7xz-edn42
+  doi: 10.59350/rtgjw-m1p78
 ---
 
 Nuestra tercera cohorte del Programa de Campeones de rOpenSci (2025-2026) ha completado su participación en el programa. 
