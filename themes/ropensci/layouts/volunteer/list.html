@@ -40,13 +40,14 @@
               <input type="text" class="form-control" id="volunteer-github" name="GitHub username" />
             </div>
           </div>
-          <div class="form-group">
+          <fieldset class="form-group">
+            <legend class="col-form-label font-weight-bold pt-0">{{ partial "volunteer/label.html" "underrep" }}</legend>
+            <small class="form-text text-muted mt-0 mb-2">{{ partial "volunteer/label.html" "underrep-help" }}</small>
             <div class="form-check">
               <input class="form-check-input" type="checkbox" id="volunteer-underrep" name="underrep_group" value="true" />
-              <label class="form-check-label" for="volunteer-underrep">{{ partial "volunteer/label.html" "underrep" }}</label>
-              <small class="form-text text-muted">{{ partial "volunteer/label.html" "underrep-help" }}</small>
+              <label class="form-check-label font-weight-normal" for="volunteer-underrep">{{ partial "volunteer/label.html" "yes" }}</label>
             </div>
-          </div>
+          </fieldset>
 
           {{- range $section := hugo.Data.volunteer.sections }}
           <h2 class="h4 mt-5 mb-3">{{ partial "volunteer/label.html" (printf "section-%s" $section.key) }}</h2>
