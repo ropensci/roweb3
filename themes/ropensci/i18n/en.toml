@@ -631,6 +631,15 @@
 [Volunteer-form-choose-option]
   other = 'Please select at least one option.'
 
+[Volunteer-form-sending]
+  other = 'Sending…'
+
+[Volunteer-form-sent]
+  other = "Thanks, {name}! You'll get an email soon."
+
+[Volunteer-form-send-error]
+  other = 'Sorry, something went wrong and your answers were not sent. Please try again.'
+
 # Volunteer confirmation email (partials/volunteer/confirmation-email.html), plain text
 
 [Volunteer-form-confirmation-greeting]
@@ -673,7 +682,7 @@
   other = 'Comments:'
 
 [Volunteer-form-confirmation-closing]
-  other = "Best wishes\n\nThe rOpenSci team (https://ropensci.org/)"
+  other = "Best wishes\n\nThe rOpenSci team"
 
 # Volunteer form options: key is the English value (data/volunteer.yaml) through urlize
 # Options without a key (e.g. programming languages, Docker) are shown in English

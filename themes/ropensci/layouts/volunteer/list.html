@@ -4,6 +4,8 @@
   are the Airtable columns and choices, in English; the hidden "language" field says which page was used.
   The hidden "confirmation-email" field holds the email Airtable sends to the volunteer, in the page language,
   written by the script below on submission (texts from partials/volunteer/confirmation-email.html).
+  The script sends the form in the background and shows a thank-you message instead of Formspree's page
+  (without JavaScript, the form is posted as usual).
   The ways to help and their options are in data/volunteer.yaml.
 */ -}}
 {{ define "main" }}
@@ -65,8 +67,10 @@
             <textarea class="form-control" id="volunteer-comments" name="Comments" rows="5"></textarea>
           </div>
 
-          <button type="submit" class="btn btn-linear">{{ partial "volunteer/label.html" "submit" }}</button>
+          <button type="submit" class="btn btn-linear" id="volunteer-submit">{{ partial "volunteer/label.html" "submit" }}</button>
+          <div id="volunteer-send-error" class="alert alert-danger mt-3" role="alert" hidden>{{ partial "volunteer/label.html" "send-error" }}</div>
         </form>
+        <div id="volunteer-sent" class="alert alert-success" role="status" tabindex="-1" hidden></div>
       </div>
     </div>
   </div>
@@ -159,8 +163,35 @@
       return lines.join("\n");
     }
 
-    form.addEventListener("submit", function () {
+    // Send the answers in the background (the browser only gets here once the form is valid),
+    // then replace the form with a thank-you message, or show an error and let people try again.
+    var submitButton = document.getElementById("volunteer-submit");
+    var submitLabel = submitButton.textContent;
+    var sendingLabel = {{ partial "volunteer/label.html" "sending" }};
+    var sentMessage = {{ partial "volunteer/label.html" "sent" }};
+    var sendError = document.getElementById("volunteer-send-error");
+    var sent = document.getElementById("volunteer-sent");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
       document.getElementById("volunteer-confirmation-email").value = confirmationEmail();
+      sendError.hidden = true;
+      submitButton.disabled = true;
+      submitButton.textContent = sendingLabel;
+
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Formspree answered " + response.status);
+          sent.textContent = sentMessage.replace("{name}", fieldValue("Name"));
+          form.hidden = true;
+          sent.hidden = false;
+          sent.focus();
+        })
+        .catch(function () {
+          sendError.hidden = false;
+          submitButton.disabled = false;
+          submitButton.textContent = submitLabel;
+        });
     });
 
     taskBoxes.forEach(function (taskBox) {
