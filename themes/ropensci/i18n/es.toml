@@ -645,56 +645,32 @@
 [Volunteer-form-confirmation-reviewing-packages]
   other = 'Revisar paquetes'
 
-[Volunteer-form-confirmation-reviewing-packages-resource]
-  other = 'Revisión de software por pares'
-
 [Volunteer-form-confirmation-reviewing-packages-details]
   other = 'Experiencia e idiomas para revisar:'
 
 [Volunteer-form-confirmation-developing-packages]
   other = 'Contribuir a paquetes'
 
-[Volunteer-form-confirmation-developing-packages-resource]
-  other = 'Paquetes que necesitan contribuciones'
-
 [Volunteer-form-confirmation-reviewing-translations]
   other = 'Revisar traducciones'
-
-[Volunteer-form-confirmation-reviewing-translations-resource]
-  other = 'Guía de traducción'
 
 [Volunteer-form-confirmation-coc]
   other = 'Comité del código de conducta'
 
-[Volunteer-form-confirmation-coc-resource]
-  other = 'Código de conducta'
-
 [Volunteer-form-confirmation-coworking]
   other = 'Coorganizar sesiones de coworking'
-
-[Volunteer-form-confirmation-coworking-resource]
-  other = 'Coworking'
 
 [Volunteer-form-confirmation-updating-use-cases]
   other = 'Contribuir casos de uso'
 
-[Volunteer-form-confirmation-updating-use-cases-resource]
-  other = 'Casos de uso'
-
 [Volunteer-form-confirmation-documenting-r-universe]
   other = 'Documentar R-universe'
-
-[Volunteer-form-confirmation-documenting-r-universe-resource]
-  other = 'Documentación de R-universe'
 
 [Volunteer-form-confirmation-github]
   other = 'GitHub:'
 
 [Volunteer-form-confirmation-comments]
   other = 'Comentarios:'
-
-[Volunteer-form-confirmation-resources]
-  other = 'Recursos:'
 
 [Volunteer-form-confirmation-closing]
   other = "Saludos cordiales\n\nEl equipo de rOpenSci (https://ropensci.org/es/)"

@@ -5,8 +5,8 @@
 # option labels are i18n keys "Volunteer-option-<value | urlize>", falling back to the English value.
 # "page" is a path under content/ (linked in the current language), "url" an external link.
 # A group's options are shown in two columns, or in one with "columns: 1".
-# The confirmation email (partials/volunteer/confirmation-email.html) lists each chosen task
-# with a link to "resource" (default: its "page" or "url"); its labels are i18n keys "Volunteer-form-confirmation-...".
+# The confirmation email (partials/volunteer/confirmation-email.html) lists each chosen task;
+# its labels are i18n keys "Volunteer-form-confirmation-...".
 # A task with one group shows its ticked options after it; a task with several groups gets a section for them.
 
 sections:
@@ -157,7 +157,6 @@ sections:
       - key: reviewing-translations
         field: Reviewing translations
         page: /multilingual-publishing
-        resource: https://translationguide.ropensci.org/
         groups:
           - key: reviewing-translations-what
             field: Reviewing translations what

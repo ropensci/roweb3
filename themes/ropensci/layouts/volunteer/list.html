@@ -155,11 +155,6 @@
       var comments = fieldValue("Comments");
       if (comments) lines.push("", texts.comments + " " + comments);
 
-      lines.push("", texts.resources);
-      chosenTasks.forEach(function (task) {
-        lines.push("- " + task.resourceName + ": " + task.resourceUrl);
-      });
-
       lines.push("", texts.closing);
       return lines.join("\n");
     }
