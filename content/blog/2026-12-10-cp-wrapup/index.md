@@ -83,9 +83,9 @@ Each participant had an individual mentor who supported them throughout this pro
      The package is still under development, with a README, a vignette, and a pkgdown-generated website already in place. It is expected to be released in January 2027 along with the publication of the corresponding paper.
   ```
 
-- **Soledad Araya** , from Chile, created the package [ votosCL](https://github.com/snaraya/votosCL) , which standardizes the electoral databases of the Chilean Electoral Service (Servel).
-  The original databases change format between elections, and the package adds missing variables—such as the gender of candidates and the municipal code—standardizes the names of parties and candidates, and allows for tracking of reelections.
-  Her mentor was [ Elina Gómez](/author/elina-gómez/) from Uruguay.
+**Soledad Araya Orrego**, from Chile, created the package [votosCL](https://github.com/snaraya/votosCL), which standardizes the electoral databases of the Chilean Electoral Service (Servel).
+The original databases change format between elections, and the package adds missing variables—such as the gender of candidates and the municipal code—standardizes the names of parties and candidates, and allows for tracking reelections.
+Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
   Soledad decided to publish the package—even though it hasn’t yet undergone peer review—so it could be used right away: she uses it in her courses, and her students and colleagues provide feedback that helps improve it.
   The leadership of the Chilean Electoral Service expressed interest in the work.
 
