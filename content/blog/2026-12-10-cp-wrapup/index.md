@@ -46,12 +46,11 @@ Each participant had an individual mentor who supported them throughout this pro
   The clinical, genomic, and population data are stored in the [ Harvard Dataverse](https://dataverse.harvard.edu), and MBCp includes functions to import this data into R and clean it, to plot gene expression by tumor subtype, and to maintain consistent labels and colors, ensuring that the project’s analyses are reproducible.
   Her mentor was [ Geraldine Gómez Millán](/author/geraldine-gómez-millán/) from Colombia.
 
-- **Guadalupe Pascal**, from Argentina, created the MatildaNLP package, which facilitates linguistic and computational analysis of the book collection from the [ Matilda Latin American Open Chair](https://www.catedramatilda.org) and Women in Engineering (CAL Matilda).
-  The package provides access to a [ corpus of six books written between 2019 and 2025](https://www.catedramatilda.org/libros-cal/) , containing more than 200 autobiographical essays by women in engineering from 17 Latin American countries.
-  The project has two repositories: a preparation repository, with a documented and reproducible pipeline that preserves idiomatic expressions and metadata such as the year, volume, and place of origin for each author; and an access repository, featuring the `get_matilda()` to deliver the cleaned data in \* tidy\* format , ready for use with tools such as tidytext.
-  Her mentor was [ Carolina Pradier](/author/carolina-pradier/)\
-  from Argentina.
-  The project resulted in two articles: one on a workflow to evaluate the limitations of natural language processing models on underrepresented corpora, and another on the data cleaning pipeline and the creation of the package.
+- **Guadalupe Pascal**, from Argentina, created the MatildaNLP package, which facilitates linguistic and computational analysis of the book collection from the [Matilda Latin American Open Chair](https://www.catedramatilda.org) and Women in Engineering (CAL Matilda).
+  The package provides access to a [corpus of six books written between 2019 and 2025](https://www.catedramatilda.org/libros-cal/), containing more than 200 autobiographical essays by women in engineering from 17 Latin American countries.
+  The project has two repositories: a preparation repository, with a documented and reproducible pipeline that preserves idiomatic expressions and metadata such as the year, volume, and place of origin for each author; and an access repository, featuring the `get_matilda()` function to deliver the cleaned data in a *tidy* format, ready for use with tools such as tidytext.
+  Guadalupe's mentor was [Carolina Pradier](/author/carolina-pradier/) from Argentina.
+  This project also resulted in two articles: one on a workflow to evaluate the limitations of natural language processing models on underrepresented corpora, and another on the data cleaning pipeline and the creation of the package.
 
 - **Valentina Clavijo** , from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [ HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
   The package offers a unified workflow ranging from data collection and preparation, through the fitting of marginal distributions and the selection of spatial correlation models, to the generation of scenarios using copulas or stochastic fields.
