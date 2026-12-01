@@ -14,7 +14,7 @@
   other = 'atualmente'
 
 [Our-reviewers]
-  other = 'Nossas pessoas revisoras'
+  other = 'Nossa equipe de revisão'
 
 [review-in-year]
   other = 'revisão em {{ .Year }}'
