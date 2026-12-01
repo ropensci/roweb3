@@ -17,25 +17,25 @@ params:
 
 Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.
 
-To wrap up and celebrate this group’s achievements, we organized an open conversation with the community: [ “Beyond the Code”](/es/commcalls/mas-alla-del-codigo-2026/) , where cohort members presented their projects and shared what they learned.
+To wrap up and celebrate this group’s achievements, we organized an open conversation with the community: "[Beyond the Code](/es/commcalls/mas-alla-del-codigo-2026/)", where cohort members presented their projects and shared what they learned.
 
-As is our custom, in this post we’ll tell you what each participant did.
+As is our custom, in this post we’ll share with you each participant's achievements.
 
-## Projects at a Glance
+## Projects at a glance
 
 This table summarizes the projects that were successfully developed during this cohort.
 Each participant had an individual mentor who supported them throughout this process.
 
   | Champion          | Project          | Type        | Topic                                                      | Mentor               |
   | ----------------- | ---------------- | ----------- | ---------------------------------------------------------- | -------------------- |
-  | Diana García      | MBCp             | New Package | Metastatic Breast Cancer Project Details                   | Geraldine Gómez      |
-  | Erick Navarro     | RAMEN            | Peer Review | DNA Methylation and Genetic Variants                       | Paola Corrales       |
+  | Diana García Cortez    | MBCp             | New package | Metastatic Breast Cancer Project Details                   | Geraldine Gómez Millán      |
+  | Erick Navarro Delgado     | RAMEN            | Peer review | DNA Methylation and Genetic Variants                       | Paola Corrales       |
   | Guadalupe Pascal  | MatildaNLP       | New package | Corpus of Essays by Women in Engineering in Latin America  | Carolina Pradier     |
-  | Valentina Clavijo | Hazard Maps      | New package | Spatial Dependency and Pseudo-Scenarios of Natural Hazards | Pablo Tiscornia      |
-  | Mónika Ávila      | SelectRE4        | New package | Selection of Random Effects Using Conditional AIC          | Luis Verde           |
-  | Soledad Araya     | VotesCL          | New package | Chilean Election Data                                      | Elina Gómez          |
-  | Mauro Loprete     | MetaSurveyCore   | Peer review | Reproducible Processing of Sample Surveys                  | Ronny Hernandez Mora |
-  | Ana Carolina      | geobr or censobr | Peer Review | Pilot review in Portuguese                                 | Milagros             |
+  | Valentina Clavijo Mesa | Hazard Maps      | New package | Spatial Dependency and Pseudo-Scenarios of Natural Hazards | Pablo Tiscornia      |
+  | Monika Avila Márquez      | SelectRE4        | New package | Selection of Random Effects Using Conditional AIC          | Luis D. Verde Arregoitia           |
+  | Soledad Araya Orrego     | votosCL          | New package | Chilean Election Data                                      | Elina Gómez          |
+  | Mauro Loprete     | MetaSurveyCore   | Peer review | Reproducible Processing of Sample Surveys                  | Ronny Hernández Mora |
+  | Ana Carolina Moreno      | geobr or censobr | Peer review | Pilot review in Portuguese                                 | Milagros Mendoza              |
 
 {fig-alt="7 hex files with the logos and names of the packages: metasurvey, votosCL, HazardMaps, MBCp, SelectRE4, RAMEN, matildaNLP"}}
 
