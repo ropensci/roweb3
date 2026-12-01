@@ -41,7 +41,7 @@ Each participant had an individual mentor who supported them throughout this pro
 
 ### New packages
 
-- **Diana García** , from Mexico, a computational biologist at the Dana-Farber Cancer Institute (Boston, USA), created the MBCp package.
+- **Diana García Cortez** , from Mexico, a computational biologist at the Dana-Farber Cancer Institute (Boston, USA), created the MBCp package.
   The package provides access to data from the [ Metastatic Breast Cancer Project](https://www.broadinstitute.org/news/metastatic-breast-cancer-project-posts-first-wave-genomic-clinical-and-patient-reported-data) , an initiative of [ Broad Institute](https://www.broadinstitute.org) and the [ Dana-Farber Cancer Institute](https://www.dana-farber.org), developed in collaboration with patients through the nonprofit organization [ Count Me In](https://joincountmein.org) .
   The clinical, genomic, and population data are stored in the [ Harvard Dataverse](https://dataverse.harvard.edu), and MBCp includes functions to import this data into R and clean it, to plot gene expression by tumor subtype, and to maintain consistent labels and colors, ensuring that the project’s analyses are reproducible.
   Her mentor was [ Geraldine Gómez Millán](/author/geraldine-gómez-millán/) from Colombia.
