@@ -15,7 +15,7 @@ params:
   doi: 10.59350/dm7xz-edn42
 ---
 
-Our third cohort of the rOpenSci Champions Program (2025–2026) has completed the program.
+Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.
 
 To wrap up and celebrate this group’s achievements, we organized an open conversation with the community: [ “Beyond the Code”](/es/commcalls/mas-alla-del-codigo-2026/) , where cohort members presented their projects and shared what they learned.
 
