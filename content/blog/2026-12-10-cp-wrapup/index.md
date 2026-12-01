@@ -89,7 +89,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
   Soledad decided to publish the package—even though it hasn’t yet undergone peer review—so it could be used right away: she uses it in her courses, and her students and colleagues provide feedback that helps improve it.
   The leadership of the Chilean Electoral Service has also expressed interest in the work.
 
-### Peer Review of Existing Packages
+### Peer Review of existing packages
 
 - **Erick Navarro** , from Mexico, a Ph.D. candidate in bioinformatics at the University of British Columbia (Canada), submitted his [ RAMEN package](https://github.com/ropensci/RAMEN) for peer review by rOpenSci.
   RAMEN enables the reproducible integration of DNA methylation data and genetic variants to understand how both factors influence methylation marks across the genome.
