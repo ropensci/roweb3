@@ -91,7 +91,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 
 ### Peer Review of existing packages
 
-- **Erick Navarro** , from Mexico, a Ph.D. candidate in bioinformatics at the University of British Columbia (Canada), submitted his [ RAMEN package](https://github.com/ropensci/RAMEN) for peer review by rOpenSci.
+- **Erick Navarro Delgado**, from Mexico, a Ph.D. candidate in bioinformatics at the University of British Columbia (Canada), submitted his [RAMEN package](https://github.com/ropensci/RAMEN) for peer review by rOpenSci.
   RAMEN enables the reproducible integration of DNA methylation data and genetic variants to understand how both factors influence methylation marks across the genome.
   The review process lasted from January to August 2026, with [ Mauro Lepore as editor and Lluís Revilla and Ulduz Vafadarshamasbi as reviewers](https://github.com/ropensci/software-review/issues/743) .
   His mentor was [ Pao Corrales](/author/pao-corrales/) , from Argentina.
