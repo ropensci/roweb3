@@ -72,10 +72,11 @@ Each participant had an individual mentor who supported them throughout this pro
 </div>
 </div>
 
-- **Mónica Ávila** , from Bolivia and living in Switzerland, created the SelectRE4 package as part of her postdoctoral research.
-  The package helps choose the random effects structure in mixed models with cross-over designs (for example, participants and items in psychology or psycholinguistics experiments), using the conditional Akaike information criterion.
-  Among its functions are `selectmodel()` , which identifies the best model from a family of candidates, and `getsafeAIC()` , which captures convergence errors that might otherwise lead to the silent selection of an incorrect model.
-  His advisor was [ Luis D. Verde Arregoitia](/author/luis-d.-verde-arregoitia/)
+**Monika Avila Márquez** from Bolivia created the SelectRE4 package as part of her postdoctoral research.
+The package helps choose the random effects structure in mixed models with cross-over designs (for example, participants and items in psychology or psycholinguistics experiments), using the conditional Akaike information criterion.
+Among its functions are `selectmodel()`, which identifies the best model from a family of candidates, and `getsafeAIC()`, which captures convergence errors that might otherwise lead to the silent selection of an incorrect model.
+Monika's mentor's was [Luis D. Verde Arregoitia](/author/luis-d.-verde-arregoitia/) from Mexico.
+The package is still under development, with a README, a vignette, and a pkgdown-generated website already in place and is expected to be released in January 2027 along with the publication of a corresponding paper.
 
   ```
      from Mexico.
