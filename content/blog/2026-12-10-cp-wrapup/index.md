@@ -55,8 +55,8 @@ Each participant had an individual mentor who supported them throughout this pro
 - **Valentina Clavijo Mesa**, from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
   The package offers a unified workflow ranging from data collection and preparation, through the fitting of marginal distributions and the selection of spatial correlation models, to the generation of scenarios using copulas or stochastic fields.
   It works with various types of grids, such as rectangular and rotated grids.
-  Its mentor was [ Pablo Tiscornia](/author/pablo-tiscornia/) from Argentina.
-  The [package is open source on GitHub](https://github.com/Valentina9619/HazardMaps) , has a [ website with documentation](https://valentina9619.github.io/HazardMaps/) and a seven-step walkthrough, and has already begun [ the rOpenSci peer-review process](https://github.com/ropensci/software-review/issues/814) .
+  Valentina's mentor was [Pablo Tiscornia](/author/pablo-tiscornia/) from Argentina.
+  The [package is open source on GitHub](https://github.com/Valentina9619/HazardMaps), has a [website with documentation](https://valentina9619.github.io/HazardMaps/) and a seven-step walkthrough, and has already begun [rOpenSci peer-review](https://github.com/ropensci/software-review/issues/814).
 
 <div class="row">
 <div class="col-md-6">
