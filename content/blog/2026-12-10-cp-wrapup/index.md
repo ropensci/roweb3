@@ -52,7 +52,7 @@ Each participant had an individual mentor who supported them throughout this pro
   Guadalupe's mentor was [Carolina Pradier](/author/carolina-pradier/) from Argentina.
   This project also resulted in two articles: one on a workflow to evaluate the limitations of natural language processing models on underrepresented corpora, and another on the data cleaning pipeline and the creation of the package.
 
-- **Valentina Clavijo** , from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [ HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
+- **Valentina Clavijo Mesa**, from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
   The package offers a unified workflow ranging from data collection and preparation, through the fitting of marginal distributions and the selection of spatial correlation models, to the generation of scenarios using copulas or stochastic fields.
   It works with various types of grids, such as rectangular and rotated grids.
   Its mentor was [ Pablo Tiscornia](/author/pablo-tiscornia/) from Argentina.
