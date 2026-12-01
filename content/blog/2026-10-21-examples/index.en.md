@@ -32,7 +32,11 @@ Therefore, here we demonstrate how to add various types of content to your blog 
 
 ### Images
 
-    {{< figure src = "image-name.png" alt = "informative description" class = "center" >}}
+Store images not created by R *in the post folder*.
+
+    {{</* figure src = "ropensci_logo.png" alt = "rOpenSci's logo with blue crystals and RO in black." class = "center" */>}}
+
+{{< figure src = “ropensci_logo.png” alt = “rOpenSci’s logo with blue crystals and RO in black.” class = “center” >}}
 
     {{< imgtxt src = "image-name.png" alt = "informative description">}} 
     Text to right 
