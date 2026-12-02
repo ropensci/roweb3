@@ -1,5 +1,5 @@
 ---
-slug: "ibger"
+slug: "ibger-pt"
 title: "Dividindo consultas grandes à API de estatísticas oficiais do Brasil com o ibger"
 package_version: 0.2.2
 author:
@@ -254,8 +254,8 @@ mesmas funções.
 
 Agradecemos à editora [Beatriz Milz](https://github.com/beatrizmilz) e aos
 revisores [Allan Quadros](https://github.com/allanvc) e
-[Diana García-Cortés](https://github.com/ddiannae), cuja revisão, feita contra
-a API real, tornou o ibger muito melhor. Relatos de erros, perguntas e ideias
+[Diana García-Cortés](https://github.com/ddiannae), cuja revisão, com
+testes feitos na API real, tornou o ibger muito melhor. Relatos de erros, perguntas e ideias
 são bem-vindos no [rastreador de issues](https://github.com/ropensci/ibger/issues).
 
 [^1]: IPCA é a sigla de Índice Nacional de Preços ao Consumidor Amplo, a medida oficial de inflação do Brasil e a referência para a meta de inflação do Banco Central.
