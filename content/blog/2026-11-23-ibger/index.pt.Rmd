@@ -23,6 +23,8 @@ tags:
   - official statistics
   - Brazil
 description: "Como o ibger estima o tamanho do resultado e divide automaticamente as consultas grandes à API do IBGE."
+params:
+  doi: 10.59350/dgh58-x8m69
 socialImg: blog/2026/11/23/ibger/soy-plot-1.png
 socialAlt: "Gráficos de linha da produção brasileira de soja e do número de municípios produtores, ambos em alta de 2000 a 2025."
 social: "Uma nota técnica sobre como o pacote ibger, em R, divide automaticamente as consultas grandes à API do IBGE, as estatísticas oficiais do Brasil."
