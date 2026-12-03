@@ -1,0 +1,152 @@
+{{- /*
+  Fails the build for author files (content/author) and team data (data/team/*.json)
+  that break the rules partials/people/author-profile.html relies on:
+  - two entries of data/team/team.json, or two author files in one language, with the same name
+    (pages are matched on names);
+  - a link field (orcid, github, mastodon...) in the author file of a team member
+    (it belongs in data/team/team.json);
+  - a link field in a translation of the author file of another author
+    (it belongs in the default-language file, _index.md);
+  - an unknown field in an author file or in data/team/*.json (e.g. a typo, or the
+    retired twitter, url and home fields);
+  - an ORCID that is not of the form 0000-0002-1825-0097;
+  - one ORCID given to two people with different names (probably a copy-paste error);
+  - a current or former editor (roles or past_roles) without an ORCID in data/team/team.json;
+  - a data/team/team.json entry whose author folder (the URL form of their name), or
+    whose GitHub handle, belongs to an author file with another name (probably a renamed
+    person, who would lose their team links);
+  - an entry of the other data/team/*.json files whose GitHub handle belongs to an author
+    file whose name is neither the entry's "name" nor its "alias" (their card would not
+    link to their author page);
+  - an "alias" in data/team/team.json (team members use the same name everywhere).
+  Call it with partialCached so that it runs once per build.
+*/ -}}
+{{- $profileKeys := slice
+  "orcid" "github" "gitlab" "codeberg" "keybase" "mastodon"
+  "linkedin" "bluesky" "link" "img" "runiv"
+-}}
+{{- $authorOnlyKeys := slice "name" "bio" "title" "aliases" -}}
+{{- /* Added by Hugo to the front matter of every page. */ -}}
+{{- $hugoKeys := slice "draft" "iscjklanguage" "date" "lastmod" "publishdate" "expirydate" -}}
+{{- $teamDataKeys := slice
+  "name" "alias" "image" "credit" "affiliation" "roles" "past_roles" "participates" "leads"
+  "alumnus" "generalreview" "stats" "eic"
+  "orcid" "github" "gitlab" "codeberg" "keybase" "mastodon" "linkedin" "bluesky" "link" "runiv"
+-}}
+{{- $orcidPattern := `^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$` -}}
+{{- $defaultLang := hugo.Sites.Default.Language.Lang -}}
+{{- $team := hugo.Data.team.team -}}
+{{- /* md5 of the ORCID (merge lowercases keys) -> dict "names" (name and alias) "where" */ -}}
+{{- $orcidOwners := dict -}}
+{{- /* Entries of data/team/*.json other than team.json, which may have an "alias". */ -}}
+{{- $otherPeople := slice -}}
+
+{{- /* data/team/*.json */ -}}
+{{- range $dataFile, $people := hugo.Data.team -}}
+  {{- range $person := $people -}}
+    {{- range $key, $value := $person -}}
+      {{- if not (in $teamDataKeys $key) -}}
+        {{- errorf `Unknown field %q for %q in data/team/%s.json: accepted fields are %s. (The personal website goes in "link"; "url", "home" and "twitter" are no longer used.)` $key $person.name $dataFile (delimit $teamDataKeys ", ") -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $personNames := slice $person.name -}}
+    {{- with $person.alias -}}
+      {{- if eq $dataFile "team" -}}
+        {{- errorf `%q has an "alias" in data/team/team.json: team members are matched with their author file by name only, so remove the alias and use the same name in data/team/team.json, in their author files and in the front matter of their posts.` $person.name -}}
+      {{- end -}}
+      {{- $personNames = $personNames | append . -}}
+    {{- end -}}
+    {{- if ne $dataFile "team" -}}
+      {{- $otherPeople = $otherPeople | append (dict "person" $person "names" $personNames "dataFile" $dataFile) -}}
+    {{- end -}}
+    {{- with $person.orcid -}}
+      {{- if not (findRE $orcidPattern .) -}}
+        {{- errorf `ORCID %q of %q in data/team/%s.json is not of the form 0000-0002-1825-0097: use the bare identifier, without https://orcid.org/, or remove the "orcid" field if they have none.` . $person.name $dataFile -}}
+      {{- else -}}
+        {{- $orcidKey := md5 . -}}
+        {{- with index $orcidOwners $orcidKey -}}
+          {{- if not (intersect .names $personNames) -}}
+            {{- errorf `ORCID %q is given to both %q (%s) and %q (data/team/%s.json): probably a copy-paste error, fix the wrong one.` $person.orcid (index .names 0) .where $person.name $dataFile -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $orcidOwners = merge $orcidOwners (dict $orcidKey (dict "names" $personNames "where" (printf "data/team/%s.json" $dataFile))) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $seenTeamNames := slice -}}
+{{- range $person := $team -}}
+  {{- if in $seenTeamNames $person.name -}}
+    {{- errorf `Two entries of data/team/team.json have the name %q: author pages and team cards find people by name, so make the names distinct (e.g. with a middle initial), and use the same name in the author file.` $person.name -}}
+  {{- end -}}
+  {{- $seenTeamNames = $seenTeamNames | append $person.name -}}
+  {{- if and (not $person.orcid) (or (in $person.roles "editor") (in $person.past_roles "editor")) -}}
+    {{- errorf `%q is a current or former editor but has no "orcid" in data/team/team.json: add their ORCID (the bare identifier, e.g. 0000-0002-1825-0097), which is required for editors.` $person.name -}}
+  {{- end -}}
+  {{- with hugo.Sites.Default.GetPage (printf "/author/%s" (urlize $person.name)) -}}
+    {{- if and .File (ne .Params.name $person.name) -}}
+      {{- errorf `content/%s has the name %q, but its folder is that of %q in data/team/team.json: use the same name in both files (and in the front matter of their posts), so that their author page uses their team data.` .File.Path .Params.name $person.name -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Author files */ -}}
+{{- range $languageSite := hugo.Sites -}}
+  {{- $lang := $languageSite.Language.Lang -}}
+  {{- $namesInLanguage := dict -}}
+  {{- range $authorPage := where (where $languageSite.Pages "Section" "author") "Kind" "term" -}}
+    {{- with $authorPage.File -}}
+      {{- $filePath := printf "content/%s" .Path -}}
+      {{- $name := $authorPage.Params.name -}}
+      {{- $isTeamMember := where $team "name" $name -}}
+      {{- $nameKey := md5 ($name | default "") -}}
+      {{- with index $namesInLanguage $nameKey -}}
+        {{- errorf `Two author files in language %q have the name %q: %s and %s. Pages are matched on names, so make them distinct (e.g. with a middle initial).` $lang $name . $filePath -}}
+      {{- end -}}
+      {{- $namesInLanguage = merge $namesInLanguage (dict $nameKey $filePath) -}}
+      {{- range $key, $value := $authorPage.Params -}}
+        {{- if not (in $hugoKeys $key) -}}
+          {{- if in $profileKeys $key -}}
+            {{- if $isTeamMember -}}
+              {{- errorf `Field %q in %s: %q is a team member, so their links and picture go in data/team/team.json (as "image" for the picture), and their author files only have %s.` $key $filePath $name (delimit $authorOnlyKeys ", ") -}}
+            {{- else if ne $lang $defaultLang -}}
+              {{- errorf `Field %q in %s: links and pictures only go in the default-language author file (%s/_index.md), which is used for all languages. Translations only have %s.` $key $filePath (path.Dir $filePath) (delimit $authorOnlyKeys ", ") -}}
+            {{- end -}}
+          {{- else if not (in $authorOnlyKeys $key) -}}
+            {{- errorf `Unknown field %q in %s: accepted fields are %s. ("twitter" is no longer used.)` $key $filePath (delimit ($authorOnlyKeys | append $profileKeys) ", ") -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- with $authorPage.Params.orcid -}}
+        {{- if not (findRE $orcidPattern .) -}}
+          {{- errorf `ORCID %q in %s is not of the form 0000-0002-1825-0097: use the bare identifier, without https://orcid.org/.` . $filePath -}}
+        {{- else -}}
+          {{- $orcidKey := md5 . -}}
+          {{- with index $orcidOwners $orcidKey -}}
+            {{- if not (in .names $name) -}}
+              {{- errorf `ORCID %q is given to both %q (%s) and %q (%s): probably a copy-paste error, fix the wrong one.` $authorPage.Params.orcid (index .names 0) .where $name $filePath -}}
+            {{- end -}}
+          {{- end -}}
+          {{- $orcidOwners = merge $orcidOwners (dict $orcidKey (dict "names" (slice $name) "where" $filePath)) -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if and (eq $lang $defaultLang) (not $isTeamMember) -}}
+        {{- with $authorPage.Params.github -}}
+          {{- $authorGithub := lower . -}}
+          {{- range $person := where $team "github" "ne" nil -}}
+            {{- if eq (lower $person.github) $authorGithub -}}
+              {{- errorf `%s has the GitHub handle %q of %q in data/team/team.json, but the name %q: use the same name in both files (and in the front matter of their posts), so that their author page uses their team data.` $filePath $authorGithub $person.name $name -}}
+            {{- end -}}
+          {{- end -}}
+          {{- range $entry := $otherPeople -}}
+            {{- $person := $entry.person -}}
+            {{- if and $person.github (eq (lower $person.github) $authorGithub) (not (in $entry.names $name)) -}}
+              {{- errorf `%s has the GitHub handle %q of %q in data/team/%s.json, but the name %q: add "alias": %q to their entry in data/team/%s.json (or use the same name in both files), so that their card links to their author page.` $filePath $authorGithub $person.name $entry.dataFile $name $name $entry.dataFile -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
