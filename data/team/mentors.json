@@ -20,6 +20,7 @@
   },
   {
     "name": "Erick Isaac Navarro Delgado",
+    "alias": "Erick Navarro Delgado",
     "link": "https://erick-navarrodelgado.netlify.app",
     "image": "/img/team/erick-navarro-delgado.jpg",
     "affiliation": "The University of British Columbia",
@@ -60,6 +61,7 @@
   },
   {
     "name": "Paola Corrales",
+    "alias": "Pao Corrales",
     "image": "/img/team/paola-corrales.png",
     "affiliation": "Australian National University & 21st century weather CoE",
     "roles": [

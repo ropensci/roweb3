@@ -10,7 +10,9 @@
         {{ if and (not $personalUrl) .orcid }}{{ $personalUrl = printf "https://orcid.org/%s" .orcid }}{{ end }}
         {{ $nameUrl := $personalUrl }}
         {{ $pictureUrl := $personalUrl }}
-        {{ with partial "people/author-page.html" .name }}
+        {{ $authorPage := partial "people/author-page.html" .name }}
+        {{ if and (not $authorPage) .alias }}{{ $authorPage = partial "people/author-page.html" .alias }}{{ end }}
+        {{ with $authorPage }}
           {{ $nameUrl = .RelPermalink }}
           {{ if in $.roles "staff" }}{{ $pictureUrl = .RelPermalink }}{{ end }}
         {{ end }}

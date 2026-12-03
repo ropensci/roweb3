@@ -230,6 +230,7 @@ The same data is used for the person's author page (matched on the name): their 
 Use exactly the same name in data/team/team.json, in the author files and in the front matter of their posts.
 
 The other files under data/team (champions, mentors, translators) use the same fields for the cards of the champions and multilingual-publishing pages.
+If someone's name there differs from the name in their author file (e.g. a full name), add "alias" with the author file's name, so that their card links to their author page. The build fails if an author file has the GitHub handle of such an entry but neither its name nor its alias.
 
 ### Author
 * Create a folder with the name of the author on content/author

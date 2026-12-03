@@ -267,6 +267,7 @@
   {
     "name": "Stacey Dorton",
     "affiliation": "Administrative Manager",
+    "link": "https://bids.berkeley.edu/people/stacey-dorton",
     "image": "/img/team/stacey.jpg",
     "past_roles": [
       "staff"
@@ -652,7 +653,7 @@
   {
     "name": "Jouni Helske",
     "affiliation": "University of Jyväskylä, Finland",
-    "link": "jounihelske.netlify.app",
+    "link": "https://jounihelske.netlify.app",
     "github": "helske",
     "image": "/img/team/jouni-helske.jpg",
     "roles": [

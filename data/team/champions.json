@@ -71,6 +71,7 @@
   },
   {
     "name": "Linda Jazmín Cabrera Orellana",
+    "alias": "Linda Cabrera Orellana",
     "link": "https://www.linkedin.com/in/lindateachtech/",
     "image": "/img/team/linda-cabrera-orellana.png",
     "affiliation": "SIDN Digital Thinking",
@@ -101,6 +102,7 @@
   },
   {
     "name": "Patricia Andrea Loto",
+    "alias": "Patricia A. Loto",
     "link": "https://patricia-loto.netlify.app/",
     "image": "/img/team/patricia-loto.jpg",
     "affiliation": "Facultad de Ciencias Exactas y Naturales y Agrimensura, Universidad Nacional del Nordeste / Lotería Chaqueña",
@@ -130,6 +132,7 @@
   },
   {
     "name": "Erick Isaac Navarro Delgado",
+    "alias": "Erick Navarro Delgado",
     "link": "https://erick-navarrodelgado.netlify.app",
     "image": "/img/team/erick-navarro-delgado.jpg",
     "affiliation": "The University of British Columbia",
@@ -150,6 +153,7 @@
   },
   {
     "name": "Lucía Inés Rodríguez Planes",
+    "alias": "Lucía Rodríguez-Planes",
     "image": "/img/team/lucia-ines-rodriguez-planes.jpeg",
     "affiliation": "Administración de Parques Nacionales, Universidad Nacional de Tierra del Fuego",
     "roles": [
@@ -159,6 +163,7 @@
   },
   {
     "name": "Maria Valentina Clavijo Mesa",
+    "alias": "Valentina Clavijo Mesa",
     "image": "/img/team/maria-valentina-clavijo-mesa.png",
     "affiliation": "LASAR3",
     "roles": [
@@ -187,6 +192,7 @@
   },
   {
     "name": "Soledad Andrea Araya Orrego",
+    "alias": "Soledad Araya Orrego",
     "image": "/img/team/soledad-araya.jpeg",
     "affiliation": "Pontificia Universidad Católica de Chile, Dirección de Estudios Sociales de la Facultad de Ciencias Sociales.",
     "roles": [
@@ -283,6 +289,7 @@
   },
   {
     "name": "Paola Corrales",
+    "alias": "Pao Corrales",
     "link": "https://paocorrales.github.io/",
     "image": "/img/team/paola-corrales.png",
     "affiliation": "Centro de Investigaciones del Mar y la Atmósfera - UBA - CONICET",
@@ -305,6 +312,7 @@
   },
   {
     "name": "Marcos Miguel Prunello",
+    "alias": "Marcos Prunello",
     "affiliation": "School of Statistics at the National University of Rosario, Argentina.",
     "image": "/img/team/marcos-prunello-mentee.jpg",
     "roles": [
