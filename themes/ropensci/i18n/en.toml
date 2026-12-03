@@ -512,3 +512,12 @@
 
 [Thanks-to-reviewers]
   other = 'Thanks a lot to all reviewers!'
+
+[Our-guest-editors]
+  other = 'Our guest editors'
+
+[Thanks-to-guest-editors]
+  other = 'Thanks a lot to our guest editors, who handled submissions alongside the editorial team!'
+
+[submission-number]
+  other = 'submission {{ .Number }}'

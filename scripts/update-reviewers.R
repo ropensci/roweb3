@@ -1,5 +1,6 @@
-# Update data/reviewers/reviewers.json, the list of software peer reviewers
-# shown on the software-review page, from the reviews table in Airtable.
+# Update data/reviewers/reviewers.json and data/reviewers/guest-editors.json,
+# the lists of software peer reviewers and guest editors shown on the
+# software-review page, from Airtable.
 # Run from the repository root: Rscript scripts/update-reviewers.R
 # Runs weekly in .github/workflows/update-reviewers.yml, which opens a PR.
 #
@@ -10,12 +11,17 @@
 #
 # - The reviewer field of the reviews table links to the reviewers table,
 #   which holds the GitHub logins.
+# - Guest editors are the people of the reviewers table whose editor field
+#   includes "Guest" (current or former guests), and the people linked from
+#   the guest-editors table, which lists the submissions they handled.
+#   The software-review page leaves out those who are also current or former
+#   editors in data/team/team.json.
 # - Rows without a review URL (pending reviews) are skipped.
 # - The review date is the Airtable date or, if empty, the date of the
 #   review comment on GitHub. Dates are reused from the existing JSON
 #   so that only new reviews need a GitHub API call.
 # - Names are fetched from GitHub profiles on every run, never reused from
-#   the existing JSON: people change their names, and an old name could
+#   the existing JSONs: people change their names, and an old name could
 #   deadname someone. Without a profile name, the GitHub login is shown.
 
 # Airtable table and field names ----
@@ -26,9 +32,13 @@ reviews_fields <- c(
   date = "review_date"
 )
 reviewers_table <- "reviewers-prod"
-reviewers_fields <- c(github = "github")
+reviewers_fields <- c(github = "github", editor = "editor")
+guest_tag <- "Guest"
+guest_editors_table <- "guest-editors"
+guest_editors_fields <- c(editor = "guest-editor", submission = "submission")
 
 output_path <- "data/reviewers/reviewers.json"
+guest_editors_path <- "data/reviewers/guest-editors.json"
 
 # Airtable records ----
 airtable_id <- Sys.getenv("AIRTABLE_ID")
@@ -100,6 +110,8 @@ review_records <- fetch_records(reviews_table)
 check_fields(review_records, reviews_fields, reviews_table)
 reviewer_records <- fetch_records(reviewers_table)
 check_fields(reviewer_records, reviewers_fields, reviewers_table)
+guest_editor_records <- fetch_records(guest_editors_table)
+check_fields(guest_editor_records, guest_editors_fields, guest_editors_table)
 
 login_by_record_id <- setNames(
   vapply(reviewer_records, field_value, "", reviewers_fields[["github"]]),
@@ -215,14 +227,81 @@ if (any(no_date)) {
 }
 reviews <- reviews[!no_date, ]
 
-# Names ----
-profile_name <- function(login) {
-  profile <- tryCatch(
-    gh::gh("GET /users/{username}", username = login),
-    error = function(e) NULL
+# Guest editors ----
+linked_login <- function(record_id) {
+  if (record_id %in% names(login_by_record_id)) {
+    sub("^@", "", login_by_record_id[[record_id]])
+  } else {
+    ""
+  }
+}
+
+submission_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
+submission_url <- function(record) {
+  value <- field_value(record, guest_editors_fields[["submission"]])
+  url_match <- regmatches(value, regexpr(submission_url_pattern, value))
+  if (length(url_match) == 0) "" else url_match
+}
+guest_submissions <- data.frame(
+  github = vapply(
+    guest_editor_records,
+    \(record) linked_login(field_value(record, guest_editors_fields[["editor"]])),
+    ""
+  ),
+  submission = vapply(guest_editor_records, submission_url, "")
+)
+incomplete <- guest_submissions$github == "" | guest_submissions$submission == ""
+if (any(incomplete)) {
+  warning(
+    sprintf(
+      "%d row(s) of the Airtable table %s without a guest editor GitHub login or a submission URL, skipped.",
+      sum(incomplete),
+      guest_editors_table
+    ),
+    call. = FALSE
   )
-  name <- trimws(profile$name %||% "")
-  if (nzchar(name)) name else login
+}
+guest_submissions <- guest_submissions[!incomplete, ]
+
+is_tagged_guest <- vapply(
+  reviewer_records,
+  \(record) guest_tag %in% unlist(record$fields[[reviewers_fields[["editor"]]]]),
+  NA
+)
+tagged_logins <- vapply(
+  reviewer_records[is_tagged_guest],
+  \(record) linked_login(record$id),
+  ""
+)
+if (any(tagged_logins == "")) {
+  warning(
+    sprintf(
+      "%d guest editor(s) without a GitHub login in the Airtable table %s, skipped.",
+      sum(tagged_logins == ""),
+      reviewers_table
+    ),
+    call. = FALSE
+  )
+}
+
+guest_logins <- c(tagged_logins, guest_submissions$github)
+guest_logins <- guest_logins[guest_logins != ""]
+guest_logins <- guest_logins[!duplicated(tolower(guest_logins))]
+
+# Names ----
+# Cached so that people who are both reviewers and guest editors are fetched once.
+names_by_login <- new.env()
+profile_name <- function(login) {
+  key <- tolower(login)
+  if (is.null(names_by_login[[key]])) {
+    profile <- tryCatch(
+      gh::gh("GET /users/{username}", username = login),
+      error = function(e) NULL
+    )
+    name <- trimws(profile$name %||% "")
+    names_by_login[[key]] <- if (nzchar(name)) name else login
+  }
+  names_by_login[[key]]
 }
 
 reviewer_keys <- unique(tolower(reviews$github))
@@ -239,21 +318,55 @@ reviewers <- lapply(reviewer_keys, function(key) {
   )
 })
 
+issue_number <- function(url) as.integer(sub(".*/issues/", "", url))
+guest_editors <- lapply(guest_logins, function(login) {
+  own_submissions <- unique(
+    guest_submissions$submission[tolower(guest_submissions$github) == tolower(login)]
+  )
+  list(
+    github = login,
+    name = profile_name(login),
+    # as.list() keeps a single submission as a JSON array.
+    submissions = as.list(own_submissions[order(issue_number(own_submissions))])
+  )
+})
+
 # Sort by name, ignoring case and accents ----
 sort_key <- function(x) tolower(iconv(x, "UTF-8", "ASCII//TRANSLIT", sub = ""))
-names_and_logins <- vapply(
-  reviewers,
-  \(r) paste(sort_key(r$name), tolower(r$github)),
-  ""
-)
-reviewers <- reviewers[order(names_and_logins, method = "radix")]
+sort_by_name <- function(people) {
+  names_and_logins <- vapply(
+    people,
+    \(person) paste(sort_key(person$name), tolower(person$github)),
+    ""
+  )
+  people[order(names_and_logins, method = "radix")]
+}
 
+# Write ----
 dir.create(dirname(output_path), showWarnings = FALSE, recursive = TRUE)
-jsonlite::write_json(reviewers, output_path, auto_unbox = TRUE, pretty = TRUE)
+jsonlite::write_json(
+  sort_by_name(reviewers),
+  output_path,
+  auto_unbox = TRUE,
+  pretty = TRUE
+)
 message(
   length(reviewers),
   " reviewers, ",
   nrow(reviews),
   " reviews written to ",
   output_path
+)
+jsonlite::write_json(
+  sort_by_name(guest_editors),
+  guest_editors_path,
+  auto_unbox = TRUE,
+  pretty = TRUE
+)
+message(
+  length(guest_editors),
+  " guest editors, ",
+  nrow(guest_submissions),
+  " submissions written to ",
+  guest_editors_path
 )

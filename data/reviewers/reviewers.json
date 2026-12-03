@@ -784,6 +784,16 @@
     ]
   },
   {
+    "github": "dajmcdon",
+    "name": "Daniel McDonald",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/808#issuecomment-7049614965",
+        "date": "2026-11-20"
+      }
+    ]
+  },
+  {
     "github": "nuest",
     "name": "Daniel Nüst",
     "reviews": [
@@ -2656,6 +2666,16 @@
     ]
   },
   {
+    "github": "mariameraz",
+    "name": "María Alejandra Meraz",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/824#issuecomment-7116619582",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
     "github": "mpaulacaldas",
     "name": "María Paula Caldas",
     "reviews": [
@@ -3528,6 +3548,10 @@
       {
         "url": "https://github.com/ropensci/software-review/issues/522#issuecomment-1404603154",
         "date": "2023-01-26"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/775#issuecomment-7021406904",
+        "date": "2026-11-19"
       }
     ]
   },

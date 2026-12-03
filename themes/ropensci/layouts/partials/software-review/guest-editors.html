@@ -1,0 +1,70 @@
+{{- /*
+  "Our guest editors" section of the software-review page:
+  each guest editor links to their GitHub profile, followed by links to the
+  submissions they handled, if any.
+  Context: none, reads data/reviewers/guest-editors.json
+  (written by scripts/update-reviewers.R from Airtable) and data/team/team.json.
+  Leaves out the current and former editors of data/team/team.json (same GitHub
+  login, ignoring case), who are listed in the sections above, and renders
+  nothing if no guest editor is left.
+  Fails the build if the file is missing, or if a guest editor lacks a github
+  or name entry, or has a submission URL that is not a GitHub issue.
+*/ -}}
+{{- $allGuestEditors := index hugo.Data.reviewers "guest-editors" -}}
+{{- $howToFix := "Run scripts/update-reviewers.R to regenerate data/reviewers/guest-editors.json." -}}
+{{- if eq $allGuestEditors nil -}}
+  {{- errorf "data/reviewers/guest-editors.json is missing. %s" $howToFix -}}
+{{- end -}}
+
+{{- $teamEditors := (where hugo.Data.team.team "roles" "intersect" (slice "editor")) | append
+  (where hugo.Data.team.team "past_roles" "intersect" (slice "editor"))
+-}}
+{{- $teamEditorLogins := slice -}}
+{{- range $editor := $teamEditors -}}
+  {{- with $editor.github -}}
+    {{- $teamEditorLogins = $teamEditorLogins | append (lower .) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $guestEditors := slice -}}
+{{- range $guestEditor := $allGuestEditors -}}
+  {{- if not (and $guestEditor.github $guestEditor.name) -}}
+    {{- errorf "Guest editor %q (GitHub %q) in data/reviewers/guest-editors.json lacks a github or name entry. %s" $guestEditor.name $guestEditor.github $howToFix -}}
+  {{- end -}}
+  {{- range $submission := $guestEditor.submissions -}}
+    {{- if not (findRE `^https://github\.com/[^/]+/[^/]+/issues/[0-9]+$` $submission) -}}
+      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission $guestEditor.github $howToFix -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not (in $teamEditorLogins (lower $guestEditor.github)) -}}
+    {{- $guestEditors = $guestEditors | append $guestEditor -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if $guestEditors }}
+<div class="row about-block">
+  <div class="col-md-3 text-md-right">
+    <h4 class="about-block__title" id="guest-editors">
+      {{ i18n "Our-guest-editors" }}
+    </h4>
+  </div>
+  <div class="col-md-9 about-block__text">
+    <p>{{ i18n "Thanks-to-guest-editors" }}</p>
+    <p>
+      {{- range $guestEditorIndex, $guestEditor := $guestEditors -}}
+        {{- if $guestEditorIndex }} · {{ end -}}
+        <a href="https://github.com/{{ $guestEditor.github }}">{{ $guestEditor.name }}</a>
+        {{- with $guestEditor.submissions }} (
+          {{- range $submissionIndex, $submission := $guestEditor.submissions -}}
+            {{- if $submissionIndex }}, {{ end -}}
+            <a href="{{ $submission }}">
+              {{- i18n "submission-number" (dict "Number" (path.Base $submission)) -}}
+            </a>
+          {{- end -}}
+          )
+        {{- end -}}
+      {{- end -}}
+    </p>
+  </div>
+</div>
+{{- end }}
