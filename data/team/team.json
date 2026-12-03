@@ -144,7 +144,7 @@
   {
     "name": "Mark Padgham",
     "affiliation": "Software Review Lead",
-    "link": "https://mpadge.github.io/",
+    "link": "https://mpadge.eu/",
     "image": "/img/team/mark-padgham.jpg",
     "past_roles": [
       "staff",
@@ -402,7 +402,7 @@
       "editor"
     ],
     "generalreview": true,
-    "mastodon": "https://fosstolaura ddon.org/@ldecicco",
+    "mastodon": "https://orcid.org/0000-0002-9254-9740",
     "github": "ldecicco-USGS",
     "eic": [
       {
@@ -500,7 +500,6 @@
   },
   {
     "name": "Jeff Hollister",
-    "link": "https://jwhollister.com/",
     "image": "/img/team/jeff-hollister.jpg",
     "affiliation": "US Environmental Protection Agency",
     "past_roles": [
@@ -508,7 +507,6 @@
     ],
     "alumnus": true,
     "generalreview": true,
-    "mastodon": "https://fosstodon.org/@jhollist",
     "github": "jhollist",
     "eic": [
       {
@@ -562,7 +560,7 @@
   {
     "name": "Stephanie Hicks",
     "github": "stephaniehicks",
-    "link": "https://wworcid stepw.stephaniehicks.com/",
+    "link": "https://www.stephaniehicks.com/",
     "image": "/img/team/stephanie-hicks.jpg",
     "affiliation": "Johns Hopkins University",
     "past_roles": [
@@ -680,7 +678,6 @@
   {
     "name": "Margaret Siple",
     "affiliation": "NOAA AFSC Groundfish Assessment Program - RACE division",
-    "link": "http://www.margaretsiple.com/",
     "image": "/img/team/margaret-siple.jpg",
     "roles": [
       "editor"
@@ -859,7 +856,6 @@
   },
   {
     "name": "Dan Sholler",
-    "link": "/blog/2017/06/30/postdoc_dan_sholler",
     "image": "/img/team/dan-sholler.jpg",
     "past_roles": [
       "postdoc"
