@@ -1,14 +1,13 @@
 # Updates data/reviewers/reviewers.json (reviewers on the software-review page)
-# from Airtable every week, and opens or updates a PR asking the
-# ropensci/admin team for a review (round robin is set in the team's settings).
+# from Airtable every week, and opens or updates a PR mentioning the
+# ropensci/admin team.
 # If it fails, it reopens (or comments on) its single failure issue, pinging
 # ropensci/admin; it creates that issue only the first time.
 #
-# Secrets:
-# - AIRTABLE_ID, AIRTABLE_API_KEY: see scripts/update-reviewers.R.
-# - REVIEWERS_UPDATE_TOKEN: a token that can push branches, open PRs and issues
-#   on this repository, and read the org's teams (GITHUB_TOKEN can't request
-#   reviews from a team).
+# Secrets: AIRTABLE_ID, AIRTABLE_API_KEY (see scripts/update-reviewers.R).
+# Everything else uses GITHUB_TOKEN, which needs "Allow GitHub Actions to create
+# and approve pull requests" in the repository settings. It cannot request
+# reviews from a team, hence the mention.
 on:
   schedule:
     - cron: '0 6 * * 1'
@@ -17,7 +16,9 @@ on:
 name: Update reviewers
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
+  issues: write
 
 concurrency:
   group: update-reviewers
@@ -50,16 +51,14 @@ jobs:
       - name: Open or update the PR
         uses: peter-evans/create-pull-request@v7
         with:
-          token: ${{ secrets.REVIEWERS_UPDATE_TOKEN }}
           branch: update-reviewers
           add-paths: data/reviewers/reviewers.json
           commit-message: Update reviewers from Airtable
           title: Update reviewers from Airtable
           body: |
-            Weekly update of `data/reviewers/reviewers.json` by `scripts/update-reviewers.R`
+            @ropensci/admin weekly update of `data/reviewers/reviewers.json` by `scripts/update-reviewers.R`
             ([workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})).
             Check the run's warnings for reviews skipped because of incomplete data in Airtable.
-          team-reviewers: admin
           delete-branch: true
 
       # A single issue for all failures: reopened (or commented on, if still open)
@@ -67,7 +66,7 @@ jobs:
       - name: Reopen or update the issue about failures
         if: failure()
         env:
-          GH_TOKEN: ${{ secrets.REVIEWERS_UPDATE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -77,7 +76,7 @@ jobs:
             --jq "map(select(.title == \"$title\")) | first | select(. != null) | \"\(.number) \(.state)\"") || true
           message="@ropensci/admin the weekly update of the reviewers listed on the software-review page failed: $RUN_URL
 
-          Look at the step logs. Common causes: an expired or missing secret (\`AIRTABLE_ID\`, \`AIRTABLE_API_KEY\`, \`REVIEWERS_UPDATE_TOKEN\`), or a renamed Airtable table or field (see the constants at the top of \`scripts/update-reviewers.R\`).
+          Look at the step logs. Common causes: an expired or missing secret (\`AIRTABLE_ID\`, \`AIRTABLE_API_KEY\`), or a renamed Airtable table or field (see the constants at the top of \`scripts/update-reviewers.R\`).
 
           Close this issue once the workflow runs again: it is reopened at the next failure."
           if [ -z "$issue" ]; then
