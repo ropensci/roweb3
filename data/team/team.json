@@ -1,7 +1,7 @@
 [
   {
     "name": "Noam Ross",
-    "url": "https://www.noamross.net/",
+    "link": "https://www.noamross.net",
     "image": "/img/team/noam_ross.png",
     "affiliation": "Executive Director",
     "roles": [
@@ -14,10 +14,9 @@
     ],
     "generalreview": true,
     "mastodon": "https://ecoevo.social/@noamross",
-    "linkedin": "https://www.linkedin.com/in/noamross",
+    "linkedin": "noamross",
     "github": "noamross",
     "bluesky": "noamross.net",
-    "home": "/author/noam-ross",
     "eic": [
       {
         "start": "2018-04-01",
@@ -35,11 +34,12 @@
         "start": "2023-08-01",
         "end": "2023-10-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-2136-0000"
   },
   {
     "name": "Karthik Ram",
-    "url": "/author/karthik-ram",
+    "link": "https://inundata.org/",
     "image": "/img/team/karthik-ram.png",
     "affiliation": "Advisor",
     "roles": [
@@ -49,22 +49,22 @@
     "past_roles": [
       "editor"
     ],
-    "twitter": "_inundata",
     "mastodon": "https://mastodon.social/@inundata",
-    "linkedin": "https://www.linkedin.com/in/karthik-ram-93334954",
+    "linkedin": "karthik-ram-93334954",
     "github": "karthik",
-    "home": "https://inundata.org/",
     "eic": [
       {
         "start": "2018-01-01",
         "end": "2018-03-01"
       }
-    ]
+    ],
+    "bluesky": "karthik.io",
+    "orcid": "0000-0002-0233-1757"
   },
   {
     "name": "Scott Chamberlain",
     "affiliation": "Technical Lead",
-    "url": "/author/scott-chamberlain",
+    "link": "https://scottchamberlain.info/",
     "image": "/img/team/scott.jpg",
     "past_roles": [
       "staff",
@@ -74,9 +74,7 @@
     ],
     "alumnus": true,
     "generalreview": true,
-    "twitter": "sckottie",
     "github": "sckott",
-    "home": "/author/scott-chamberlain/",
     "eic": [
       {
         "start": "2017-09-01",
@@ -86,11 +84,12 @@
         "start": "2018-10-01",
         "end": "2019-02-01"
       }
-    ]
+    ],
+    "mastodon": "https://hachyderm.io/@sckottie",
+    "orcid": "0000-0003-1444-9135"
   },
   {
     "name": "Jeroen Ooms",
-    "url": "/author/jeroen-ooms",
     "image": "/img/team/jeroen_ooms.jpg",
     "affiliation": "Lead Infrastructure Engineer",
     "roles": [
@@ -101,30 +100,28 @@
     "leads": [
       "r-universe"
     ],
-    "twitter": "opencpu",
     "mastodon": "https://fosstodon.org/@jeroenooms",
     "bluesky": "jeroenooms.bsky.social",
     "github": "jeroen",
-    "home": "/author/jeroen-ooms",
-    "linkedin": "https://www.linkedin.com/in/datajeroen"
+    "linkedin": "datajeroen",
+    "orcid": "0000-0002-4035-0289"
   },
   {
     "name": "Stefanie Butland",
     "affiliation": "Community Manager",
-    "url": "/author/stefanie-butland",
     "image": "/img/team/stefanie_butland.jpg",
     "past_roles": [
       "staff"
     ],
     "alumnus": true,
-    "twitter": "StefanieButland",
     "github": "stefaniebutland",
-    "home": "/author/stefanie-butland"
+    "orcid": "0000-0002-5427-8951",
+    "linkedin": "stefaniebutland"
   },
   {
     "name": "Yanina Bellini Saibene",
     "affiliation": "Community Manager",
-    "url": "/author/yanina-bellini-saibene/",
+    "link": "https://yabellini.netlify.app/",
     "image": "/img/team/yanina-bellini-saibene.jpg",
     "roles": [
       "staff",
@@ -139,15 +136,15 @@
       "blog"
     ],
     "mastodon": "https://rstats.me/@yabellini",
-    "linkedin": "https://www.linkedin.com/in/yabellini",
+    "linkedin": "yabellini",
     "bluesky": "yabellini.bsky.social",
     "github": "yabellini",
-    "home": "/author/yanina-bellini-saibene/"
+    "orcid": "0000-0002-4522-7466"
   },
   {
     "name": "Mark Padgham",
     "affiliation": "Software Review Lead",
-    "url": "/author/mark-padgham",
+    "link": "https://mpadge.github.io/",
     "image": "/img/team/mark-padgham.jpg",
     "past_roles": [
       "staff",
@@ -158,18 +155,17 @@
     "mastodon": "https://nerdculture.de/@mpadge",
     "bluesky": "mpadge.bsky.social",
     "github": "mpadge",
-    "home": "/author/mark-padgham",
     "eic": [
       {
         "start": "2025-05-01",
         "end": "2025-07-31"
       }
-    ]
+    ],
+    "orcid": "0000-0003-2172-5265"
   },
   {
     "name": "Maëlle Salmon",
     "affiliation": "Research Software Engineer",
-    "url": "/author/maëlle-salmon",
     "image": "/img/team/maelle_salmon.jpg",
     "credit": "Photo Julie Noury Soyer https://www.photographe-julienourysoyer.com/",
     "roles": [
@@ -186,7 +182,6 @@
     "generalreview": true,
     "mastodon": "https://mastodon.social/@maelle",
     "github": "maelle",
-    "home": "/author/maëlle-salmon",
     "bluesky": "masalmon.eu",
     "eic": [
       {
@@ -205,11 +200,14 @@
         "start": "2023-05-01",
         "end": "2023-07-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-2815-0399",
+    "gitlab": "maelle",
+    "keybase": "maelle_salmon"
   },
   {
     "name": "Steffi LaZerte",
-    "url": "/author/steffi-lazerte/",
+    "link": "https://steffilazerte.ca",
     "image": "/img/team/steffi-lazerte.jpg",
     "affiliation": "Community Engineer",
     "roles": [
@@ -225,15 +223,14 @@
       "champions",
       "multilingual-publishing"
     ],
-    "twitter": "steffilazerte",
     "mastodon": "https://fosstodon.org/@steffilazerte",
-    "linkedin": "https://www.linkedin.com/in/steffi-lazerte",
+    "linkedin": "steffi-lazerte",
     "github": "steffilazerte",
-    "home": "/author/steffi-lazerte"
+    "orcid": "0000-0002-7690-8360",
+    "bluesky": "steffilazerte.bsky.social"
   },
   {
     "name": "Mauro Lepore",
-    "url": "https://github.com/maurolepore/",
     "image": "/img/team/mauro-lepore.jpg",
     "affiliation": "Peer Review Manager",
     "roles": [
@@ -245,9 +242,8 @@
       "software-review"
     ],
     "generalreview": true,
-    "linkedin": "https://www.linkedin.com/in/mauro-lepore/",
+    "linkedin": "mauro-lepore",
     "github": "maurolepore",
-    "home": "/author/mauro-lepore",
     "eic": [
       {
         "start": "2023-02-01",
@@ -265,7 +261,8 @@
         "start": "2026-11-01",
         "end": "2027-01-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-1986-7988"
   },
   {
     "name": "Stacey Dorton",
@@ -278,54 +275,49 @@
   },
   {
     "name": "Carl Boettiger",
-    "url": "https://carlboettiger.info/",
+    "link": "https://carlboettiger.info/",
     "image": "/img/team/carl.jpg",
     "affiliation": "University of California, Berkeley",
     "roles": [
       "co-founder",
       "strategic advisor"
     ],
-    "twitter": "cboettig",
     "github": "cboettig",
-    "home": "https://www.carlboettiger.info/"
+    "orcid": "0000-0002-1642-628X"
   },
   {
     "name": "Jenny Bryan",
-    "url": "https://jennybryan.org/",
+    "link": "https://jennyusethicrbryan.org/",
     "image": "/img/team/jenny_bryan.jpg",
     "affiliation": "Posit",
     "roles": [
       "strategic advisor"
     ],
-    "twitter": "JennyBryan",
     "github": "jennybc",
-    "home": "https://jennybryan.org/"
+    "orcid": "0000-0002-6983-2759"
   },
   {
     "name": "Rich FitzJohn",
-    "url": "https://richfitz.github.io/",
+    "link": "https://richfitz.github.io",
     "image": "/img/team/rich-fitzjohn.jpg",
     "affiliation": "Imperial College London",
     "roles": [
       "strategic advisor"
     ],
-    "twitter": "rgfitzjohn",
     "github": "richfitz",
-    "home": "https://richfitz.github.io/"
+    "orcid": "0000-0001-8888-3837"
   },
   {
     "name": "Anna Krystalli",
-    "url": "http://annakrystalli.me/",
+    "link": "https://annakrystalli.me/",
     "image": "/img/team/anna-krystalli.jpg",
     "affiliation": "Research Software Engineering consultant / Data Scientist",
     "past_roles": [
       "editor"
     ],
     "generalreview": true,
-    "twitter": "annakrystalli",
     "mastodon": "https://fosstodon.org/@annakrystalli",
     "github": "annakrystalli",
-    "home": "https://annakrystalli.me/",
     "alumnus": true,
     "eic": [
       {
@@ -340,31 +332,31 @@
         "start": "2022-11-01",
         "end": "2023-01-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-2378-4915"
   },
   {
     "name": "Lincoln Mullen",
     "github": "lmullen",
-    "url": "https://lincolnmullen.com/",
+    "link": "https://lincolnmullen.com",
     "image": "/img/team/lincoln-mullen.jpg",
     "affiliation": "George Mason University",
     "past_roles": [
       "editor"
     ],
     "generalreview": true,
-    "alumnus": true
+    "alumnus": true,
+    "orcid": "0000-0001-5103-6917"
   },
   {
     "name": "Brooke Anderson",
-    "url": "http://csu-cvmbs.colostate.edu/academics/erhs/Pages/brooke-anderson.aspx",
+    "link": "https://vetmedbiosci.colostate.edu/erhs/directory/member/?id=brooke-anderson-35248",
     "image": "/img/team/brooke-anderson.jpg",
     "affiliation": "Colorado State University",
     "past_roles": [
       "editor"
     ],
-    "twitter": "gbwanderson",
     "github": "geanders",
-    "home": "http://csu-cvmbs.colostate.edu/academics/erhs/Pages/brooke-anderson.aspx",
     "generalreview": true,
     "alumnus": true,
     "eic": [
@@ -372,11 +364,12 @@
         "start": "2020-07-02",
         "end": "2020-11-30"
       }
-    ]
+    ],
+    "orcid": "0000-0002-5012-9035"
   },
   {
     "name": "Melina Vidoni",
-    "url": "https://melvidoni.rbind.io/",
+    "link": "https://melvidoni.rbind.io/",
     "image": "/img/team/melina-vidoni.jpg",
     "affiliation": "RMIT University",
     "past_roles": [
@@ -384,10 +377,7 @@
     ],
     "generalreview": true,
     "alumnus": true,
-    "twitter": "melvidoni",
-    "mastodon": "https://mastodon.social/@drmelvidoni",
     "github": "melvidoni",
-    "home": "https://melvidoni.rbind.io/",
     "eic": [
       {
         "start": "2019-03-01",
@@ -401,18 +391,18 @@
         "start": "2020-12-01",
         "end": "2021-03-21"
       }
-    ]
+    ],
+    "orcid": "0000-0002-4099-1430"
   },
   {
     "name": "Laura DeCicco",
-    "url": "https://github.com/ldecicco-USGS",
     "image": "/img/team/laura-decicco.jpg",
     "affiliation": "USGS",
     "roles": [
       "editor"
     ],
     "generalreview": true,
-    "mastodon": "https://fosstodon.org/@ldecicco",
+    "mastodon": "https://fosstolaura ddon.org/@ldecicco",
     "github": "ldecicco-USGS",
     "eic": [
       {
@@ -427,11 +417,12 @@
         "start": "2025-08-01",
         "end": "2025-10-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-3915-9487"
   },
   {
     "name": "Julia Gustavsen",
-    "url": "https://www.juliagustavsen.com/",
+    "link": "https://www.juliagustavsen.com/",
     "image": "/img/team/julia-gustavsen.jpg",
     "affiliation": "Agroscope",
     "past_roles": [
@@ -439,9 +430,7 @@
     ],
     "alumnus": true,
     "generalreview": true,
-    "twitter": "JuliaGustavsen",
     "github": "jooolia",
-    "home": "https://www.juliagustavsen.com/",
     "eic": [
       {
         "start": "2022-02-01",
@@ -451,20 +440,19 @@
         "start": "2024-05-01",
         "end": "2024-07-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-4764-4802"
   },
   {
     "name": "Emily Riederer",
-    "url": "https://emilyriederer.netlify.com/",
+    "link": "https://emilyriederer.netlify.app",
     "image": "/img/team/emily-riederer.jpg",
     "affiliation": "Capital One",
     "roles": [
       "editor"
     ],
     "generalreview": true,
-    "twitter": "emilyriederer",
     "github": "emilyriederer",
-    "home": "https://emilyriederer.netlify.com/",
     "eic": [
       {
         "start": "2022-05-01",
@@ -478,11 +466,12 @@
         "start": "2026-02-01",
         "end": "2026-04-30"
       }
-    ]
+    ],
+    "orcid": "0000-0002-1788-7934"
   },
   {
     "name": "Adam Sparks",
-    "url": "https://adamhsparks.netlify.app/",
+    "link": "https://adamhsparks.netlify.app/",
     "image": "/img/team/adam-sparks.jpg",
     "affiliation": "Curtin University",
     "roles": [
@@ -492,7 +481,6 @@
     "stats": true,
     "mastodon": "https://rstats.me/@adamhsparks",
     "github": "adamhsparks",
-    "home": "https://adamhsparks.netlify.app/",
     "eic": [
       {
         "start": "2022-08-01",
@@ -506,11 +494,13 @@
         "start": "2026-08-01",
         "end": "2026-10-31"
       }
-    ]
+    ],
+    "linkedin": "adam-h-sparks",
+    "orcid": "0000-0002-0061-8359"
   },
   {
     "name": "Jeff Hollister",
-    "url": "https://jwhollister.com/",
+    "link": "https://jwhollister.com/",
     "image": "/img/team/jeff-hollister.jpg",
     "affiliation": "US Environmental Protection Agency",
     "past_roles": [
@@ -520,7 +510,6 @@
     "generalreview": true,
     "mastodon": "https://fosstodon.org/@jhollist",
     "github": "jhollist",
-    "home": "https://jwhollister.com/",
     "eic": [
       {
         "start": "2023-11-01",
@@ -530,11 +519,12 @@
         "start": "2025-11-01",
         "end": "2026-01-31"
       }
-    ]
+    ],
+    "orcid": "0000-0002-9254-9740"
   },
   {
     "name": "Ben Bolker",
-    "url": "https://ms.mcmaster.ca/~bolker/",
+    "link": "https://ms.mcmaster.ca/~bolker/",
     "image": "/img/team/ben-bolker.jpg",
     "affiliation": "McMaster University",
     "past_roles": [
@@ -543,8 +533,7 @@
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "bolkerb",
-    "home": "https://ms.mcmaster.ca/~bolker/"
+    "orcid": "0000-0002-2127-0443"
   },
   {
     "name": "Ted Hart",
@@ -553,12 +542,14 @@
     "past_roles": [
       "former core team member"
     ],
-    "alumnus": true
+    "alumnus": true,
+    "link": "https://github.com/emhart",
+    "github": "emhart"
   },
   {
     "name": "Rebecca Killick",
     "affiliation": "Lancaster University",
-    "url": "http://www.lancs.ac.uk/~killick/",
+    "link": "http://www.lancs.ac.uk/~killick/",
     "github": "rkillick",
     "image": "/img/team/rebecca-killick.jpg",
     "roles": [
@@ -566,12 +557,12 @@
       "editor"
     ],
     "stats": true,
-    "home": "http://www.lancs.ac.uk/~killick/"
+    "orcid": "0000-0003-0583-3960"
   },
   {
     "name": "Stephanie Hicks",
     "github": "stephaniehicks",
-    "url": "https://www.stephaniehicks.com/",
+    "link": "https://wworcid stepw.stephaniehicks.com/",
     "image": "/img/team/stephanie-hicks.jpg",
     "affiliation": "Johns Hopkins University",
     "past_roles": [
@@ -580,14 +571,12 @@
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "stephaniehicks",
-    "home": "https://www.stephaniehicks.com/"
+    "orcid": "0000-0002-7858-0231"
   },
   {
     "name": "Paula Moraga",
     "github": "Paula-Moraga",
     "affiliation": "King Abdullah University of Science and Technology",
-    "url": "https://www.paulamoraga.com/",
     "image": "/img/team/paula-moraga.jpg",
     "past_roles": [
       "stat peer-review advisor",
@@ -595,13 +584,11 @@
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "Paula_Moraga_",
-    "home": "http://www.paulamoraga.com/"
+    "orcid": "0000-0001-5266-0201"
   },
   {
     "name": "Leonardo Collado-Torres",
     "affiliation": "Lieber Institute for Brain Development",
-    "url": "https://lcolladotor.github.io",
     "image": "/img/team/leo-torres.png",
     "past_roles": [
       "stat peer-review advisor",
@@ -609,14 +596,13 @@
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "lcolladotor",
     "github": "lcolladotor",
-    "home": "https://lcolladotor.github.io"
+    "orcid": "0000-0003-2140-308X"
   },
   {
     "name": "Toby Hocking",
     "affiliation": "Université de Sherbrooke",
-    "url": "http://tdhock.github.io/",
+    "link": "http://tdhock.github.io/",
     "github": "tdhock",
     "image": "/img/team/toby-hocking.jpg",
     "roles": [
@@ -624,278 +610,293 @@
       "editor"
     ],
     "stats": true,
-    "home": "https://tdhock.github.io"
+    "orcid": "0000-0002-3146-0865"
   },
   {
     "name": "Max Kuhn",
     "affiliation": "Posit",
-    "url": "http://appliedpredictivemodeling.com/",
+    "link": "http://appliedpredictivemodeling.com/",
     "image": "/img/team/max-kuhn.jpg",
     "past_roles": [
       "stat peer-review advisor"
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "topepos",
-    "home": "https://appliedpredictivemodeling.com/"
+    "orcid": "0000-0003-2402-136X"
   },
   {
     "name": "Martin Morgan",
     "affiliation": "Roswell Park Comprehensive Cancer Center",
-    "url": "https://www.roswellpark.org/martin-morgan",
+    "link": "https://mtmorgan.github.io/",
     "image": "/img/team/martin-morgan.jpg",
     "past_roles": [
       "stat peer-review advisor"
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "mt_morgan",
-    "home": "https://www.roswellpark.org/martin-morgan"
+    "orcid": "0000-0002-5874-8148"
   },
   {
     "name": "Emi Tanaka",
     "github": "emitanaka",
     "affiliation": "Biological Data Science Institute, Australian National University",
-    "url": "https://emitanaka.org/",
+    "link": "https://emitanaka.org/",
     "image": "/img/team/emi-tanaka.jpg",
     "past_roles": [
       "editor"
     ],
     "stats": true,
     "alumnus": true,
-    "twitter": "statsgen",
-    "home": "https://emitanaka.org/"
+    "mastodon": "https://fosstodon.org/@emitanaka",
+    "linkedin": "emitanaka",
+    "orcid": "0000-0002-1455-259X"
   },
   {
     "name": "Jouni Helske",
     "affiliation": "University of Jyväskylä, Finland",
-    "url": "https://jounihelske.netlify.app/",
+    "link": "jounihelske.netlify.app",
     "github": "helske",
     "image": "/img/team/jouni-helske.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "twitter": "jouni_helske",
-    "home": "https://jounihelske.netlify.app/"
+    "orcid": "0000-0001-7130-793X",
+    "mastodon": "https://fediscience.org/@jouni_helske"
   },
   {
     "name": "Beatriz Milz",
     "affiliation": "Federal University of ABC (UFABC), Brazil",
-    "url": "https://beamilz.com/",
+    "link": "https://beamilz.com/",
     "image": "/img/team/beatriz-milz.jpeg",
     "roles": [
       "editor"
     ],
     "generalreview": true,
     "github": "beatrizmilz",
-    "home": "https://beamilz.com/"
+    "orcid": "0000-0002-3064-4486",
+    "linkedin": "beatrizmilz"
   },
   {
     "name": "Margaret Siple",
     "affiliation": "NOAA AFSC Groundfish Assessment Program - RACE division",
-    "url": "https://github.com/MargaretSiple-NOAA",
+    "link": "http://www.margaretsiple.com/",
     "image": "/img/team/margaret-siple.jpg",
     "roles": [
       "editor"
     ],
     "generalreview": true,
     "github": "MargaretSiple-NOAA",
-    "home": "https://github.com/MargaretSiple-NOAA"
+    "orcid": "0000-0002-4260-9856"
   },
   {
     "name": "Nima Hejazi",
     "affiliation": "Harvard Chan School of Public Health",
-    "linkedin": "https://linkedin.com/in/nshejazi",
+    "linkedin": "nshejazi",
     "github": "nhejazi",
     "bluesky": "nimahejazi.org",
-    "url": "https://nimahejazi.org/",
+    "link": "https://nimahejazi.org",
     "image": "/img/team/nima-hejazi.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://nimahejazi.org/"
+    "orcid": "0000-0002-7127-2789"
   },
   {
     "name": "Natalia da Silva",
     "affiliation": "Universidad de la República in Montevideo, Uruguay",
-    "linkedin": "https://www.linkedin.com/in/natalia-da-silva-770700a1/",
+    "linkedin": "natalia-da-silva-770700a1",
     "github": "natydasilva",
-    "url": "https://natydasilva.github.io/natydasilva/",
+    "link": "https://natydasilva.github.io/natydasilva/",
     "image": "/img/team/naty-dasilva.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://natydasilva.github.io/natydasilva/"
+    "orcid": "0000-0002-6031-7451"
   },
   {
     "name": "Andrew Heiss",
     "affiliation": "Georgia State University",
-    "linkedin": "https://www.linkedin.com/in/andrewheiss",
+    "linkedin": "andrewheiss",
     "github": "andrewheiss",
     "bluesky": "andrew.heiss.phd",
-    "url": "https://www.andrewheiss.com/",
+    "link": "https://www.andrewheiss.com",
     "image": "/img/team/andrew-heiss.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://www.andrewheiss.com/"
+    "orcid": "0000-0002-3948-3914"
   },
   {
     "name": "Lucy D'Agostino McGowan",
     "affiliation": "Wake Forest University",
     "github": "LucyMcGowan",
-    "url": "https://www.lucymcgowan.com/",
+    "link": "https://www.lucymcgowan.com/",
     "image": "/img/team/lucy-dagonstino-mcgowan.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://www.lucymcgowan.com/"
+    "orcid": "0000-0001-7297-9359",
+    "bluesky": "lucystats.bsky.social"
   },
   {
     "name": "Alec L. Robitaille",
     "affiliation": "Memorial University of Newfoundland and Labrador, Canada",
     "generalreview": true,
     "github": "robitalec",
-    "url": "https://robitalec.ca/",
+    "link": "http://robitalec.ca/",
     "image": "/img/team/alec-robitaille.png",
     "roles": [
       "editor"
     ],
-    "home": "https://robitalec.ca/"
+    "orcid": "0000-0002-4706-1762"
   },
   {
     "name": "Nicholas Tierney",
     "affiliation": "",
     "github": "njtierney",
-    "url": "https://www.njtierney.com/",
+    "link": "https://njtierney.com",
     "image": "/img/team/nick-tierney.jpg",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://www.njtierney.com/"
+    "orcid": "0000-0003-1460-8722"
   },
   {
     "name": "Joel Nitta",
     "affiliation": "Chiba University",
     "github": "joelnitta",
-    "url": "https://joelnitta.com/",
+    "link": "https://www.joelnitta.com/",
     "image": "/img/team/joel-nitta.png",
     "roles": [
       "editor"
     ],
     "stats": true,
-    "home": "https://joelnitta.com/"
+    "orcid": "0000-0003-4719-7472",
+    "mastodon": "https://fosstodon.org/@joelnitta"
   },
   {
     "name": "Ronny A. Hernández Mora",
     "affiliation": "",
     "generalreview": true,
-    "linkedin": "https://www.linkedin.com/in/ronny-hernandez-mora/",
+    "linkedin": "ronny-hernandez-mora",
     "github": "ronnyhdez",
-    "url": "https://ronnyale.com/",
     "image": "/img/team/ronny-hernandez-mora.png",
     "roles": [
       "editor"
     ],
-    "home": "https://ronnyale.com/"
+    "orcid": "0000-0001-6225-7096"
   },
   {
     "name": "Francisco Rodríguez-Sánchez",
     "affiliation": "Universidad de Sevilla, Spain",
-    "url": "https://frodriguezsanchez.net/",
+    "link": "https://frodriguezsanchez.net/",
     "image": "/img/team/francisco-rodriguez-sanchez.jpg",
     "roles": [
       "editor"
     ],
     "generalreview": true,
     "github": "Pakillo",
-    "home": "/author/francisco-rodriguez-sanchez/"
+    "orcid": "0000-0002-7981-1599",
+    "mastodon": "https://ecoevo.social/@frod_san",
+    "bluesky": "frodsan.bsky.social"
   },
   {
     "name": "Kelly Hondula",
-    "url": "https://www.sesync.org/users/khondula",
+    "link": "https://search.asu.edu/profile/4258692",
     "image": "/img/team/kelly-hondula.jpg",
     "affiliation": "University of Maryland, SESYNC",
     "roles": [
       "fellow"
-    ]
+    ],
+    "orcid": "0000-0002-1928-1442"
   },
   {
     "name": "Zachary Foster",
-    "url": "https://github.com/zachary-foster",
     "image": "/img/team/zachary-foster.jpg",
     "affiliation": "Oregon State University",
     "roles": [
       "fellow"
-    ]
+    ],
+    "github": "zachary-foster",
+    "orcid": "0000-0002-5075-0948"
   },
   {
     "name": "Sam Tyner",
-    "url": "https://sctyner.github.io/",
+    "link": "https://sctyner.github.io/",
     "image": "/img/team/sam-tyner.jpg",
     "affiliation": "Iowa State University, CSAFE",
     "roles": [
       "fellow"
-    ]
+    ],
+    "orcid": "0000-0001-5484-2957",
+    "github": "sctyner"
   },
   {
     "name": "Jon Zelner",
-    "url": "http://www.jonzelner.net/",
+    "link": "https://sph.umich.edu/faculty-profiles/zelner-jon.html",
     "image": "/img/team/jon-zelner.jpg",
     "affiliation": "University of Michigan",
     "roles": [
       "fellow"
-    ]
+    ],
+    "orcid": "0000-0002-0708-2008"
   },
   {
     "name": "Nick Golding",
-    "url": "https://github.com/goldingn",
     "image": "/img/team/nick-golding.jpg",
     "affiliation": "Curtin University, Perth, Australia",
     "roles": [
       "fellow"
-    ]
+    ],
+    "github": "goldingn",
+    "orcid": "0000-0001-8916-5570"
   },
   {
     "name": "Dan Sholler",
-    "url": "/authors/dan-sholler",
+    "link": "/blog/2017/06/30/postdoc_dan_sholler",
     "image": "/img/team/dan-sholler.jpg",
     "past_roles": [
       "postdoc"
     ],
-    "alumnus": true
+    "alumnus": true,
+    "github": "dsholler",
+    "orcid": "0000-0003-2517-4317"
   },
   {
     "name": "Hadley Wickham",
-    "url": "http://hadley.nz/",
+    "link": "http://hadley.nz/",
     "image": "/img/team/hadley-wickham.jpg",
     "affiliation": "Posit",
     "roles": [
       "advisor"
-    ]
+    ],
+    "orcid": "0000-0003-4757-117X"
   },
   {
     "name": "JJ Allaire",
-    "url": "https://github.com/jjallaire",
+    "link": "https://github.com/jjallaire",
     "image": "/img/team/jj-allaire.jpg",
     "affiliation": "Posit",
     "roles": [
       "advisor"
-    ]
+    ],
+    "orcid": "0000-0003-0174-9868"
   },
   {
     "name": "Matt Jones",
-    "url": "http://matt.magisa.org/",
+    "link": "http://matt.magisa.org/",
     "image": "/img/team/matt-jones.jpg",
     "affiliation": "NCEAS",
     "roles": [
       "advisor"
-    ]
+    ],
+    "orcid": "0000-0003-0077-4738",
+    "github": "mbjones"
   }
 ]

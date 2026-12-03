@@ -54,10 +54,11 @@
 {{- range $name, $roles := $allPeople -}}
   {{- $personPage := index (where $.Site.Pages ".Params.name" $name) 0 -}}
   {{- if $personPage -}}
+    {{- $orcid := (partial "people/author-profile.html" $personPage).orcid -}}
     {{- if $personIndex -}}, {{ end -}}
     {
       "name": "{{ $name }}",
-      "url": "{{ if $personPage.Params.orcid }}https://orcid.org/{{ $personPage.Params.orcid }}{{ else }}{{ $personPage.Permalink }}{{ end }}",
+      "url": "{{ if $orcid }}https://orcid.org/{{ $orcid }}{{ else }}{{ $personPage.Permalink }}{{ end }}",
       "avatar": "{{ ( partial "blogs/author-img" $personPage ) }}",
       "_role": {{ $roles | jsonify }}
     }

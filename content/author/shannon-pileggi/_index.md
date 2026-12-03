@@ -1,7 +1,6 @@
 ---
 name: Shannon Pileggi
 link: https://www.pipinghotdata.com/
-twitter: Twitter username
 linkedin: shannon-m-pileggi
 mastodon: https://fosstodon.org/@PipingHotData
 bluesky: pipinghotdata.com

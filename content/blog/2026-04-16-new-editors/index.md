@@ -2,7 +2,7 @@
 slug: editors2026
 title: 'Expanding the Editorial Team: Alec Robitaille and Lucy D''Agostino McGowan Join as Editors'
 author:
-    - Alec Robitaille
+    - Alec L. Robitaille
     - Lucy D'Agostino McGowan
     - Yanina Bellini Saibene
 editor:

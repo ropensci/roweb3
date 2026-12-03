@@ -7,7 +7,9 @@
       {{ end }}
       <div class="user-card">
         <img class="user-img" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/>
-        <a href="{{ .url }}" class="user-name">{{ .name }}</a>
+        {{ $nameUrl := .link }}
+        {{ with partial "people/author-page.html" .name }}{{ $nameUrl = .RelPermalink }}{{ end }}
+        <a href="{{ $nameUrl }}" class="user-name">{{ .name }}</a>
         {{ with .affiliation }}
         <div class="user-role">
            {{ partial "translate" . }}
@@ -52,10 +54,11 @@
         {{ end }}
         <div class="user-social d-flex">
           {{ with .mastodon }}<a rel="me" href="{{ . }}"><img src="/images/users/mastodon.svg" alt="" style="max-width:16px;max-height:16px;"/></a>{{ end }}
-          {{ with .linkedin }}<a href="{{ . }}"><img src="/images/users/linkedin.svg" alt="" style="max-width:16px;max-height:16px;"/></a>{{ end }}
+          {{ with .linkedin }}<a href="https://www.linkedin.com/in/{{ . }}"><img src="/images/users/linkedin.svg" alt="" style="max-width:16px;max-height:16px;"/></a>{{ end }}
           {{ with .bluesky }}<a href="https://bsky.app/profile/{{ . }}"><img src="/images/users/bluesky.svg" alt="" style="max-width:16px;max-height:16px;"/></a>{{ end }}
+          {{ with .orcid }}<a href="https://orcid.org/{{ . }}"><img src="/images/users/orcid.svg" alt="" style="max-width:16px;max-height:16px;"/></a>{{ end }}
           {{ with .github }}<a href="https://github.com/{{ . }}"><img src="/images/users/github.svg" alt="" /></a>{{ end }}
-         {{ with .home }}<a href="{{ . }}"><img src="/images/users/rss.svg" alt="" /></a>{{ end }}
+         {{ with .link }}<a href="{{ . }}"><img src="/images/users/rss.svg" alt="" /></a>{{ end }}
         </div>
       </div>
     </div>

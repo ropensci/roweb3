@@ -1,0 +1,15 @@
+{{- /*
+  Returns the author page (content/author) of the person with this name:
+  in the current language if it has one, else in the default language, else "".
+  Context: a name, as in the "name" front matter of author files and in data/team/*.json.
+*/ -}}
+{{- $name := . -}}
+{{- $result := "" -}}
+{{- range $languageSite := slice site hugo.Sites.Default -}}
+  {{- if not $result -}}
+    {{- with where (where $languageSite.Pages "Section" "author") "Params.name" $name -}}
+      {{- $result = index . 0 -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}
