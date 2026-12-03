@@ -6,9 +6,19 @@
         {{ if where (where .eic "start" "le" $today) "end" "ge" $today }}{{ $eicRole = i18n "current-Editor-in-Chief" }}{{ end }}
       {{ end }}
       <div class="user-card">
-        <img class="user-img" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/>
         {{ $nameUrl := .link }}
-        {{ with partial "people/author-page.html" .name }}{{ $nameUrl = .RelPermalink }}{{ end }}
+        {{ $pictureUrl := .link }}
+        {{ with partial "people/author-page.html" .name }}
+          {{ $nameUrl = .RelPermalink }}
+          {{ if in $.roles "staff" }}{{ $pictureUrl = .RelPermalink }}{{ end }}
+        {{ end }}
+        {{ if not $pictureUrl }}
+        <img class="user-img" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/>
+        {{ else if eq $pictureUrl $nameUrl }}
+        <a href="{{ $pictureUrl }}" class="d-block w-100" tabindex="-1" aria-hidden="true"><img class="user-img d-block" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/></a>
+        {{ else }}
+        <a href="{{ $pictureUrl }}" class="d-block w-100"><img class="user-img d-block" src="{{ .image }}" alt="{{ .name }}" {{ with .credit }}title="{{ . }}"{{ end }}/></a>
+        {{ end }}
         <a href="{{ $nameUrl }}" class="user-name">{{ .name }}</a>
         {{ with .affiliation }}
         <div class="user-role">
