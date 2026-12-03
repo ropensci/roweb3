@@ -393,7 +393,8 @@
         "end": "2021-03-21"
       }
     ],
-    "orcid": "0000-0002-4099-1430"
+    "orcid": "0000-0002-4099-1430",
+    "mastodon": "https://mastodon.social/@drmelvidoni"
   },
   {
     "name": "Laura DeCicco",
@@ -403,7 +404,7 @@
       "editor"
     ],
     "generalreview": true,
-    "mastodon": "https://docs.ropensci.org/saperlipopette/",
+    "mastodon": "https://fosstodon.org/@ldecicco",
     "github": "ldecicco-USGS",
     "eic": [
       {
@@ -583,7 +584,8 @@
     ],
     "stats": true,
     "alumnus": true,
-    "orcid": "0000-0001-5266-0201"
+    "orcid": "0000-0001-5266-0201",
+    "link": "https://www.paulamoraga.com/"
   },
   {
     "name": "Leonardo Collado-Torres",
@@ -596,7 +598,8 @@
     "stats": true,
     "alumnus": true,
     "github": "lcolladotor",
-    "orcid": "0000-0003-2140-308X"
+    "orcid": "0000-0003-2140-308X",
+    "link": "https://lcolladotor.github.io/"
   },
   {
     "name": "Toby Hocking",
@@ -788,7 +791,8 @@
     "roles": [
       "editor"
     ],
-    "orcid": "0000-0001-6225-7096"
+    "orcid": "0000-0001-6225-7096",
+    "link": "https://ronnyale.com/"
   },
   {
     "name": "Francisco Rodríguez-Sánchez",
