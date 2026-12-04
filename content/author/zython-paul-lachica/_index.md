@@ -1,6 +1,5 @@
 ---
 name: Zython Paul Lachica
-link: 
 mastodon: 
 github: ztlachica
 linkedin: zython-paul-lachica-msc-oxon-ab5b53147
