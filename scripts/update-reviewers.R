@@ -236,8 +236,9 @@ linked_login <- function(record_id) {
   }
 }
 
-submission_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
 submission_url <- function(record) {
+  submission_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
+
   value <- field_value(record, guest_editors_fields[["submission"]])
   url_match <- regmatches(value, regexpr(submission_url_pattern, value))
   if (length(url_match) == 0) "" else url_match
