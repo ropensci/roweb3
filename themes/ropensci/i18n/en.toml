@@ -492,10 +492,56 @@
   other = 'Multilingual Publishing'
 
 [Associate-editor-of-software-peer-review]
-  other = 'Associate editor of rOpenSci Software Peer Review'
+  other = 'Associate editor of <a href="{{ .url }}">rOpenSci Software Peer Review</a>'
 
 [Former-associate-editor-of-software-peer-review]
-  other = 'Former associate editor of rOpenSci Software Peer Review'
+  other = 'Former associate editor of <a href="{{ .url }}">rOpenSci Software Peer Review</a>'
+
+[Our-reviewers]
+  other = 'Our reviewers'
+
+[review-in-year]
+  other = 'review in {{ .Year }}'
+
+[review-number-in-year]
+  other = 'review {{ .Number }} in {{ .Year }}'
+
+[Show-all-reviewers]
+  one = 'Show the reviewer'
+  other = 'Show all {{ .Count }} reviewers'
+
+[Thanks-to-reviewers]
+  other = 'Thanks a lot to all reviewers!'
+
+[rOpenSci-role]
+  other = 'rOpenSci {{ .role }}'
+
+[Former-rOpenSci-role]
+  other = 'Former rOpenSci {{ .role }}'
+
+[Former-role]
+  other = 'former {{ .role }}'
+
+[author-role-co-founder]
+  other = 'Co-founder'
+
+[author-role-executive-director]
+  other = 'Executive Director'
+
+[author-role-strategic-advisor]
+  other = 'Strategic Advisor'
+
+[author-role-advisor]
+  other = 'External Advisor'
+
+[author-role-stat-peer-review-advisor]
+  other = 'Advisor for Statistical Software Peer Review'
+
+[Champion-of-champions-program]
+  other = '<a href="{{ .url }}">rOpenSci Champion</a>'
+
+[Mentor-of-champions-program]
+  other = 'Mentor in the <a href="{{ .url }}">rOpenSci Champions Program</a>'
 
 # Volunteer form (content/volunteer, data/volunteer.yaml)
 

@@ -223,24 +223,41 @@ Edit the JSON file under data/team.
 * For changing someone's role, move information between the "roles" and "past_roles" field.
 * To list someone in the alumni section also add an "alumnus" field.
 * Do not forget to update the "image" field, and store a high-res square picture (at least 500x500px) under themes/ropensci/static/img/team.
+* Links go in these fields (all optional, except "orcid" for current and former editors): "orcid" (the bare identifier, e.g. 0000-0002-1825-0097), "github", "gitlab", "codeberg", "keybase" and "runiv" (handles), "mastodon" (full URL), "linkedin" (the handle after linkedin.com/in/), "bluesky" (handle), "link" (personal website).
 
 The data is used for the about page and, for the editors, for the software-review page.
+The same data is used for the person's author page (matched on the name): their files under content/author only have "name" and "bio" (one file per language, the bio translated), and the build fails if they contain links.
+Use exactly the same name in data/team/team.json, in the author files and in the front matter of their posts.
 
-If the person also authors blog post, also make sure the file under author/ uses the right title and img.
+For current and former staff, and for co-founders ("cofounder": true), the author page shows their role at rOpenSci (themes/ropensci/layouts/partials/team/staff-advisor-roles.html), so their bio should not repeat it.
+It links to the team section of the about page, or to its alumni section for someone without current "roles", who then needs "alumnus": true (the build fails otherwise).
+A staff member's position is their "affiliation"; for former staff it is a position in their "past_roles" if the partial knows it (e.g. "executive director"), else their "affiliation".
+Role labels are in themes/ropensci/i18n, under keys "author-role-" followed by the role in lower case with hyphens (e.g. [author-role-executive-director]).
+A role without a translation shows in English.
+Translations belong to the role, not the person, so they can have the wrong gender (e.g. "Ingeniera de Comunidad" in es.toml).
+When you add a staff member or a role, or change someone's role, check their author page in every language (e.g. /author/name/, /es/author/name/, /pt/author/name/), and fix or remove the translation if it doesn't fit.
+
+The other files under data/team (champions, mentors, translators) use the same fields for the cards of the champions and multilingual-publishing pages.
+If someone's name there differs from the name in their author file (e.g. a full name), add "alias" with the author file's name, so that their card links to their author page. The build fails if an author file has the GitHub handle of such an entry but neither its name nor its alias.
 
 ### Author
 * Create a folder with the name of the author on content/author
 * Copy a picture for the profile in themes/ropensci/static/img/community unless they have a GitHub profile with a picture, which will be used by default.
-* Create an _index.md with the following content:
+* Create an _index.md with the following content (only "name" is required; the link fields are the same as for team members, see above):
 
 ```markdown
 ---
 name: Name Of The Author
+bio: short bio
 github: github user
+orcid: 0000-0002-1825-0097
 link: web page link
 img: img/community/name-of-the-author-picture.png
 ---
 ```
+
+* Translations of the author file (e.g. _index.es.md) only have "name" and "bio": the links and picture of _index.md are used for all languages, and the build fails if a translation contains them.
+* If the author is a team member (in data/team/team.json), their links go there instead: see above.
 
 ### Tweaking CSS, JS
 

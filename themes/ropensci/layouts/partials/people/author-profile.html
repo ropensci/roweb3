@@ -1,0 +1,31 @@
+{{- /*
+  Returns an author's links and picture as a dict with the keys
+  orcid, github, gitlab, codeberg, keybase, mastodon, linkedin, bluesky, link, img, runiv
+  (absent keys are empty).
+  For a team member (an entry in data/team/team.json with the same name), they come from
+  data/team/team.json, with "img" taken from "image" without its leading slash.
+  For other authors, they come from the default-language author file (_index.md),
+  whatever the language of the page, so that translations only hold the name and bio.
+  partials/people/check-author-files.html makes sure each value is in one place only.
+  Context: an author page (an _index file in content/author).
+*/ -}}
+{{- $profileKeys := slice
+  "orcid" "github" "gitlab" "codeberg" "keybase" "mastodon"
+  "linkedin" "bluesky" "link" "img" "runiv"
+-}}
+{{- $teamMember := index (where hugo.Data.team.team "name" .Params.name) 0 -}}
+{{- $source := dict -}}
+{{- if $teamMember -}}
+  {{- $source = merge $teamMember (dict "img" (strings.TrimPrefix "/" ($teamMember.image | default ""))) -}}
+{{- else -}}
+  {{- $defaultPage := . -}}
+  {{- with where .AllTranslations "Language.Lang" hugo.Sites.Default.Language.Lang -}}
+    {{- $defaultPage = index . 0 -}}
+  {{- end -}}
+  {{- $source = $defaultPage.Params -}}
+{{- end -}}
+{{- $result := dict -}}
+{{- range $key := $profileKeys -}}
+  {{- $result = merge $result (dict $key (index $source $key | default "")) -}}
+{{- end -}}
+{{- return $result -}}

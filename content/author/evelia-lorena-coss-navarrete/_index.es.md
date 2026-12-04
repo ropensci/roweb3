@@ -1,7 +1,4 @@
 ---
 name: Evelia Lorena Coss Navarrete
-link: https://eveliacoss.github.io/
-bio: Investigadora posdoctoral, Laboratorio Internacional de Investigación sobre el Genoma Humano (LIIGH), UNAM
-github: EveliaCoss
-linkedin: evelia-lorena-coss-navarrete-562226229
+bio: Profesora de asignatura en la ENES Unidad Juriquilla, UNAM, e Ingeniera de Datos. Miembro de R-Ladies Morelia, CDSB México, RIABIO e ISCB RSG-Mexico, y cofundadora de VieRnes de Bioinformática.
 ---
