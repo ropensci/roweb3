@@ -5,6 +5,8 @@
     matched on the name;
   - Champions Program cohorts as a champion (data/team/champions.json) and as a
     mentor (data/team/mentors.json), matched on the "name" or "alias" of their entries.
+  The program names link to the software-review and champions pages
+  (in the current language, else in English).
   Renders nothing for other authors.
   Context: an author page (an _index file in content/author).
 */ -}}
@@ -34,24 +36,26 @@
     {{- $mentorCohorts = $mentorCohorts | append $mentor.roles -}}
   {{- end -}}
 {{- end -}}
+{{- $softwareReviewLink := dict "url" (partial "localized-page.html" "/software-review").RelPermalink -}}
+{{- $championsLink := dict "url" (partial "localized-page.html" "/champions").RelPermalink -}}
 {{- $softwareReviewParts := slice -}}
 {{- with $labelKey -}}
-  {{- $softwareReviewParts = $softwareReviewParts | append (i18n .) -}}
+  {{- $softwareReviewParts = $softwareReviewParts | append (i18n . $softwareReviewLink) -}}
 {{- end -}}
 {{- with $eicPeriods -}}
   {{- $softwareReviewParts = $softwareReviewParts | append (printf "%s: %s" (i18n "Editor-in-Chief") (delimit . "; ")) -}}
 {{- end -}}
 {{- $championsProgramParts := slice -}}
 {{- with $championCohorts -}}
-  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Champion-of-champions-program") (delimit . ", ")) -}}
+  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Champion-of-champions-program" $championsLink) (delimit . ", ")) -}}
 {{- end -}}
 {{- with $mentorCohorts -}}
-  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Mentor-of-champions-program") (delimit . ", ")) -}}
+  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Mentor-of-champions-program" $championsLink) (delimit . ", ")) -}}
 {{- end -}}
 {{- range $paragraphParts := slice $softwareReviewParts $championsProgramParts -}}
   {{- with $paragraphParts }}
 <p>
-  {{ delimit . " • " }}
+  {{ delimit . " • " | safeHTML }}
 </p>
   {{- end -}}
 {{- end -}}

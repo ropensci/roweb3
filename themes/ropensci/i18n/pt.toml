@@ -2,10 +2,10 @@
   other = 'Código de Conduta'
   
 [Associate-editor-of-software-peer-review]
-  other = 'Integrante da equipe editorial de revisão de software por pares da rOpenSci'
+  other = 'Integrante da equipe editorial de <a href="{{ .url }}">revisão de software por pares da rOpenSci</a>'
 
 [Former-associate-editor-of-software-peer-review]
-  other = 'Ex-integrante da equipe editorial de revisão de software por pares da rOpenSci'
+  other = 'Ex-integrante da equipe editorial de <a href="{{ .url }}">revisão de software por pares da rOpenSci</a>'
 
 [Editor-in-Chief]
   other = 'Editor(a)-chefe'
@@ -57,7 +57,7 @@
   other = 'líder técnico'
 
 [Champion-of-champions-program]
-  other = 'Campeã(o) da rOpenSci'
+  other = '<a href="{{ .url }}">Campeã(o) da rOpenSci</a>'
 
 [Mentor-of-champions-program]
-  other = 'Mentor(a) no Programa de Campeãs e Campeões da rOpenSci'
+  other = 'Mentor(a) no <a href="{{ .url }}">Programa de Campeãs e Campeões da rOpenSci</a>'

@@ -492,10 +492,10 @@
   other = 'Publicación Multilingüe'
 
 [Associate-editor-of-software-peer-review]
-  other = 'Integrante del equipo editorial de la Revisión de software por pares de rOpenSci'
+  other = 'Integrante del equipo editorial de la <a href="{{ .url }}">Revisión de software por pares de rOpenSci</a>'
 
 [Former-associate-editor-of-software-peer-review]
-  other = 'Ex integrante del equipo editorial de la Revisión de software por pares de rOpenSci'
+  other = 'Ex integrante del equipo editorial de la <a href="{{ .url }}">Revisión de software por pares de rOpenSci</a>'
 
 [Our-reviewers]
   other = 'Nuestro equipo de revisión'
@@ -538,7 +538,7 @@
   other = 'líder técnico'
 
 [Champion-of-champions-program]
-  other = 'Campeón/Campeona de rOpenSci'
+  other = '<a href="{{ .url }}">Campeón/Campeona de rOpenSci</a>'
 
 [Mentor-of-champions-program]
-  other = 'Mentor(a) en el Programa Campeon(e|a)s de rOpenSci'
+  other = 'Mentor(a) en el <a href="{{ .url }}">Programa Campeon(e|a)s de rOpenSci</a>'

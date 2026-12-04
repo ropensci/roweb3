@@ -492,10 +492,10 @@
   other = 'Multilingual Publishing'
 
 [Associate-editor-of-software-peer-review]
-  other = 'Associate editor of rOpenSci Software Peer Review'
+  other = 'Associate editor of <a href="{{ .url }}">rOpenSci Software Peer Review</a>'
 
 [Former-associate-editor-of-software-peer-review]
-  other = 'Former associate editor of rOpenSci Software Peer Review'
+  other = 'Former associate editor of <a href="{{ .url }}">rOpenSci Software Peer Review</a>'
 
 [Our-reviewers]
   other = 'Our reviewers'
@@ -538,7 +538,7 @@
   other = 'Advisor for Statistical Software Peer Review'
 
 [Champion-of-champions-program]
-  other = 'rOpenSci Champion'
+  other = '<a href="{{ .url }}">rOpenSci Champion</a>'
 
 [Mentor-of-champions-program]
-  other = 'Mentor in the rOpenSci Champions Program'
+  other = 'Mentor in the <a href="{{ .url }}">rOpenSci Champions Program</a>'
