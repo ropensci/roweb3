@@ -131,7 +131,6 @@ sections:
               - Probability Distributions
               - Regression and Supervised Learning
               - Bayesian and Monte Carlo Routines
-              - No Statistical Topic
               - Other Statistical Topics
           - key: human-languages
             field: Human languages

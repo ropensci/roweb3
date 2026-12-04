@@ -937,9 +937,6 @@
 [Volunteer-option-bayesian-and-monte-carlo-routines]
   other = 'Rutinas bayesianas y de Monte Carlo'
 
-[Volunteer-option-no-statistical-topic]
-  other = 'Ningún tema estadístico'
-
 [Volunteer-option-other-statistical-topics]
   other = 'Otros temas estadísticos'
 
