@@ -1,11 +1,12 @@
 ---
 name: Author Name
+bio: short bio
 link: website URL or other online presence
-twitter: Twitter username
-linkedin: LinkedIn URL
-mastodon: mastodon URL
+linkedin: LinkedIn handle (the part after linkedin.com/in/)
+mastodon: Mastodon profile URL
+bluesky: Bluesky handle
 github: GitHub username
 gitlab: GitLab username
 keybase: Keybase ID
-orcid: ORCID ID
+orcid: ORCID iD, e.g. 0000-0002-1825-0097
 ---

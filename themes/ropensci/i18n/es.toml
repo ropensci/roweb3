@@ -497,6 +497,46 @@
 [Former-associate-editor-of-software-peer-review]
   other = 'Ex integrante del equipo editorial de la Revisión de software por pares de rOpenSci'
 
+[Our-reviewers]
+  other = 'Nuestro equipo de revisión'
+
+[review-in-year]
+  other = 'revisión en {{ .Year }}'
+
+[review-number-in-year]
+  other = 'revisión {{ .Number }} en {{ .Year }}'
+
+[Show-all-reviewers]
+  one = 'Mostrar la persona revisora'
+  other = 'Mostrar las {{ .Count }} personas revisoras'
+
+[Thanks-to-reviewers]
+  other = '¡Muchas gracias a todas las personas revisoras!'
+
+[rOpenSci-role]
+  other = '{{ .role }} de rOpenSci'
+
+[Former-rOpenSci-role]
+  other = 'Ex {{ .role }} de rOpenSci'
+
+[Former-role]
+  other = 'ex {{ .role }}'
+
+[author-role-co-founder]
+  other = 'Cofundador'
+
+[author-role-executive-director]
+  other = 'Director Ejecutivo'
+
+[author-role-lead-infrastructure-engineer]
+  other = 'Ingeniero en jefe de infraestructura'
+
+[author-role-community-engineer]
+  other = 'Ingeniera de Comunidad'
+
+[author-role-technical-lead]
+  other = 'líder técnico'
+
 [Champion-of-champions-program]
   other = 'Campeón/Campeona de rOpenSci'
 

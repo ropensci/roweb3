@@ -8,7 +8,7 @@ author:
 - Mauro Lepore
 - Emily Riederer
 - Jouni Helske
-- Francisco Rodriguez-Sanchez
+- Francisco Rodríguez-Sánchez
 date: "2026-02-26"
 slug: "ropensci-ai-policy"
 categories: []

@@ -1,0 +1,89 @@
+{{- /*
+  Renders, as a paragraph linked to the about page (its alumni section for
+  someone without current "roles", else its team section),
+  an author's roles at rOpenSci according to their entry in data/team/team.json,
+  matched on the name, in this order:
+  - co-founder ("cofounder": true);
+  - current staff position ("affiliation"), or former staff position
+    (a position in $pastPositions found in "past_roles", else "affiliation",
+    which for alumni is their last position);
+  - for current and former staff only, current or former advisor roles
+    (those in $advisorRoles);
+  joined with "; ", e.g. "rOpenSci Co-founder; former Executive Director;
+  Strategic Advisor" or "Former rOpenSci Community Manager".
+  Each role's label is the i18n entry "author-role-" followed by the urlized
+  role, e.g. [author-role-strategic-advisor] for "strategic advisor".
+  Co-founder, past positions and advisor roles need that entry in en.toml
+  (other languages fall back to it); an "affiliation" falls back to itself.
+  Renders nothing for other authors.
+  Fails the build for a current or former staff member without "affiliation",
+  for someone shown here without current "roles" nor "alumnus": true (they
+  would be missing from the alumni section the link points to),
+  for a staff member's role or past role containing "advisor" that isn't
+  in $advisorRoles, and for a role without its en.toml entry.
+  Context: an author page (an _index file in content/author).
+*/ -}}
+{{- $pastPositions := slice "executive director" -}}
+{{- $advisorRoles := slice "strategic advisor" "advisor" "stat peer-review advisor" -}}
+{{- $roleParts := slice -}}
+{{- $aboutFragment := "#team" -}}
+{{- with index (where hugo.Data.team.team "name" .Params.name) 0 -}}
+  {{- $person := . -}}
+  {{- $roles := $person.roles | default slice -}}
+  {{- $pastRoles := $person.past_roles | default slice -}}
+  {{- $isStaff := in $roles "staff" -}}
+  {{- $wasStaff := in $pastRoles "staff" -}}
+  {{- if eq $person.cofounder true -}}
+    {{- $roleParts = $roleParts | append (dict "role" "co-founder" "fallback" "" "former" false) -}}
+  {{- end -}}
+  {{- if or $isStaff $wasStaff -}}
+    {{- if not $person.affiliation -}}
+      {{- errorf `Current or former staff member %q has no "affiliation" in data/team/team.json: add their position at rOpenSci (e.g. "affiliation": "Community Manager"), which their author page shows.` $person.name -}}
+    {{- end -}}
+    {{- $position := dict "role" $person.affiliation "fallback" $person.affiliation "former" $wasStaff -}}
+    {{- if not $isStaff -}}
+      {{- with intersect $pastRoles $pastPositions -}}
+        {{- $position = dict "role" (index . 0) "fallback" "" "former" true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $roleParts = $roleParts | append $position -}}
+    {{- range $role := $roles | append $pastRoles -}}
+      {{- if and (strings.Contains $role "advisor") (not (in $advisorRoles $role)) -}}
+        {{- errorf `%q has the role %q in data/team/team.json, which author pages don't know: use one of %s, or add it to $advisorRoles in themes/ropensci/layouts/partials/team/staff-advisor-roles.html, with its label as [author-role-%s] in themes/ropensci/i18n/en.toml.` $person.name $role (delimit $advisorRoles ", ") (urlize $role) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- range $advisorRole := $advisorRoles -}}
+      {{- if in $roles $advisorRole -}}
+        {{- $roleParts = $roleParts | append (dict "role" $advisorRole "fallback" "" "former" false) -}}
+      {{- else if in $pastRoles $advisorRole -}}
+        {{- $roleParts = $roleParts | append (dict "role" $advisorRole "fallback" "" "former" true) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and $roleParts (not $roles) -}}
+    {{- if not (eq $person.alumnus true) -}}
+      {{- errorf `%q has no current "roles" in data/team/team.json but isn't an alumnus, so their author page would link to the alumni section of the about page without them in it: add "alumnus": true to their entry.` $person.name -}}
+    {{- end -}}
+    {{- $aboutFragment = "#alumni" -}}
+  {{- end -}}
+{{- end -}}
+{{- $labels := slice -}}
+{{- range $i, $rolePart := $roleParts -}}
+  {{- $labelKey := printf "author-role-%s" (urlize $rolePart.role) -}}
+  {{- $roleName := i18n $labelKey | default $rolePart.fallback -}}
+  {{- if not $roleName -}}
+    {{- errorf `The role %q has no label for author pages: add [%s] to themes/ropensci/i18n/en.toml.` $rolePart.role $labelKey -}}
+  {{- end -}}
+  {{- $label := $roleName -}}
+  {{- if eq $i 0 -}}
+    {{- $label = i18n (cond $rolePart.former "Former-rOpenSci-role" "rOpenSci-role") (dict "role" $roleName) -}}
+  {{- else if $rolePart.former -}}
+    {{- $label = i18n "Former-role" (dict "role" $roleName) -}}
+  {{- end -}}
+  {{- $labels = $labels | append $label -}}
+{{- end -}}
+{{- with $labels }}
+<p>
+  {{ partial "translate-url" (dict "name" "about" "fragment" $aboutFragment) }}{{ delimit . "; " }}</a>
+</p>
+{{- end -}}

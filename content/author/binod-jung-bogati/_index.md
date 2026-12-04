@@ -1,5 +1,5 @@
 ---
-name: YBinod Jung Bogati
+name: Binod Jung Bogati
 link: https://bjungbogati.com.np/
 bio: R User Group Nepal, Numeric Mind
 github: bjungbogati

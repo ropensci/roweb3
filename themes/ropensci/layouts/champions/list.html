@@ -27,13 +27,7 @@
                 </h4>
             </div>
         </div>
-        {{ $champions := hugo.Data.team.champions }}
-        {{ partialCached "team/check-author-github.html" (dict
-          "people" $champions
-          "role" "Champion"
-          "dataFile" "data/team/champions.json"
-        ) "champions" }}
-        {{ partial "whole-page-fragments/team/team-section" (dict "team" $champions) }}
+        {{ $champions := hugo.Data.team.champions }} {{ partial "whole-page-fragments/team/team-section" (dict "team" $champions) }}
         <div class="row about-block">
             <div class="col-md-3 text-md-right">
                 <h4 class="about-block__title" id="editors">
@@ -41,13 +35,7 @@
                 </h4>
             </div>
         </div>
-        {{ $mentors := hugo.Data.team.mentors }}
-        {{ partialCached "team/check-author-github.html" (dict
-          "people" $mentors
-          "role" "Mentor"
-          "dataFile" "data/team/mentors.json"
-        ) "mentors" }}
-        {{ partial "whole-page-fragments/team/team-section" (dict "team" $mentors) }}
+        {{ $mentors := hugo.Data.team.mentors }} {{ partial "whole-page-fragments/team/team-section" (dict "team" $mentors) }}
     </div>
 </section>
 <section class="section">

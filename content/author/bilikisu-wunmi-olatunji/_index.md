@@ -2,6 +2,5 @@
 name: Bilikisu Wunmi Olatunji
 link: https://www.linkedin.com/in/bilikisuolatunji/
 bio: Business Data Laboratory Limited, Data Scientist Network
-twitter: qbwoa
 github: BWOlatunji
 ---

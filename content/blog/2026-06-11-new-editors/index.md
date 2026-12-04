@@ -2,7 +2,7 @@
 slug: neweditorsQ22026
 title: 'Ronny Hernandez Mora, Joel Nitta, and Nick Tierney Join rOpenSci Software Peer Review Editorial Team'
 author:
-    - Ronny Hernandez Mora
+    - Ronny A. Hernández Mora
     - Joel Nitta
     - Nicholas Tierney
     - Yanina Bellini Saibene

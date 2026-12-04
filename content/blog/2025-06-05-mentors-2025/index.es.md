@@ -11,7 +11,7 @@ author:
   - Milagros Mendoza
   - Pablo Tiscornia
   - Pao Corrales
-  - Ronny Hernandez Mora
+  - Ronny A. Hernández Mora
   - Yanina Bellini Saibene
 date: 2025-06-05
 tags:

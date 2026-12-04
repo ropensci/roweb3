@@ -58,12 +58,7 @@
         {{ if gt (len $editorsNoType) 0 }}
         {{ errorf "Missing stats or generalreview entry in data/team/team.json for editor(s): %s" (delimit $editorsNoType ", ") }}
         {{ end }}
-        {{ $currentAndPastEditors := $allEditors | append (where hugo.Data.team.team "past_roles" "intersect" (slice "editor")) }}
-        {{ partialCached "team/check-author-github.html" (dict
-          "people" $currentAndPastEditors
-          "role" "Editor"
-          "dataFile" "data/team/team.json"
-        ) "editors" }}
+        {{ partialCached "people/check-author-files.html" "check" }}
         {{ partial "whole-page-fragments/team/team-section" (dict "team" $editors "showEic" true)  }}
           <div class="row about-block">
           <div class="col-md-3 text-md-right">
@@ -74,6 +69,7 @@
         </div>
         {{ $editors := (partial "shuffle.html" ( where (hugo.Data.team.team) "past_roles" "intersect" ( slice "editor" ) ) )}}
         {{ partial "whole-page-fragments/team/team-section" (dict "team" $editors "showEic" true)  }}
+        {{ partial "software-review/reviewers.html" }}
         </div>
         </section>
 {{ partial "whole-page-fragments/volunteer.html" (dict "divider" "rl") }}
