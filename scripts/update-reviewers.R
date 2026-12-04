@@ -22,7 +22,9 @@
 #   so that only new reviews need a GitHub API call.
 # - Names are fetched from GitHub profiles on every run, never reused from
 #   the existing JSONs: people change their names, and an old name could
-#   deadname someone. Without a profile name, the GitHub login is shown.
+#   deadname someone. Without a profile name (or with one that is only the
+#   login, e.g. "obrl_soil" for obrl-soil), the name field of the reviewers
+#   table is shown if it has letters, and without that the GitHub login.
 
 # Airtable table and field names ----
 reviews_table <- "reviews"
@@ -32,7 +34,7 @@ reviews_fields <- c(
   date = "review_date"
 )
 reviewers_table <- "reviewers-prod"
-reviewers_fields <- c(github = "github", editor = "editor")
+reviewers_fields <- c(github = "github", editor = "editor", name = "name")
 guest_tag <- "Guest"
 guest_editors_table <- "guest-editors"
 guest_editors_fields <- c(editor = "guest-editor", submission = "submission")
@@ -51,8 +53,8 @@ table_not_found <- function(table) {
   function(e) {
     stop(
       sprintf(
-        "Airtable table %q not found (or not readable with this token). Update the table names at the top of scripts/update-reviewers.R.",
-        table
+        "Airtable table %s not found (or not readable with this token). Update the table names at the top of scripts/update-reviewers.R.",
+        dQuote(table, FALSE)
       ),
       call. = FALSE
     )
@@ -117,6 +119,14 @@ login_by_record_id <- setNames(
   vapply(reviewer_records, field_value, "", reviewers_fields[["github"]]),
   vapply(reviewer_records, `[[`, "", "id")
 )
+airtable_name_by_login <- setNames(
+  vapply(reviewer_records, field_value, "", reviewers_fields[["name"]]),
+  tolower(sub("^@", "", login_by_record_id))
+)
+# Placeholders such as "???" are not names.
+airtable_name_by_login <- airtable_name_by_login[
+  grepl("[[:alpha:]]", airtable_name_by_login)
+]
 reviewer_ids <- vapply(
   review_records,
   field_value,
@@ -290,19 +300,30 @@ guest_logins <- guest_logins[guest_logins != ""]
 guest_logins <- guest_logins[!duplicated(tolower(guest_logins))]
 
 # Names ----
-# Cached so that people who are both reviewers and guest editors are fetched once.
-names_by_login <- new.env()
+# Memoised in memory, for this run only, so that people who are both reviewers
+# and guest editors are fetched once. Logins are case-insensitive.
+fetch_profile_name <- memoise::memoise(function(lowercase_login) {
+  profile <- tryCatch(
+    gh::gh("GET /users/{username}", username = lowercase_login),
+    error = function(e) NULL
+  )
+  trimws(profile$name %||% "")
+})
+# Spaces count: "Roman Flury" is a name, even for the login romanflury.
+only_login <- function(name, login) {
+  normalize <- \(x) chartr("_", "-", tolower(x))
+  normalize(name) == normalize(login)
+}
 profile_name <- function(login) {
-  key <- tolower(login)
-  if (is.null(names_by_login[[key]])) {
-    profile <- tryCatch(
-      gh::gh("GET /users/{username}", username = login),
-      error = function(e) NULL
-    )
-    name <- trimws(profile$name %||% "")
-    names_by_login[[key]] <- if (nzchar(name)) name else login
+  github_name <- fetch_profile_name(tolower(login))
+  airtable_name <- airtable_name_by_login[tolower(login)]
+  if (nzchar(github_name) && !only_login(github_name, login)) {
+    github_name
+  } else if (!is.na(airtable_name)) {
+    unname(airtable_name)
+  } else {
+    login
   }
-  names_by_login[[key]]
 }
 
 reviewer_keys <- unique(tolower(reviews$github))

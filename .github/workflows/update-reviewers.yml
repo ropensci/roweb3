@@ -41,6 +41,7 @@ jobs:
             any::httr2
             any::gh
             any::jsonlite
+            any::memoise
 
       - name: Update the reviewers from Airtable
         env:

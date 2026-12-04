@@ -63,17 +63,17 @@
     ]
   },
   {
+    "github": "obrl-soil",
+    "name": "Lauren O'Brien",
+    "submissions": [
+      "https://github.com/ropensci/software-review/issues/667"
+    ]
+  },
+  {
     "github": "maurolepore",
     "name": "Mauro Lepore",
     "submissions": [
       "https://github.com/ropensci/software-review/issues/380"
-    ]
-  },
-  {
-    "github": "obrl-soil",
-    "name": "obrl_soil",
-    "submissions": [
-      "https://github.com/ropensci/software-review/issues/667"
     ]
   },
   {
