@@ -522,14 +522,17 @@
 [Former-role]
   other = 'former {{ .role }}'
 
-[Co-founder-role]
+[author-role-co-founder]
   other = 'Co-founder'
 
-[Strategic-advisor-role]
+[author-role-executive-director]
+  other = 'Executive Director'
+
+[author-role-strategic-advisor]
   other = 'Strategic Advisor'
 
-[Advisor-role]
+[author-role-advisor]
   other = 'External Advisor'
 
-[Stat-peer-review-advisor-role]
+[author-role-stat-peer-review-advisor]
   other = 'Advisor for Statistical Software Peer Review'
