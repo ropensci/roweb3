@@ -230,6 +230,7 @@ The same data is used for the person's author page (matched on the name): their 
 Use exactly the same name in data/team/team.json, in the author files and in the front matter of their posts.
 
 For current and former staff, and for co-founders ("cofounder": true), the author page shows their role at rOpenSci (themes/ropensci/layouts/partials/team/staff-advisor-roles.html), so their bio should not repeat it.
+It links to the team section of the about page, or to its alumni section for someone without current "roles", who then needs "alumnus": true (the build fails otherwise).
 A staff member's position is their "affiliation"; for former staff it is a position in their "past_roles" if the partial knows it (e.g. "executive director"), else their "affiliation".
 Role labels are in themes/ropensci/i18n, under keys "author-role-" followed by the role in lower case with hyphens (e.g. [author-role-executive-director]).
 A role without a translation shows in English.
