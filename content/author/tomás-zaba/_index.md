@@ -1,6 +1,5 @@
 ---
 name: Tomás Zaba
-link: 
 mastodon: 
 linkedin: tomás-zaba-091303b6
 github: tomaszaba

@@ -1,6 +1,5 @@
 ---
 name: Alican Cagri Gokcek
-link: 
-bio: rOpenSci Champion
+github: cagrigokcek
 img: img/team/alican-cagri-gokcek.jpeg
 ---
