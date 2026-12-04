@@ -79,6 +79,12 @@ Build without `--quiet`, which hides the message.
 Some sections have templates besides HTML (e.g. JSON: `blog/list.json.json`, `search/list.json.json`; see `[outputs]` in `config.toml`).
 Changing what an HTML layout shows may mean changing its other templates too, and logic both need goes in a returning partial (see "Idioms").
 
+### Team roles on author pages
+
+`partials/team/staff-advisor-roles.html` shows the role of current and former staff and co-founders on their author page, with labels from `i18n` keys `author-role-<urlized role>`.
+Translations belong to the role, not the person, so a gendered form (e.g. "Ingeniera de Comunidad") can be wrong for someone else.
+When adding a staff member or a role, or changing someone's role (in `data/team/team.json` or the lists in the partial), check their author page in every language, and point out to the user any label whose gender or wording doesn't fit.
+
 ### Checking the output
 
 Build with the Hugo version Netlify uses (`HUGO_VERSION` in `netlify.toml`), which may be older than your local one: download it to the scratchpad if needed.

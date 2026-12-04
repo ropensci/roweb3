@@ -229,6 +229,13 @@ The data is used for the about page and, for the editors, for the software-revie
 The same data is used for the person's author page (matched on the name): their files under content/author only have "name" and "bio" (one file per language, the bio translated), and the build fails if they contain links.
 Use exactly the same name in data/team/team.json, in the author files and in the front matter of their posts.
 
+For current and former staff, and for co-founders ("cofounder": true), the author page shows their role at rOpenSci (themes/ropensci/layouts/partials/team/staff-advisor-roles.html), so their bio should not repeat it.
+A staff member's position is their "affiliation"; for former staff it is a position in their "past_roles" if the partial knows it (e.g. "executive director"), else their "affiliation".
+Role labels are in themes/ropensci/i18n, under keys "author-role-" followed by the role in lower case with hyphens (e.g. [author-role-executive-director]).
+A role without a translation shows in English.
+Translations belong to the role, not the person, so they can have the wrong gender (e.g. "Ingeniera de Comunidad" in es.toml).
+When you add a staff member or a role, or change someone's role, check their author page in every language (e.g. /author/name/, /es/author/name/, /pt/author/name/), and fix or remove the translation if it doesn't fit.
+
 The other files under data/team (champions, mentors, translators) use the same fields for the cards of the champions and multilingual-publishing pages.
 If someone's name there differs from the name in their author file (e.g. a full name), add "alias" with the author file's name, so that their card links to their author page. The build fails if an author file has the GitHub handle of such an entry but neither its name nor its alias.
 
