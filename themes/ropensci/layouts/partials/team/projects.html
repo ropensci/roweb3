@@ -4,7 +4,7 @@
   of their entry in data/team/team.json, matched on the name,
   e.g. "Leads: Champions Program, Coworking".
   Each value is the section of the project's page in content/ (e.g. "champions"),
-  linked (see translate-url.html) with the page's title,
+  linked (see translate-url.html) with the page's "linkTitle", else its title,
   in the current language, else in English.
   Renders nothing for other authors.
   Fails the build for a value without a page in content/.
@@ -24,7 +24,7 @@
         {{- errorf `%q has %q in "%s" in data/team/team.json, but there is no page content/%s/_index.md to link to from their author page: use the name of a project's folder in content/ (e.g. "champions").` $person.name $project $projectField.field $project -}}
       {{- end -}}
       {{- $projectPage := partial "localized-page.html" $projectPath -}}
-      {{- $projectLinks = $projectLinks | append (printf "%s%s</a>" (strings.TrimSpace (partial "translate-url" (dict "name" $project))) (htmlEscape $projectPage.Title)) -}}
+      {{- $projectLinks = $projectLinks | append (printf "%s%s</a>" (strings.TrimSpace (partial "translate-url" (dict "name" $project))) (htmlEscape $projectPage.LinkTitle)) -}}
     {{- end -}}
     {{- with $projectLinks }}
 <p>

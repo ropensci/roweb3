@@ -1,6 +1,7 @@
 +++
 fecha = "2017-07-13T22:00:37-07:00"
 title = "La plataforma R-Universe"
+linkTitle = "R-universe"
 description = "La plataforma R-Universe para mejorar la publicación y el descubrimiento de software de investigación en R."
 tags = ["r-universe"]
 +++
