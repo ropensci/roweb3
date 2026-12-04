@@ -28,6 +28,7 @@
           {{ . }}
         </p>
         {{ end }}
+        {{ partial "team/staff-advisor-roles.html" . }}
         {{ partial "team/editor-role.html" . }}
         <div class="author-detail-social">
          {{ with $profile.link }}<a href="{{ . | relLangURL }}"><i class="fas fa-home"></i></a>{{ end }}

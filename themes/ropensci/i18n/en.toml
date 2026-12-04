@@ -512,3 +512,27 @@
 
 [Thanks-to-reviewers]
   other = 'Thanks a lot to all reviewers!'
+
+[rOpenSci-role]
+  other = 'rOpenSci {{ .role }}'
+
+[Former-rOpenSci-role]
+  other = 'Former rOpenSci {{ .role }}'
+
+[Former-role]
+  other = 'former {{ .role }}'
+
+[author-role-co-founder]
+  other = 'Co-founder'
+
+[author-role-executive-director]
+  other = 'Executive Director'
+
+[author-role-strategic-advisor]
+  other = 'Strategic Advisor'
+
+[author-role-advisor]
+  other = 'External Advisor'
+
+[author-role-stat-peer-review-advisor]
+  other = 'Advisor for Statistical Software Peer Review'
