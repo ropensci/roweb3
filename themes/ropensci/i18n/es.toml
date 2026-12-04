@@ -563,6 +563,12 @@
 [Volunteer-form-github]
   other = 'Nombre de usuario en GitHub'
 
+[Volunteer-form-online-presence]
+  other = 'Presencia en línea'
+
+[Volunteer-form-online-presence-help]
+  other = 'Una URL que muestre tu presencia en línea, por ejemplo tu sitio web o un perfil en una red social.'
+
 [Volunteer-form-underrep]
   other = '¿Te consideras parte de un grupo subrepresentado en la ciencia de datos, la programación o tu principal área de trabajo?'
 
@@ -581,11 +587,8 @@
 [Volunteer-form-learn-more]
   other = 'Más información'
 
-[Volunteer-form-yes]
-  other = 'Sí'
-
 [Volunteer-form-why]
-  other = 'Cuéntanos más sobre tu motivación o tus intereses específicos. ¡Las respuestas cortas están bien! :-)'
+  other = 'Cuéntanos más sobre tu motivación o tus intereses específicos. ¡Las respuestas cortas son bienvenidas! :-)'
 
 [Volunteer-form-reviewing-packages]
   other = '¿Revisar paquetes?'
@@ -600,19 +603,19 @@
   other = 'Selecciona todas las que correspondan. Estas preguntas nos ayudan a asignar a las personas revisoras paquetes acordes a sus intereses y experiencia. Usa el campo de motivación más abajo para mencionar áreas que no aparecen aquí.'
 
 [Volunteer-form-technical-areas]
-  other = '¿Te sentirías cómodo/a comentando alguna de estas áreas técnicas en una revisión de paquetes?'
+  other = '¿Te sentirías cómodo/a comentando sobre alguna de estas áreas técnicas en una revisión de paquetes?'
 
 [Volunteer-form-technical-areas-help]
   other = 'Selecciona todas las que correspondan. En otra pregunta te consultaremos sobre otros lenguajes de programación.'
 
 [Volunteer-form-programming-languages]
-  other = '¿Te sentirías cómodo/a comentando el uso de alguno de estos lenguajes en un paquete de R?'
+  other = '¿Te sentirías cómodo/a comentando sobre el uso de alguno de estos lenguajes en un paquete de R?'
 
 [Volunteer-form-programming-languages-help]
   other = 'Selecciona todos los que correspondan. ¡También está bien no marcar ninguno!'
 
 [Volunteer-form-statistical-topics]
-  other = '¿Te sentirías cómodo/a comentando alguno de estos temas estadísticos en una revisión de paquetes?'
+  other = '¿Te sentirías cómodo/a comentando sobre alguno de estos temas estadísticos en una revisión de paquetes?'
 
 [Volunteer-form-statistical-topics-help]
   other = 'Selecciona todos los que correspondan. ¡También está bien no marcar ninguno!'
@@ -639,10 +642,10 @@
   other = '¿Qué idiomas?'
 
 [Volunteer-form-coc]
-  other = '¿El comité del Código de Conducta, como integrante independiente de la comunidad en dicho comité?'
+  other = '¿El comité del Código de Conducta?'
 
 [Volunteer-form-coc-description]
-  other = 'El mayor valor de rOpenSci es su comunidad. Todas las interacciones se rigen por nuestro código de conducta, que aplica un comité formado por dos integrantes del personal y una persona externa.'
+  other = 'El mayor valor de rOpenSci es su comunidad. Todas las interacciones se rigen por nuestro código de conducta, que aplica un comité formado por dos integrantes del personal y una persona externa: ¡podrías ser esa persona independiente de la comunidad!'
 
 [Volunteer-form-coworking]
   other = '¿Co-organizar sesiones de coworking?'
@@ -650,17 +653,17 @@
 [Volunteer-form-coworking-description]
   other = 'Las sesiones de coworking son como sesiones de estudio en la biblioteca: cada participante trabaja en lo que quiere... o conversa sobre el tema del mes con la persona anfitriona. ¡Podrías ser tú! No se requiere experiencia, solo entusiasmo.'
 
-[Volunteer-form-updating-use-cases]
-  other = '¿Contribuir casos de uso de paquetes de rOpenSci?'
+[Volunteer-form-writing-blog-post]
+  other = '¿Escribir un artículo para el blog?'
 
-[Volunteer-form-updating-use-cases-description]
-  other = '¡Podrías contribuir tus propios casos de uso y animar a otras personas a hacer lo mismo!'
+[Volunteer-form-writing-blog-post-description]
+  other = '¡Podrías escribir un artículo para el blog de rOpenSci, por ejemplo sobre cómo usas los paquetes de rOpenSci, y animar a otras personas a hacer lo mismo!'
 
 [Volunteer-form-documenting-r-universe]
-  other = '¿Documentar R-universe?'
+  other = '¿Documentar R-Universe?'
 
 [Volunteer-form-documenting-r-universe-description]
-  other = 'Ayuda a que otras personas conozcan R-universe y lo aprovechen al máximo.'
+  other = 'Ayuda a que otras personas conozcan R-Universe y lo aprovechen al máximo.'
 
 [Volunteer-form-thanks]
   other = '¡Gracias!'
@@ -733,20 +736,23 @@
 [Volunteer-form-confirmation-coworking-resource]
   other = 'Coworking'
 
-[Volunteer-form-confirmation-updating-use-cases]
-  other = 'Contribuir casos de uso'
+[Volunteer-form-confirmation-writing-blog-post]
+  other = 'Escribir un artículo para el blog'
 
-[Volunteer-form-confirmation-updating-use-cases-resource]
-  other = 'Casos de uso'
+[Volunteer-form-confirmation-writing-blog-post-resource]
+  other = 'Guía del blog'
 
 [Volunteer-form-confirmation-documenting-r-universe]
-  other = 'Documentar R-universe'
+  other = 'Documentar R-Universe'
 
 [Volunteer-form-confirmation-documenting-r-universe-resource]
-  other = 'Documentación de R-universe'
+  other = 'Documentación de R-Universe'
 
 [Volunteer-form-confirmation-github]
   other = 'GitHub:'
+
+[Volunteer-form-confirmation-online-presence]
+  other = 'Presencia en línea:'
 
 [Volunteer-form-confirmation-comments]
   other = 'Comentarios:'

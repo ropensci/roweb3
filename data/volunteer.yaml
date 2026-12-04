@@ -173,9 +173,9 @@ sections:
         page: /coworking
   - key: documentation
     tasks:
-      - key: updating-use-cases
-        field: Updating use cases
-        page: /usecases
+      - key: writing-blog-post
+        field: Writing blog post
+        url: https://blogguide.ropensci.org/
       - key: documenting-r-universe
         field: Documenting R-universe
         url: https://docs.r-universe.dev/

@@ -563,6 +563,12 @@
 [Volunteer-form-github]
   other = 'GitHub username'
 
+[Volunteer-form-online-presence]
+  other = 'Online presence'
+
+[Volunteer-form-online-presence-help]
+  other = 'One URL showing your online presence, for instance your website or one social media profile.'
+
 [Volunteer-form-underrep]
   other = 'Do you consider yourself part of an underrepresented group in the fields of data science, programming, or in your primary field of work?'
 
@@ -580,9 +586,6 @@
 
 [Volunteer-form-learn-more]
   other = 'Learn more'
-
-[Volunteer-form-yes]
-  other = 'Yes'
 
 [Volunteer-form-why]
   other = 'Tell us more about your motivation or specific interests. Short answers are fine! :-)'
@@ -639,10 +642,10 @@
   other = 'Which languages?'
 
 [Volunteer-form-coc]
-  other = 'The Code of Conduct committee, by being the independent community member of the Code of Conduct committee?'
+  other = 'The Code of Conduct committee?'
 
 [Volunteer-form-coc-description]
-  other = "rOpenSci's best asset is its community. All interactions are guided by our code of conduct. The code of conduct is applied by a committee. This committee has two staff members and one external member."
+  other = "rOpenSci's best asset is its community. All interactions are guided by our code of conduct. The code of conduct is applied by a committee. This committee has two staff members and one external member: you could be this independent community member!"
 
 [Volunteer-form-coworking]
   other = 'Co-hosting coworking?'
@@ -650,17 +653,17 @@
 [Volunteer-form-coworking-description]
   other = "Coworking sessions are like study sessions at the library, where each participant can work on what they want... or they can discuss the month's topic with the co-host. That could be you! No expertise required, only enthusiasm!"
 
-[Volunteer-form-updating-use-cases]
-  other = 'Contributing use cases of rOpenSci packages?'
+[Volunteer-form-writing-blog-post]
+  other = 'Writing a blog post?'
 
-[Volunteer-form-updating-use-cases-description]
-  other = 'You could contribute your own use cases and encourage others to do the same!'
+[Volunteer-form-writing-blog-post-description]
+  other = 'You could write a post for the rOpenSci blog, for instance about how you use rOpenSci packages, and encourage others to do the same!'
 
 [Volunteer-form-documenting-r-universe]
-  other = 'Documenting R-universe?'
+  other = 'Documenting R-Universe?'
 
 [Volunteer-form-documenting-r-universe-description]
-  other = 'Help others hear about and make the most out of R-universe.'
+  other = 'Help others hear about and make the most out of R-Universe.'
 
 [Volunteer-form-thanks]
   other = 'Thank you!'
@@ -733,20 +736,23 @@
 [Volunteer-form-confirmation-coworking-resource]
   other = 'Coworking'
 
-[Volunteer-form-confirmation-updating-use-cases]
-  other = 'Contributing use cases'
+[Volunteer-form-confirmation-writing-blog-post]
+  other = 'Writing a blog post'
 
-[Volunteer-form-confirmation-updating-use-cases-resource]
-  other = 'Use cases'
+[Volunteer-form-confirmation-writing-blog-post-resource]
+  other = 'Blog guide'
 
 [Volunteer-form-confirmation-documenting-r-universe]
-  other = 'Documenting R-universe'
+  other = 'Documenting R-Universe'
 
 [Volunteer-form-confirmation-documenting-r-universe-resource]
-  other = 'R-universe docs'
+  other = 'R-Universe docs'
 
 [Volunteer-form-confirmation-github]
   other = 'GitHub:'
+
+[Volunteer-form-confirmation-online-presence]
+  other = 'Online presence:'
 
 [Volunteer-form-confirmation-comments]
   other = 'Comments:'
@@ -761,7 +767,7 @@
 # Options without a key (e.g. programming languages, Docker) are shown in English
 
 [Volunteer-option-punctual-help-one-time-pull-requests]
-  other = 'Punctual help (one-time pull requests)'
+  other = 'One-off help (one-time pull requests)'
 
 [Volunteer-option-co-maintaining-a-package]
   other = 'Co-maintaining a package'

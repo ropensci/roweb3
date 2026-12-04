@@ -2,7 +2,7 @@
   Returns the texts of the confirmation email, in the page language (i18n keys "Volunteer-form-confirmation-*").
   The script in layouts/volunteer/list.html puts them together with the answers, and sends the email in the hidden field "confirmation-email".
   Context: the sections from data/volunteer.yaml.
-  Returns a dict with "greeting" (containing "{name}"), "intro", "volunteeredFor", "github", "comments", "resources", "closing",
+  Returns a dict with "greeting" (containing "{name}"), "intro", "volunteeredFor", "github", "onlinePresence", "comments", "resources", "closing",
   and "tasks", one dict per task with:
   - "field" (the Airtable column), "name", "resourceName" and "resourceUrl" ("resource" in data/volunteer.yaml, else the task's page or url);
   - "inlineGroup": for a task with one group, the group's field, whose ticked options are shown after the task; else "";
@@ -52,6 +52,7 @@
   "intro" (partial "volunteer/label.html" "confirmation-intro")
   "volunteeredFor" (partial "volunteer/label.html" "confirmation-volunteered-for")
   "github" (partial "volunteer/label.html" "confirmation-github")
+  "onlinePresence" (partial "volunteer/label.html" "confirmation-online-presence")
   "comments" (partial "volunteer/label.html" "confirmation-comments")
   "resources" (partial "volunteer/label.html" "confirmation-resources")
   "closing" (partial "volunteer/label.html" "confirmation-closing")
