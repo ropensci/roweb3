@@ -1,12 +1,12 @@
 {{- /*
   "Our guest editors" section of the software-review page:
   each guest editor links to their GitHub profile, followed by links to the
-  submissions they handled, if any.
+  submissions they handled.
   Context: none, reads data/reviewers/guest-editors.json
   (written by scripts/update-reviewers.R from Airtable) and data/team/team.json.
   Leaves out the current and former editors of data/team/team.json (same GitHub
-  login, ignoring case), who are listed in the sections above, and renders
-  nothing if no guest editor is left.
+  login, ignoring case), who are listed in the sections above, and those
+  without submissions, and renders nothing if no guest editor is left.
   Fails the build if the file is missing, or if a guest editor lacks a github
   or name entry, or has a submission URL that is not a GitHub issue.
 */ -}}
@@ -36,7 +36,7 @@
       {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission $guestEditor.github $howToFix -}}
     {{- end -}}
   {{- end -}}
-  {{- if not (in $teamEditorLogins (lower $guestEditor.github)) -}}
+  {{- if and $guestEditor.submissions (not (in $teamEditorLogins (lower $guestEditor.github))) -}}
     {{- $guestEditors = $guestEditors | append $guestEditor -}}
   {{- end -}}
 {{- end -}}
@@ -53,16 +53,14 @@
     <p>
       {{- range $guestEditorIndex, $guestEditor := $guestEditors -}}
         {{- if $guestEditorIndex }} · {{ end -}}
-        <a href="https://github.com/{{ $guestEditor.github }}">{{ $guestEditor.name }}</a>
-        {{- with $guestEditor.submissions }} (
-          {{- range $submissionIndex, $submission := $guestEditor.submissions -}}
-            {{- if $submissionIndex }}, {{ end -}}
-            <a href="{{ $submission }}">
-              {{- i18n "submission-number" (dict "Number" (path.Base $submission)) -}}
-            </a>
-          {{- end -}}
-          )
+        <a href="https://github.com/{{ $guestEditor.github }}">{{ $guestEditor.name }}</a> (
+        {{- range $submissionIndex, $submission := $guestEditor.submissions -}}
+          {{- if $submissionIndex }}, {{ end -}}
+          <a href="{{ $submission }}">
+            {{- i18n "submission-number" (dict "Number" (path.Base $submission)) -}}
+          </a>
         {{- end -}}
+        )
       {{- end -}}
     </p>
   </div>

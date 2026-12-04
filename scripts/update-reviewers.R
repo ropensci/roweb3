@@ -11,11 +11,10 @@
 #
 # - The reviewer field of the reviews table links to the reviewers table,
 #   which holds the GitHub logins.
-# - Guest editors are the people of the reviewers table whose editor field
-#   includes "Guest" (current or former guests), and the people linked from
-#   the guest-editors table, which lists the submissions they handled.
-#   The software-review page leaves out those who are also current or former
-#   editors in data/team/team.json.
+# - Guest editors are the people linked from the guest-editors table, which
+#   lists the submissions they handled: guests without a submission there are
+#   not listed. The software-review page leaves out those who are also
+#   current or former editors in data/team/team.json.
 # - Rows without a review URL (pending reviews) are skipped.
 # - The review date is the Airtable date or, if empty, the date of the
 #   review comment on GitHub. Dates are reused from the existing JSON
@@ -34,8 +33,7 @@ reviews_fields <- c(
   date = "review_date"
 )
 reviewers_table <- "reviewers-prod"
-reviewers_fields <- c(github = "github", editor = "editor", name = "name")
-guest_tag <- "Guest"
+reviewers_fields <- c(github = "github", name = "name")
 guest_editors_table <- "guest-editors"
 guest_editors_fields <- c(editor = "guest-editor", submission = "submission")
 
@@ -274,30 +272,7 @@ if (any(incomplete)) {
 }
 guest_submissions <- guest_submissions[!incomplete, ]
 
-is_tagged_guest <- vapply(
-  reviewer_records,
-  \(record) guest_tag %in% unlist(record$fields[[reviewers_fields[["editor"]]]]),
-  NA
-)
-tagged_logins <- vapply(
-  reviewer_records[is_tagged_guest],
-  \(record) linked_login(record$id),
-  ""
-)
-if (any(tagged_logins == "")) {
-  warning(
-    sprintf(
-      "%d guest editor(s) without a GitHub login in the Airtable table %s, skipped.",
-      sum(tagged_logins == ""),
-      reviewers_table
-    ),
-    call. = FALSE
-  )
-}
-
-guest_logins <- c(tagged_logins, guest_submissions$github)
-guest_logins <- guest_logins[guest_logins != ""]
-guest_logins <- guest_logins[!duplicated(tolower(guest_logins))]
+guest_logins <- guest_submissions$github[!duplicated(tolower(guest_submissions$github))]
 
 # Names ----
 # Memoised in memory, for this run only, so that people who are both reviewers

@@ -79,11 +79,8 @@
   {
     "github": "HaoZeke",
     "name": "Rohit Goswami",
-    "submissions": []
-  },
-  {
-    "github": "smwindecker",
-    "name": "Saras Windecker",
-    "submissions": []
+    "submissions": [
+      "https://github.com/ropensci/software-review/issues/805"
+    ]
   }
 ]
