@@ -106,6 +106,16 @@
     ]
   },
   {
+    "github": "awstringer1",
+    "name": "Alex Stringer",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/550#issuecomment-1218524923",
+        "date": "2022-08-17"
+      }
+    ]
+  },
+  {
     "github": "s3alfisc",
     "name": "Alexander Fischer",
     "reviews": [
@@ -290,6 +300,16 @@
     ]
   },
   {
+    "github": "asbonnetlebrun",
+    "name": "Anne-Sophie Bonnet-Lebrun",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/409#issuecomment-742580744",
+        "date": "2020-12-10"
+      }
+    ]
+  },
+  {
     "github": "amart90",
     "name": "Anthony Martinez",
     "reviews": [
@@ -314,16 +334,6 @@
     ]
   },
   {
-    "github": "asbonnetlebrun",
-    "name": "asbonnetlebrun",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/409#issuecomment-742580744",
-        "date": "2020-12-10"
-      }
-    ]
-  },
-  {
     "github": "drmowinckels",
     "name": "Athanasia Monika Mowinckel",
     "reviews": [
@@ -340,16 +350,6 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/136#issuecomment-324459783",
         "date": "2017-08-23"
-      }
-    ]
-  },
-  {
-    "github": "awstringer1",
-    "name": "awstringer1",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/550#issuecomment-1218524923",
-        "date": "2022-08-17"
       }
     ]
   },
@@ -527,7 +527,7 @@
   },
   {
     "github": "calebasaraba",
-    "name": "calebasaraba",
+    "name": "Cale Basaraba",
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/222#issuecomment-401948358",
@@ -618,6 +618,16 @@
       {
         "url": "https://github.com/ropensci/software-review/issues/307#issuecomment-525949462",
         "date": "2019-08-28"
+      }
+    ]
+  },
+  {
+    "github": "czibman",
+    "name": "Chava Zibman",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/261#issuecomment-441886170",
+        "date": "2018-11-27"
       }
     ]
   },
@@ -760,16 +770,6 @@
       {
         "url": "https://github.com/ropensci/software-review/issues/254#issuecomment-463422553",
         "date": "2019-02-13"
-      }
-    ]
-  },
-  {
-    "github": "czibman",
-    "name": "czibman",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/onboarding/issues/261#issuecomment-441886170",
-        "date": "2018-11-27"
       }
     ]
   },
@@ -920,6 +920,20 @@
     ]
   },
   {
+    "github": "lidefi87",
+    "name": "Denisse Fierro-Arcos",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593#issuecomment-1712427212",
+        "date": "2023-09-09"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/675#issuecomment-2614809731",
+        "date": "2025-01-27"
+      }
+    ]
+  },
+  {
     "github": "sformel-usgs",
     "name": "Deprecated: Stephen Formel",
     "reviews": [
@@ -966,16 +980,6 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/257#issuecomment-437140047",
         "date": "2018-11-08"
-      }
-    ]
-  },
-  {
-    "github": "donghl17",
-    "name": "donghl17",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/750#issuecomment-4383818160",
-        "date": "2026-05-05"
       }
     ]
   },
@@ -1373,7 +1377,7 @@
   },
   {
     "github": "ginberg",
-    "name": "ginberg",
+    "name": "Ger Inberg",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/637#issuecomment-2163610098",
@@ -1392,16 +1396,6 @@
     ]
   },
   {
-    "github": "gzach93",
-    "name": "gzach93",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/627#issuecomment-2037644081",
-        "date": "2024-04-04"
-      }
-    ]
-  },
-  {
     "github": "haozhu233",
     "name": "Hao Zhu",
     "reviews": [
@@ -1416,6 +1410,16 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/243#issuecomment-417797862",
         "date": "2018-08-31"
+      }
+    ]
+  },
+  {
+    "github": "donghl17",
+    "name": "Haolin Dong",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/750#issuecomment-4383818160",
+        "date": "2026-05-05"
       }
     ]
   },
@@ -2123,7 +2127,7 @@
   },
   {
     "github": "karissawhiting",
-    "name": "karissawhiting",
+    "name": "Karissa Whiting",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/335#issuecomment-541438418",
@@ -2228,6 +2232,16 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/86#issuecomment-286576753",
         "date": "2017-03-14"
+      }
+    ]
+  },
+  {
+    "github": "timelyportfolio",
+    "name": "Kent Russel",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/95#issuecomment-285187561",
+        "date": "2017-03-08"
       }
     ]
   },
@@ -2342,6 +2356,16 @@
     ]
   },
   {
+    "github": "obrl-soil",
+    "name": "Lauren O'Brien",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/612#issuecomment-2053591926",
+        "date": "2024-04-13"
+      }
+    ]
+  },
+  {
     "github": "JanLauGe",
     "name": "Laurens",
     "reviews": [
@@ -2362,30 +2386,6 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/184#issuecomment-364986506",
         "date": "2018-02-12"
-      }
-    ]
-  },
-  {
-    "github": "leocadio-miguel",
-    "name": "leocadio-miguel",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/434#issuecomment-860751106",
-        "date": "2021-06-14"
-      }
-    ]
-  },
-  {
-    "github": "lidefi87",
-    "name": "Lidefi87",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/593#issuecomment-1712427212",
-        "date": "2023-09-09"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/675#issuecomment-2614809731",
-        "date": "2025-01-27"
       }
     ]
   },
@@ -2425,7 +2425,7 @@
   },
   {
     "github": "LizHareDogs",
-    "name": "LizHareDogs",
+    "name": "Liz Hare",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/653#issuecomment-2444825911",
@@ -2710,6 +2710,16 @@
     ]
   },
   {
+    "github": "leocadio-miguel",
+    "name": "Mario Miguel",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/434#issuecomment-860751106",
+        "date": "2021-06-14"
+      }
+    ]
+  },
+  {
     "github": "marionlouveaux",
     "name": "Marion Louveaux",
     "reviews": [
@@ -2798,6 +2808,16 @@
     ]
   },
   {
+    "github": "nunesmatt",
+    "name": "Matt Nunes",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/464#issuecomment-1263297128",
+        "date": "2022-09-30"
+      }
+    ]
+  },
+  {
     "github": "mstrimas",
     "name": "Matt Strimas-Mackey",
     "reviews": [
@@ -2824,6 +2844,16 @@
       {
         "url": "https://github.com/ropensci/software-review/issues/534#issuecomment-1289832660",
         "date": "2022-10-25"
+      }
+    ]
+  },
+  {
+    "github": "pachamaltese",
+    "name": "Mauricio Vargas",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/292#issuecomment-483755607",
+        "date": "2019-04-16"
       }
     ]
   },
@@ -3096,6 +3126,24 @@
     ]
   },
   {
+    "github": "potterzot",
+    "name": "Nicholas Potter",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/330#issuecomment-524492943",
+        "date": "2019-08-23"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/395#issuecomment-737551925",
+        "date": "2020-12-02"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/613#issuecomment-1848610962",
+        "date": "2023-12-09"
+      }
+    ]
+  },
+  {
     "github": "njtierney",
     "name": "Nicholas Tierney",
     "reviews": [
@@ -3165,31 +3213,11 @@
   },
   {
     "github": "nujcharee",
-    "name": "nujcharee",
+    "name": "Nujcharee Haswell",
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/201#issuecomment-372153243",
         "date": "2018-03-11"
-      }
-    ]
-  },
-  {
-    "github": "nunesmatt",
-    "name": "nunesmatt",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/464#issuecomment-1263297128",
-        "date": "2022-09-30"
-      }
-    ]
-  },
-  {
-    "github": "obrl-soil",
-    "name": "obrl_soil",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/612#issuecomment-2053591926",
-        "date": "2024-04-13"
       }
     ]
   },
@@ -3204,40 +3232,12 @@
     ]
   },
   {
-    "github": "ottlngr",
-    "name": "ottlngr",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/onboarding/issues/218#issuecomment-404634185",
-        "date": "2018-07-12"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/285#issuecomment-477931686",
-        "date": "2019-03-29"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/342#issuecomment-546690572",
-        "date": "2019-10-27"
-      }
-    ]
-  },
-  {
     "github": "osorensen",
     "name": "Øystein Sørensen",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/606#issuecomment-1731654678",
         "date": "2023-09-22"
-      }
-    ]
-  },
-  {
-    "github": "pachamaltese",
-    "name": "Pachamaltese",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/292#issuecomment-483755607",
-        "date": "2019-04-16"
       }
     ]
   },
@@ -3326,30 +3326,30 @@
     ]
   },
   {
+    "github": "ottlngr",
+    "name": "Philipp Ottolinger",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/218#issuecomment-404634185",
+        "date": "2018-07-12"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/285#issuecomment-477931686",
+        "date": "2019-03-29"
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/342#issuecomment-546690572",
+        "date": "2019-10-27"
+      }
+    ]
+  },
+  {
     "github": "pchausse",
     "name": "Pierre Chausse",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/550#issuecomment-1235901756",
         "date": "2022-09-02"
-      }
-    ]
-  },
-  {
-    "github": "potterzot",
-    "name": "potterzot",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/software-review/issues/330#issuecomment-524492943",
-        "date": "2019-08-23"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/395#issuecomment-737551925",
-        "date": "2020-12-02"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/613#issuecomment-1848610962",
-        "date": "2023-12-09"
       }
     ]
   },
@@ -3601,7 +3601,7 @@
   },
   {
     "github": "salvafern",
-    "name": "salvafern",
+    "name": "Salvador Jesus Fernandez Bejarano",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/395#issuecomment-746784728",
@@ -3831,21 +3831,11 @@
   },
   {
     "github": "sokal1456",
-    "name": "sokal1456",
+    "name": "Soumya",
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/172#issuecomment-368403247",
         "date": "2018-02-26"
-      }
-    ]
-  },
-  {
-    "github": "statsmaths",
-    "name": "statsmaths",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/onboarding/issues/120#issuecomment-309288846",
-        "date": "2017-06-18"
       }
     ]
   },
@@ -3972,6 +3962,16 @@
     ]
   },
   {
+    "github": "statsmaths",
+    "name": "Taylor Arnold",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/120#issuecomment-309288846",
+        "date": "2017-06-18"
+      }
+    ]
+  },
+  {
     "github": "tedunderwood",
     "name": "Ted Underwood",
     "reviews": [
@@ -4040,18 +4040,8 @@
     ]
   },
   {
-    "github": "timelyportfolio",
-    "name": "timelyportfolio",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/onboarding/issues/95#issuecomment-285187561",
-        "date": "2017-03-08"
-      }
-    ]
-  },
-  {
     "github": "Tinula-kariyawasam",
-    "name": "Tinula-kariyawasam",
+    "name": "Tinula Kariyawasam",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/566#issuecomment-1467178633",
@@ -4296,6 +4286,16 @@
       {
         "url": "https://github.com/ropensci/software-review/issues/674#issuecomment-2597655892",
         "date": "2025-01-17"
+      }
+    ]
+  },
+  {
+    "github": "gzach93",
+    "name": "Zach Gajewski",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/627#issuecomment-2037644081",
+        "date": "2024-04-04"
       }
     ]
   },

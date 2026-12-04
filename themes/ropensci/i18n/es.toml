@@ -513,6 +513,15 @@
 [Thanks-to-reviewers]
   other = '¡Muchas gracias a todas las personas revisoras!'
 
+[Our-guest-editors]
+  other = 'Nuestro equipo de edición invitado'
+
+[Thanks-to-guest-editors]
+  other = '¡Muchas gracias a las personas que han sido editoras invitadas y han gestionado envíos junto al equipo editorial!'
+
+[submission-number]
+  other = 'envío {{ .Number }}'
+
 [rOpenSci-role]
   other = '{{ .role }} de rOpenSci'
 
