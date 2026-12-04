@@ -47,7 +47,9 @@
       "strategic advisor"
     ],
     "past_roles": [
-      "editor"
+      "editor",
+      "staff",
+      "executive director"
     ],
     "mastodon": "https://mastodon.social/@inundata",
     "linkedin": "karthik-ram-93334954",
@@ -59,7 +61,8 @@
       }
     ],
     "bluesky": "karthik.io",
-    "orcid": "0000-0002-0233-1757"
+    "orcid": "0000-0002-0233-1757",
+    "cofounder": true
   },
   {
     "name": "Scott Chamberlain",
@@ -86,7 +89,8 @@
       }
     ],
     "mastodon": "https://hachyderm.io/@sckottie",
-    "orcid": "0000-0003-1444-9135"
+    "orcid": "0000-0003-1444-9135",
+    "cofounder": true
   },
   {
     "name": "Jeroen Ooms",
@@ -284,7 +288,8 @@
       "strategic advisor"
     ],
     "github": "cboettig",
-    "orcid": "0000-0002-1642-628X"
+    "orcid": "0000-0002-1642-628X",
+    "cofounder": true
   },
   {
     "name": "Jenny Bryan",

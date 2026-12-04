@@ -9,19 +9,13 @@
         {{ $personalUrl := .link }}
         {{ if and (not $personalUrl) .orcid }}{{ $personalUrl = printf "https://orcid.org/%s" .orcid }}{{ end }}
         {{ $nameUrl := $personalUrl }}
-        {{ $pictureUrl := $personalUrl }}
         {{ $authorPage := partial "people/author-page.html" .name }}
         {{ if and (not $authorPage) .alias }}{{ $authorPage = partial "people/author-page.html" .alias }}{{ end }}
-        {{ with $authorPage }}
-          {{ $nameUrl = .RelPermalink }}
-          {{ if in $.roles "staff" }}{{ $pictureUrl = .RelPermalink }}{{ end }}
-        {{ end }}
-        {{ if not $pictureUrl }}
+        {{ with $authorPage }}{{ $nameUrl = .RelPermalink }}{{ end }}
+        {{ if not $nameUrl }}
         <img class="user-img" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/>
-        {{ else if eq $pictureUrl $nameUrl }}
-        <a href="{{ $pictureUrl }}" class="d-block w-100" tabindex="-1" aria-hidden="true"><img class="user-img d-block" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/></a>
         {{ else }}
-        <a href="{{ $pictureUrl }}" class="d-block w-100"><img class="user-img d-block" src="{{ .image }}" alt="{{ .name }}" {{ with .credit }}title="{{ . }}"{{ end }}/></a>
+        <a href="{{ $nameUrl }}" class="d-block w-100" tabindex="-1" aria-hidden="true"><img class="user-img d-block" src="{{ .image }}" alt="" {{ with .credit }}title="{{ . }}"{{ end }}/></a>
         {{ end }}
         <a href="{{ $nameUrl }}" class="user-name">{{ .name }}</a>
         {{ with .affiliation }}

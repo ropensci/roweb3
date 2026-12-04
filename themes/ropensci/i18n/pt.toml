@@ -2,10 +2,10 @@
   other = 'Código de Conduta'
   
 [Associate-editor-of-software-peer-review]
-  other = 'Integrante da equipe editorial de revisão de software por pares da rOpenSci'
+  other = 'Integrante da equipe editorial de <a href="{{ .url }}">revisão de software por pares da rOpenSci</a>'
 
 [Former-associate-editor-of-software-peer-review]
-  other = 'Ex-integrante da equipe editorial de revisão de software por pares da rOpenSci'
+  other = 'Ex-integrante da equipe editorial de <a href="{{ .url }}">revisão de software por pares da rOpenSci</a>'
 
 [Editor-in-Chief]
   other = 'Editor(a)-chefe'
@@ -37,3 +37,36 @@
 
 [submission-number]
   other = 'submissão {{ .Number }}'
+
+[rOpenSci-role]
+  other = '{{ .role }} da rOpenSci'
+
+[Former-rOpenSci-role]
+  other = 'Ex-{{ .role }} da rOpenSci'
+
+[Former-role]
+  other = 'ex-{{ .role }}'
+
+[author-role-co-founder]
+  other = 'Cofundador'
+
+[author-role-executive-director]
+  other = 'Diretor Executivo'
+
+[author-role-lead-infrastructure-engineer]
+  other = 'Engenheiro-chefe de infraestrutura'
+
+[author-role-community-manager]
+  other = 'Gestora de comunidades'
+
+[author-role-research-software-engineer]
+  other = 'Engenheira de software de pesquisa'
+
+[author-role-technical-lead]
+  other = 'líder técnico'
+
+[Champion-of-champions-program]
+  other = '<a href="{{ .url }}">Campeã(o) da rOpenSci</a>'
+
+[Mentor-of-champions-program]
+  other = 'Mentor(a) no <a href="{{ .url }}">Programa de Campeãs e Campeões da rOpenSci</a>'

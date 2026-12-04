@@ -1,5 +1,5 @@
 ---
 name: Cheryl Isabella Lim
-bio: rOpenSci Champion - Maastricht University
+bio: Maastricht University
 github: cherylisabella
 ---
