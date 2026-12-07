@@ -122,8 +122,8 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 
 - **Ana Carolina Moreno** from Brazil is participating in the program to train as a reviewer.
   Her project involves carrying out the entire review process for an R package in Portuguese and as part of a group.
-  To this end, Ana has been working with package developers in Brazil to select a package that can be used in the Portuguese-language pilot.
-  Participants from previous cohorts of the program will take part in this initiative and document both experiences to incorporate what they’ve learned into rOpenSci’s processes and guidelines.
+  To this end, Ana has been working with package developers in Brazil to select a package for this Portuguese-language pilot.
+  Participants from previous Champions cohorts will also take part in this initiative and document their experiences so we can incorporate what they’ve learned into rOpenSci’s processes and guidelines.
 
 - **Lucía Rodríguez-Planes** from Argentina is another participant in the program, training not only as a package developer but also as a software reviewer.
   Lucía is [joins the team leading the pilot for group package reviews](https://github.com/ropensci/software-review/issues/796) .
