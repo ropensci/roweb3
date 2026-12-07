@@ -1,6 +1,6 @@
 {{- /*
-  Renders the rOpenSci projects an author leads and participates in,
-  one paragraph each, according to the "leads" and "participates" fields
+  Renders the rOpenSci projects an author leads and contributes to,
+  one paragraph each, according to the "leads" and "contributes" fields
   of their entry in data/team/team.json, matched on the name,
   e.g. "Leads: Champions Program, Coworking".
   Each value is the section of the project's page in content/ (e.g. "champions"),
@@ -14,7 +14,7 @@
   {{- $person := . -}}
   {{- $projectFields := slice
     (dict "field" "leads" "labelKey" "Leads-projects")
-    (dict "field" "participates" "labelKey" "Participates-in-projects")
+    (dict "field" "contributes" "labelKey" "Contributes-to-projects")
   -}}
   {{- range $projectField := $projectFields -}}
     {{- $projectLinks := slice -}}

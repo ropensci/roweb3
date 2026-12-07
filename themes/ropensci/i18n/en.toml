@@ -540,8 +540,8 @@
 [Leads-projects]
   other = 'Leads: {{ .projects }}'
 
-[Participates-in-projects]
-  other = 'Participates in: {{ .projects }}'
+[Contributes-to-projects]
+  other = 'Contributes to: {{ .projects }}'
 
 [Champion-of-champions-program]
   other = '<a href="{{ .url }}">rOpenSci Champion</a>'
