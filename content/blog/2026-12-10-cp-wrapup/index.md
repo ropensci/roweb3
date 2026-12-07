@@ -112,7 +112,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 </div>
 </div>
 
-- **Mauro Loprete** , from Uruguay, who holds a bachelor’s degree in Statistics from the University of the Republic, submitted his MetaSurvey package—developed as part of his final undergraduate thesis—for review.
+- **Mauro Loprete**, from Uruguay holds a bachelor’s degree in Statistics from the University of the Republic, and submitted his MetaSurvey package—developed as part of his final undergraduate thesis—for review.
   The package is an engine for processing sample survey data that logs each transformation step along with the sampling design and allows the procedure to be exported as reusable “recipes.” He validated it using survey examples from Uruguay, Argentina, Brazil, Chile, and the United States.
   His mentor was [ Ronny Hernandez Mora](/author/ronny-hernandez-mora/) from Costa Rica.[](https://github.com/ropensci/software-review/issues/752) [In an initial submission](https://github.com/ropensci/software-review/issues/752) , the team concluded that the package had many different objectives and that, from the perspective of maintainable, usable, and sustainable software, it would be advisable to split it into more than one package.
   Mauro has already submitted [MetaSurveyCore for review](https://github.com/ropensci/software-review/issues/796) .
