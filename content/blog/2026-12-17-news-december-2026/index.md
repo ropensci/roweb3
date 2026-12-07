@@ -10,7 +10,7 @@ description:
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
-rmd_hash: a92b801d10e34267
+rmd_hash: 1a9c19cb4f1a0bd2
 
 ---
 
@@ -99,8 +99,6 @@ Find out more about [Software Peer Review](/software-review) and how to get invo
 ## On the blog
 
 <!-- Do not forget to rebase your branch! -->
-
-### Software Review
 
 - [From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge) by Yanina Bellini Saibene. .
 
