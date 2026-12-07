@@ -169,9 +169,9 @@ Here are two papers related to this work: [A Modeling Framework for the Inoperab
 
 One of the program’s goals is to serve as a bridge to new opportunities, not only for those who participate directly in the program, but for rOpenSci as a whole.
 
-**Diana** has embraced her role as an ambassador and champion with great enthusiasm: she served as a reviewer for the [ ibger](https://github.com/ropensci/software-review/issues/787) package, which provides access to Brazilian census data, and is now part of the team of reviewers conducting [ the group review pilot](https://github.com/ropensci/software-review/issues/796) .
-She has also actively collaborated and participated in [ LatinR 2025 by leading the workshop](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy) [](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy)[*“Workflow Automation in R and Python with Targets and Snakemake”*](https://github.com/ddiannae/latinr-targets) in Spanish; she has participated in the [ mini-hackathons and translathons](https://ropensci.org/blog/2025/01/24/coworking-hackathons/) organized by rOpenSci; and at [ LatinR 2026](https://latinr.org/cronograma/hackear/)where she contributed to various packages.
-Finally, he offered office hours for the 2026–2027 cohort of the Champions program.
+**Diana** has embraced her role as ambassador and Champion with great enthusiasm: she served as a reviewer for the [ibger](https://github.com/ropensci/software-review/issues/787) package, which provides access to Brazilian census data, and is now part of the team of reviewers conducting [the group review pilot](https://github.com/ropensci/software-review/issues/796).
+She also actively collaborated and participated in [LatinR 2025 by leading the workshop](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy) "[Workflow Automation in R and Python with Targets and Snakemake](https://github.com/ddiannae/latinr-targets)" in Spanish; she has participated in the [mini-hackathons and translathons](/blog/2025/01/24/coworking-hackathons/) at rOpenSci and at [LatinR 2026](https://latinr.org/cronograma/hackear/) where she contributed to various packages.
+Finally, she offered office hours for the 2026–2027 cohort of the Champions Program.
 
 **Erik** , \*\* Monika\*\*
 
