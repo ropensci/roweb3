@@ -143,8 +143,8 @@ She was also a panelist at the rOpenSci event "[Free Research Software in Latin 
 He also [published a paper on RAMEN](https://link.springer.com/article/10.1186/s13059-025-03864-4) and presented RAMEN at [LatinR 2024](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) and at the [Epigenomics of Common Diseases conference](https://coursesandconferences.wellcomeconnectingscience.org/event/epigenomics-of-common-diseases-20261104/) in November.
 Erick also plans to lead a mini-workshop on package development at his home university in Mexico in December.
 
-- **Guadalupe** presented the package’s contribution to the Matilda Chair’s publishing ecosystem at the launch of the seventh book in the collection and will present it at the [ Latin American Symposium on Research and Innovation by Women in Engineering](https://www.siilmi-catedramatilda.com) in Mar del Plata, Argentina (December).
-  Thanks to her participation in the program, she received a scholarship to attend [ posit::conf 2026](https://conf.posit.co/2026/) .
+**Guadalupe** presented the package’s contribution to the Matilda Chair’s publishing ecosystem at the launch of the seventh book in the collection and will present it at the [Latin American Symposium on Research and Innovation by Women in Engineering](https://www.siilmi-catedramatilda.com) in Mar del Plata, Argentina (December).
+Thanks to her participation in the program, she received a scholarship to attend [posit::conf 2026](https://conf.posit.co/2026/).
 
 - **Valentina** presented her package at the
 
