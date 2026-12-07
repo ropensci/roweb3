@@ -181,7 +181,7 @@ This cohort delivered high-quality software focused on data, disciplines, and co
 
 As we listened to their presentations during the cohort’s closing ceremony, one theme emerged repeatedly: the projects thrived thanks to the support of the mentors, feedback from peer review, and collaboration among peers.
 
-Among the most frequently mentioned technical lessons are continuous testing, defensive programming, reducing dependencies, continuous integration, documentation, and code modularization, as well as learning to release a package before it’s perfect and to collaborate within the community.
+Among the most frequently mentioned technical lessons are continuous integration and testing, defensive programming, reducing dependencies, documentation, and code modularization, as well as learning to release a package before it’s perfect and to collaborate within the community.
 
 Many projects are still underway: several packages are in the process of being reviewed, submitted to CRAN or Bioconductor, or awaiting the publication of an academic article.
 
