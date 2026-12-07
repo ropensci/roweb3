@@ -53,6 +53,7 @@ Existing examples:
 - `partials/team/check-images.html`: a photo listed in `data/team/*.json` that is missing or not square.
 - `partials/blogs/check-dois.html`: two blog posts (in any language) sharing a DOI.
 - `partials/check-duplicate-urls.html`: two pages with the same URL (e.g. the same slug), called from `_default/baseof.html`.
+- `partials/people/check-author-files.html`: a link field in the wrong place (a team member's author file, a translation), an unknown field, a malformed or duplicate ORCID, a former or current editor without ORCID, or two people with the same name, in `content/author` or `data/team/*.json`.
 - `software-review/list.html`: editors in `data/team/team.json` without a `github`, `stats` or `generalreview` entry.
 
 Write the message for the person who edits the content, who may not read the layouts:
@@ -77,6 +78,12 @@ Build without `--quiet`, which hides the message.
 
 Some sections have templates besides HTML (e.g. JSON: `blog/list.json.json`, `search/list.json.json`; see `[outputs]` in `config.toml`).
 Changing what an HTML layout shows may mean changing its other templates too, and logic both need goes in a returning partial (see "Idioms").
+
+### Team roles on author pages
+
+`partials/team/staff-advisor-roles.html` shows the role of current and former staff and co-founders on their author page, with labels from `i18n` keys `author-role-<urlized role>`.
+Translations belong to the role, not the person, so a gendered form (e.g. "Ingeniera de Comunidad") can be wrong for someone else.
+When adding a staff member or a role, or changing someone's role (in `data/team/team.json` or the lists in the partial), check their author page in every language, and point out to the user any label whose gender or wording doesn't fit.
 
 ### Checking the output
 

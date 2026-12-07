@@ -1,13 +1,15 @@
 {{- /*
   Returns the URL of an author's picture: their "img" if set, else their GitHub avatar if "github" is set,
   else an identicon generated from their name.
+  The fields come from partials/people/author-profile.html (data/team/team.json for team members).
   Context: the author's page.
 */ -}}
+{{- $profile := partial "people/author-profile.html" . -}}
 {{- $result := "" -}}
-{{- if isset .Params "img" -}}
-  {{- $result = print "/" .Params.img | absURL -}}
-{{- else if isset .Params "github" -}}
-  {{- $result = print "https://github.com/" .Params.github ".png" -}}
+{{- if $profile.img -}}
+  {{- $result = print "/" $profile.img | absURL -}}
+{{- else if $profile.github -}}
+  {{- $result = print "https://github.com/" $profile.github ".png" -}}
 {{- else -}}
   {{- $result = print "https://api.dicebear.com/7.x/identicon/svg?seed=" (md5 .Params.name) "&rowColor=276dcc&size=50" -}}
 {{- end -}}
