@@ -114,9 +114,10 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 
 - **Mauro Loprete**, from Uruguay holds a bachelor’s degree in Statistics from the University of the Republic, and submitted his MetaSurvey package—developed as part of his final undergraduate thesis—for review.
   The package is an engine for processing sample survey data that logs each transformation step along with the sampling design and allows the procedure to be exported as reusable “recipes.” He validated it using survey examples from Uruguay, Argentina, Brazil, Chile, and the United States.
-  His mentor was [ Ronny Hernandez Mora](/author/ronny-hernandez-mora/) from Costa Rica.[](https://github.com/ropensci/software-review/issues/752) [In an initial submission](https://github.com/ropensci/software-review/issues/752) , the team concluded that the package had many different objectives and that, from the perspective of maintainable, usable, and sustainable software, it would be advisable to split it into more than one package.
-  Mauro has already submitted [MetaSurveyCore for review](https://github.com/ropensci/software-review/issues/796) .
-  The submission also served [ an example of how to disclose the use of generative AI in development](https://github.com/ropensci/software-review/issues/752#issuecomment-3938097125) —a point that now has a specific section in the review process.
+  Mauro's mentor was [Ronny Hernández Mora](/author/ronny-hernandez-mora/) from Costa Rica.
+  [In an initial submission](https://github.com/ropensci/software-review/issues/752), the team concluded that the package had many different objectives and that, from the perspective of maintainable, usable, and sustainable software, it would be advisable to split it into more than one package.
+  As a result, Mauro split his package into smaller pieces and has already submitted the new [MetaSurveyCore for review](https://github.com/ropensci/software-review/issues/796).
+  This submission also served as [an example of how to disclose the use of generative AI in package development](https://github.com/ropensci/software-review/issues/752#issuecomment-3938097125), an aspect of review which now has a dedicated section in the process.
   In addition, rOpenSci plans to test a group review format with this package: several people will do preliminary work and then meet for an hour and a half for a joint technical review.
 
 - **Ana Carolina Moreno** from Brazil is participating in the program to train as a reviewer.
