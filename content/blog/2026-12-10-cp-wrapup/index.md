@@ -132,7 +132,9 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 {fig-alt="The Metasurvey poster at useR!
 2026"}} 2026" caption="The Metasurvey poster at useR!
 
-## Outreach Activities
+## Outreach activities
+
+In addition to their main projects, all Champions also perform outreach activities, sharing what they have learned with their own communities.
 
 - **Diana** gave a
 
