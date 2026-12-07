@@ -127,8 +127,9 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay. Soledad
   Lucía is [joining the team leading the pilot for group package reviews](https://github.com/ropensci/software-review/issues/796).
   This pilot aims to design and document a collaborative review process involving 4 to 6 people, allowing us to perform this task efficiently without compromising rigor when reviewing large packages. Her mentor is [Elio Campitelli](/author/elio-campitelli/) from Argentina.
 
-{fig-alt="The Metasurvey poster at useR!
-2026"}} 2026" caption="The Metasurvey poster at useR!
+{{< figure src="poster_metasurvey.png" class="center" width="300" alt="The Metasurvey poster at useR!
+2026" caption="The Metasurvey poster at useR!
+2026" >}}
 
 ## Outreach activities
 
@@ -152,13 +153,13 @@ Here are two papers related to this work: [A Modeling Framework for the Inoperab
 <div class="row">
 <div class="col-md-6">
 
-{fig-alt="Valentina standing there giving her presentation, with her slides projected onto a monitor next to her"}}
+{{< figure src="valentina_talk.png" alt="Valentina standing there giving her presentation, with her slides projected onto a monitor next to her" >}}
 
 </div>
 
 <div class="col-md-6">
 
-{fig-alt="Participants in the rOpenSci program attending Posit::Conf"}}
+{{< figure src="posit_conf.jpg" alt="Participants in the rOpenSci program attending Posit::Conf">}}
 
 </div>
 </div>
