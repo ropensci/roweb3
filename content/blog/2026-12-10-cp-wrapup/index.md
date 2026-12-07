@@ -98,7 +98,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay. Soledad
 <div class="row">
 <div class="col-md-6">
 
-{{< figure src="Erik_LatinR.png" alt="Erick presenting RAMEN on LatinR" caption=Erick presenting RAMEN on LatinR" >}}
+{{< figure src="Erik_LatinR.png" alt="Erick presenting RAMEN on LatinR" caption="Erick presenting RAMEN on LatinR" >}}
 
 </div>
 
