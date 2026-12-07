@@ -33,7 +33,8 @@ Esta tabla resume los proyectos que fueron desarrollados exitosamente durante es
 | Mónika Ávila | SelectRE4 | Paquete nuevo | Selección de efectos aleatorios con el AIC condicional | Luis Verde |
 | Soledad Araya | VotosCL | Paquete nuevo | Datos electorales de Chile | Elina Gómez |
 | Mauro Loprete | MetaSurveyCore | Revisión por pares | Procesamiento reproducible de encuestas por muestreo | Ronny Hernandez Mora|
-| Ana Carolina | geobr o censobr | Revisión por pares | Piloto de revision en Portugues | Milagros |
+| Ana Carolina | geobr o censobr | Revisión por pares | Piloto de revisión en Portugues | Milagros |
+  | Lucía Rodríguez Planes | metasurvey.Core, piloto de la revisión grupal | Elio Campitelli|
 
 {{< figure src="rpackages.png" class="center" alt="7 hex con los logos y nombres de los paquetes: metasurvey, votosCL, HazardMaps, MBCp, SelectRE4, RAMEN, matildaNLP" caption="Paquetes desarrollados o revisados por la cohorte 2025-2026 del programa de campeon(a|e)s" >}}
 

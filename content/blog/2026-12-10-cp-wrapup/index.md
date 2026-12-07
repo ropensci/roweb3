@@ -36,6 +36,7 @@ Each participant had an individual mentor who supported them throughout this pro
   | Soledad Araya Orrego     | votosCL          | New package | Chilean Election Data                                      | Elina Gómez          |
   | Mauro Loprete     | MetaSurveyCore   | Peer review | Reproducible Processing of Sample Surveys                  | Ronny Hernández Mora |
   | Ana Carolina Moreno      | geobr or censobr | Peer review | Pilot review in Portuguese                                 | Milagros Mendoza              |
+  | Lucía Rodríguez Planes | metasurvey.Core, pilot group review | Elio Campitelli|
 
 {{< figure src="rpackages.png" class="center" alt="7 hex files with the logos and names of the packages: metasurvey, votosCL, HazardMaps, MBCp, SelectRE4, RAMEN, matildaNLP" caption="Pakages developed and reviewed by the 2025-2026 cohort" >}}
 
