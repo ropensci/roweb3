@@ -39,20 +39,20 @@ Esta tabla resume los proyectos que fueron desarrollados exitosamente durante es
 
 ### Paquetes nuevos
 
-- **Diana García**, de México, bióloga computacional en el Dana-Farber Cancer Institute (Boston, EE.UU.), creó el paquete MBCp.
+**Diana García**, de México, bióloga computacional en el Dana-Farber Cancer Institute (Boston, EE.UU.), creó el paquete MBCp.
 El paquete da acceso a los datos del [Metastatic Breast Cancer Project](https://www.broadinstitute.org/news/metastatic-breast-cancer-project-posts-first-wave-genomic-clinical-and-patient-reported-data), una iniciativa del [Broad Institute](https://www.broadinstitute.org) y el [Dana-Farber Cancer Institute](https://www.dana-farber.org), desarrollada junto con pacientes a través de la organización sin fines de lucro [Count Me In](https://joincountmein.org).
 Los datos clínicos, genómicos y poblacionales están almacenados en el [Dataverse de Harvard](https://dataverse.harvard.edu), y MBCp incluye funciones para traerlos a R y limpiarlos, para graficar la expresión de genes según subtipos de tumor y para mantener etiquetas y colores consistentes, de modo que los análisis del proyecto sean reproducibles.
 Su mentora fue [Geraldine Gómez Millán](/author/geraldine-gómez-millán/) de Colombia.
 
 
-- **Guadalupe Pascal**, de Argentina, creó el paquete MatildaNLP, que facilita el análisis lingüístico y computacional de la colección de libros de la [Cátedra Abierta Latinoamericana Matilda](https://www.catedramatilda.org) y las mujeres en ingeniería (CAL Matilda).
+**Guadalupe Pascal**, de Argentina, creó el paquete MatildaNLP, que facilita el análisis lingüístico y computacional de la colección de libros de la [Cátedra Abierta Latinoamericana Matilda](https://www.catedramatilda.org) y las mujeres en ingeniería (CAL Matilda).
 El paquete da acceso a un [corpus de seis libros escritos entre 2019 y 2025](https://www.catedramatilda.org/libros-cal/), con más de 200 ensayos autobiográficos de mujeres en ingeniería de 17 países latinoamericanos.
 El trabajo tiene dos repositorios: uno de preparación, con un pipeline documentado y reproducible que conserva expresiones idiomáticas y metadatos como el año, el tomo y el lugar de procedencia de cada autora, y otro de acceso, con la función `get_matilda()`, que entrega los datos limpios en formato *tidy*, listos para usar con herramientas como tidytext.
 Su mentora fue [Carolina Pradier](/author/carolina-pradier/) de Argentina.
 El proyecto dio origen a dos artículos, uno sobre un flujo de trabajo para evaluar las limitaciones de los modelos de procesamiento de lenguaje natural en corpus subrepresentados, y otro sobre el pipeline de limpieza y creación del paquete.
 
 
-- **Valentina Clavijo**, de Colombia, estudiante de doctorado en el Politécnico de Milán (Italia), creó el paquete [HazardMaps](https://github.com/Valentina9619/HazardMaps), para el modelado de dependencia espacial y la generación de pseudoescenarios de desastres naturales que afectan a infraestructuras críticas como las redes de energía, transporte, agua e hidrocarburos.
+**Valentina Clavijo**, de Colombia, estudiante de doctorado en el Politécnico de Milán (Italia), creó el paquete [HazardMaps](https://github.com/Valentina9619/HazardMaps), para el modelado de dependencia espacial y la generación de pseudoescenarios de desastres naturales que afectan a infraestructuras críticas como las redes de energía, transporte, agua e hidrocarburos.
 El paquete ofrece un flujo unificado que va desde la recolección y preparación de los datos, pasando por el ajuste de distribuciones marginales y la selección de modelos de correlación espacial, hasta la generación de escenarios con cópulas o campos estocásticos.
 Funciona con distintos tipos de grillas, como las rectangulares y las rotadas.
 Su mentor fue [Pablo Tiscornia](/author/pablo-tiscornia/) de Argentina.
@@ -73,13 +73,13 @@ El [paquete está abierto en GitHub](https://github.com/Valentina9619/HazardMaps
 </div>
 
 
-- **Mónica Ávila**, de Bolivia, viviendo en Suiza, creó el paquete SelectRE4 como parte de su posdoctorado.
+**Mónica Ávila**, de Bolivia, viviendo en Suiza, creó el paquete SelectRE4 como parte de su posdoctorado.
 El paquete ayuda a elegir la estructura de efectos aleatorios en modelos mixtos con diseños cruzados (por ejemplo, participantes e ítems en experimentos de psicología o psicolingüística), usando el criterio de información de Akaike condicional.
 Entre sus funciones están `selectmodel()`, que identifica el mejor modelo entre una familia de candidatos, y `getsafeAIC()`, que captura los errores de convergencia que de otro modo pueden llevar a elegir silenciosamente un modelo incorrecto.
 Su mentor fue [Luis D. Verde Arregoitia](/author/luis-d.-verde-arregoitia/) de México.
 El paquete sigue en desarrollo, con README, viñeta y sitio con pkgdown listos. Se espera liberarlo en enero de 2027 junto con la publicación del paper correspondiente.
 
-- **Soledad Araya**, de Chile, creó el paquete [votosCL](https://github.com/snaraya/votosCL), que estandariza las bases de datos electorales del Servicio Electoral de Chile (Servel).
+**Soledad Araya**, de Chile, creó el paquete [votosCL](https://github.com/snaraya/votosCL), que estandariza las bases de datos electorales del Servicio Electoral de Chile (Servel).
 Las bases originales cambian de formato entre elecciones, y el paquete agrega variables que faltaban, como el género de las candidaturas y el código comunal, unifica los nombres de partidos y candidatas y candidatos, y permite hacer seguimiento de reelecciones.
 Su mentor o mentora fue [Elina Gómez](/author/elina-gómez/) de Uruguay.
 Soledad decidió publicar el paquete, aunque todavía no pasó por revisión, para que pudiera usarse ya: lo usa en sus cursos y sus estudiantes y colegas aportan comentarios que ayudan a mejorarlo.
@@ -87,7 +87,7 @@ La dirección del Servicio Electoral de Chile mostró interés en el trabajo.
 
 ### Revisión por pares de paquetes existentes
 
-- **Erick Navarro**, de México, candidato a doctor en bioinformática en The University of British Columbia (Canadá), sometió su [paquete RAMEN](https://github.com/ropensci/RAMEN) a la revisión por pares de rOpenSci.
+**Erick Navarro**, de México, candidato a doctor en bioinformática en The University of British Columbia (Canadá), sometió su [paquete RAMEN](https://github.com/ropensci/RAMEN) a la revisión por pares de rOpenSci.
 RAMEN permite integrar de forma reproducible datos de metilación del ADN y variantes genéticas para entender cómo ambos factores influyen en las marcas de metilación en todo el genoma.
 La revisión se extendió de enero a agosto de 2026, con [Mauro Lepore como editor y Lluís Revilla y Ulduz Vafadarshamasbi como revisores](https://github.com/ropensci/software-review/issues/743).
 Su mentora fue [Pao Corrales](/author/pao-corrales/), de Argentina.
@@ -109,7 +109,7 @@ Después de la aprobación de la revision de rOpenSci, Erick sometió RAMEN a Bi
 </div>
 
 
-- **Mauro Loprete**, de Uruguay, licenciado en Estadística por la Universidad de la República, sometió a revisión su paquete MetaSurvey, desarrollado en su trabajo final de grado.
+**Mauro Loprete**, de Uruguay, licenciado en Estadística por la Universidad de la República, sometió a revisión su paquete MetaSurvey, desarrollado en su trabajo final de grado.
 El paquete es un motor para procesar datos de encuestas por muestreo, que registra cada paso de transformación junto con el diseño muestral y permite exportar el procedimiento como "recetas" reutilizables.
 Lo validó con ejemplos de encuestas de Uruguay, Argentina, Brasil, Chile y Estados Unidos.
 Su mentor fue [Ronny Hernandez Mora](/author/ronny-hernandez-mora/) de Costa Rica. 
@@ -117,10 +117,9 @@ Su mentor fue [Ronny Hernandez Mora](/author/ronny-hernandez-mora/) de Costa Ric
 La sumisión también fue [un ejemplo de cómo declarar el uso de IA generativa en el desarrollo](https://github.com/ropensci/software-review/issues/752#issuecomment-3938097125), un punto que hoy tiene una sección específica en el proceso de revision.
 Además, rOpenSci planea probar con su paquete un formato de revisión grupal: varias personas harán un trabajo previo y luego se reunirán durante una hora y media para una revisión técnica en conjunto.
 
-- **Ana Carolina Moreno** de Brasil, participa del programa para formarse como revisora. Su proyecto incluye realizar todo el proceso de revision de un paquete de R en portugués y en grupo. Para ello, Ana estuvo trabajando con desarrolladores de paquetes de Brasil para elegir un paquete que pueda ser usando en el piloto en portugués. Participantes del programa de cohortes anteriores van a participar en esta iniciativa y documentar ambas experiencias para incorporar lo aprendido en los procesos y guias de rOpenSci. 
+**Ana Carolina Moreno** de Brasil, participa del programa para formarse como revisora. Su proyecto incluye realizar todo el proceso de revision de un paquete de R en portugués y en grupo. Para ello, Ana estuvo trabajando con desarrolladores de paquetes de Brasil para elegir un paquete que pueda ser usando en el piloto en portugués. Participantes del programa de cohortes anteriores van a participar en esta iniciativa y documentar ambas experiencias para incorporar lo aprendido en los procesos y guias de rOpenSci. Su mentora es [Milagros Mendoza](/author/milagros-mendoza/). 
 
-- **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable.  
-
+- **Lucía Rodríguez-Planes** de Argentina, es otra de las personas que participa del programa para formarse no solo como desarrolladora de paquetes si no también como revisora de software. Lucía se [suma al equipo que está llevando adelante el piloto de revisiones grupales de paquetes](https://github.com/ropensci/software-review/issues/796).  Este piloto busca diseñar y documentar un proceso de revisión conjunto entre 4 a 6 personas que nos permita realizar esta tarea de forma eficiente y sin perder rigor en paquetes de tamaño considerable. Su mentore es [Elio Campitelli](/author/elio-campitelli/).  
 
 
 {{< figure src="poster_metasurvey.png" class="center" width="300" alt="El poster de Metasurvey en useR! 2026" caption="El poster de Metasurvey en useR! 2026" >}}
