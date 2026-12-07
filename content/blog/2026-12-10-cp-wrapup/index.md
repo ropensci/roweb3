@@ -190,4 +190,4 @@ There are also new roles: some members of this cohort are already serving as rev
 It is a joy and a source of pride to accompany these individuals as they develop their projects and to witness the great progress and achievements they’ve made after a year of hard work.
 **Congratulations!**
 
-To stay up to date on the program’s latest news, visit our [ events and talks](https://ropensci.org/events/) section , our [ newsletter](https://news.ropensci.org) and our social media channels.
+To stay up to date on the program’s latest news, visit our [events and talks](/events/) section, our [newsletter](https://news.ropensci.org) and our social media channels.
