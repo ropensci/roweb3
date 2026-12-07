@@ -175,7 +175,7 @@ Finally, she offered office hours for the 2026–2027 cohort of the Champions Pr
 
 Further, **Erik**, **Monika**, and **Guadalupe** joined as [mentors for the 2026–2027 cohort of the program](/blog/2026/05/06/mentors-2026/)!
 
-## Cohort Achievements and Next Steps
+## Cohort achievements and next steps
 
 This cohort delivered high-quality software focused on data, disciplines, and communities in Latin America and other regions: from cancer genomics and epigenetics to surveys, election data, and infrastructure engineering.
 
