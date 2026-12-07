@@ -139,17 +139,9 @@ In addition to their main projects, all Champions also perform outreach activiti
 **Diana** gave a lightning talk at R/Medicine titled "[The MBCproject R Package: Enabling reproducible analysis of multi-omic data in metastatic breast cancer](https://rconsortium.github.io/RMedicine_website/Abstracts.html#the-mbcproject-r-package-enabling-reproducible-analysis-of-m)", as well as at the R Consortium conference in May 2026, and a poster at the American Association for Cancer Research meeting.
 She was also a panelist at the rOpenSci event "[Free Research Software in Latin America](https://ropensci.org/es/commcalls/champions-latino-2026/)".
 
-- **Erick** participated alongside Diana in those \* community discussions on\* “Free Research Software in Latin America,” sharing his experience with people who wanted to apply to the program.
-  He presented RAMEN at [ LatinR](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) and announced [ RAMEN’s approval in the rOpenSci review process on LinkedIn](https://lnkd.in/p/e-ZFibDy) , [ sharing the package’s paper](https://link.springer.com/article/10.1186/s13059-025-03864-4)
-
-  ```
-     and presented the package at the 
-  ```
-  [ Epigenomics of Common Diseases](https://coursesandconferences.wellcomeconnectingscience.org/event/epigenomics-of-common-diseases-20261104/) conference in November.
-
-  ```
-     She also plans to lead a mini-workshop on package development at her home university in Mexico in December.
-  ```
+**Erick** participated alongside Diana in the community discussions on “Free Research Software in Latin America,” sharing his experience with people who wanted to apply to the Champions Program.
+He also [published a paper on RAMEN](https://link.springer.com/article/10.1186/s13059-025-03864-4) and presented RAMEN at [LatinR 2024](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) and at the [Epigenomics of Common Diseases conference](https://coursesandconferences.wellcomeconnectingscience.org/event/epigenomics-of-common-diseases-20261104/) in November.
+Erick also plans to lead a mini-workshop on package development at his home university in Mexico in December.
 
 - **Guadalupe** presented the package’s contribution to the Matilda Chair’s publishing ecosystem at the launch of the seventh book in the collection and will present it at the [ Latin American Symposium on Research and Innovation by Women in Engineering](https://www.siilmi-catedramatilda.com) in Mar del Plata, Argentina (December).
   Thanks to her participation in the program, she received a scholarship to attend [ posit::conf 2026](https://conf.posit.co/2026/) .
