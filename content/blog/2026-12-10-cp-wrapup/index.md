@@ -127,9 +127,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay. Soledad
   Lucía is [joining the team leading the pilot for group package reviews](https://github.com/ropensci/software-review/issues/796).
   This pilot aims to design and document a collaborative review process involving 4 to 6 people, allowing us to perform this task efficiently without compromising rigor when reviewing large packages. Her mentor is [Elio Campitelli](/author/elio-campitelli/) from Argentina.
 
-{{< figure src="poster_metasurvey.png" class="center" width="300" alt="The Metasurvey poster at useR!
-2026" caption="The Metasurvey poster at useR!
-2026" >}}
+{{< figure src="poster_metasurvey.png" class="center" width="300" alt="The Metasurvey poster at useR! 2026" caption="The Metasurvey poster at useR! 2026" >}}
 
 ## Outreach activities
 
