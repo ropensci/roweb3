@@ -165,7 +165,7 @@ Here are two papers related to this work: [A Modeling Framework for the Inoperab
 </div>
 </div>
 
-## Activities Beyond the Program
+## Activities beyond the program
 
 One of the program’s goals is to serve as a bridge to new opportunities, not only for those who participate directly in the program, but for rOpenSci as a whole.
 **Diana** has embraced her role as an ambassador and champion with great enthusiasm: she served as a reviewer for the [ ibger](https://github.com/ropensci/software-review/issues/787) package, which provides access to Brazilian census data, and is now part of the team of reviewers conducting [ the group review pilot](https://github.com/ropensci/software-review/issues/796) .
