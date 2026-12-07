@@ -149,8 +149,7 @@ Thanks to her participation in the program, she received a scholarship to attend
 **Valentina** presented her package at the ICRE Reliability Engineering conference in China and included it in her doctoral dissertation, which she will defend in late 2026.
 Here are two papers related to this work: [A Modeling Framework for the Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Spatially Distributed Natural Hazards](https://doi.org/10.1016/j.ress.2026.112830) and [Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Natural Hazards Considering Climate Change](https://doi.org/10.1016/j.ijdrr.2026.106172)
 
-- **Mauro** gave a [       
-   regular talk about the package at LatinR 2025](https://youtu.be/Z1Xzm48juT4?si=hC0KLSz4pwrcd6IL) and presented a poster on the architecture of his package at [ useR! 2026](https://user2026.r-project.org), in Warsaw.
+**Mauro** gave a [talk about his package at LatinR 2025](https://youtu.be/Z1Xzm48juT4?si=hC0KLSz4pwrcd6IL) and presented a poster on the architecture of his package at [useR! 2026](https://user2026.r-project.org), in Warsaw.
 
 <div class="row">
 <div class="col-md-6">
