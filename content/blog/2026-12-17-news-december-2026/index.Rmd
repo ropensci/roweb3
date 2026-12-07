@@ -540,12 +540,7 @@ parse_one_post <- function(path) {
     date = anytime::anydate(yaml$date),
     author = nice_string(yaml$author),
     title = yaml$title,
-    software_peer_review = "Software Peer Review" %in% yaml$tags,
-    tech_note = "tech notes" %in%
-      yaml$tags &&
-      !"Software Peer Review" %in% yaml$tags,
-    other = !"tech notes" %in% yaml$tags &&
-      !"Software Peer Review" %in% yaml$tags,
+    tech_note = "tech notes" %in% yaml$tags,
     socialImg = yaml$socialImg %||% "",
     socialAlt = yaml$socialAlt %||% "",
     description = yaml$description %||% "",
@@ -664,25 +659,9 @@ format_post <- function(dir) {
   string
 }
 
-software_review <- posts[purrr::map_lgl(
-  posts,
-  ~ any(.x[["software_peer_review"]])
-)]
-if (length(software_review) > 0) {
-  cat("### Software Review\n\n")
-  cat(
-    paste0(
-      unique(purrr::map_chr(software_review, format_post)),
-      collapse = "\n\n"
-    )
-  )
-  cat("\n\n")
-}
+is_tech_note <- purrr::map_lgl(posts, ~ any(.x[["tech_note"]]))
 
-others <- posts[purrr::map_lgl(
-  posts,
-  ~ any(.x[["other"]]) && !any(.x[["software_peer_review"]])
-)]
+others <- posts[!is_tech_note]
 if (length(others) > 0) {
   cat(
     paste0(
@@ -693,8 +672,7 @@ if (length(others) > 0) {
   cat("\n\n")
 }
 
-
-tech_notes <- posts[purrr::map_lgl(posts, ~ any(.x[["tech_note"]]))]
+tech_notes <- posts[is_tech_note]
 if (length(tech_notes) > 0) {
   cat("\n\n")
   cat("### Tech Notes\n\n")
