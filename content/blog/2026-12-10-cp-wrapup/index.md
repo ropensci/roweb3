@@ -146,11 +146,8 @@ Erick also plans to lead a mini-workshop on package development at his home univ
 **Guadalupe** presented the package’s contribution to the Matilda Chair’s publishing ecosystem at the launch of the seventh book in the collection and will present it at the [Latin American Symposium on Research and Innovation by Women in Engineering](https://www.siilmi-catedramatilda.com) in Mar del Plata, Argentina (December).
 Thanks to her participation in the program, she received a scholarship to attend [posit::conf 2026](https://conf.posit.co/2026/).
 
-- **Valentina** presented her package at the
-
-- ```
-  ICRE Reliability Engineering*        conference  in China and included it in her doctoral dissertation, which she will defend in late 2026. Here are two papers related to this work: [         A Modeling Framework for the Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Spatially Distributed Natural Hazards](https://doi.org/10.1016/j.ress.2026.112830)        and [         Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Natural Hazards Considering Climate Change](https://doi.org/10.1016/j.ijdrr.2026.106172)
-  ```
+**Valentina** presented her package at the ICRE Reliability Engineering conference in China and included it in her doctoral dissertation, which she will defend in late 2026.
+Here are two papers related to this work: [A Modeling Framework for the Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Spatially Distributed Natural Hazards](https://doi.org/10.1016/j.ress.2026.112830) and [Inoperability Assessment of Interdependent Critical Infrastructures Exposed to Natural Hazards Considering Climate Change](https://doi.org/10.1016/j.ijdrr.2026.106172)
 
 - **Mauro** gave a [       
    regular talk about the package at LatinR 2025](https://youtu.be/Z1Xzm48juT4?si=hC0KLSz4pwrcd6IL) and presented a poster on the architecture of his package at [ useR! 2026](https://user2026.r-project.org), in Warsaw.
