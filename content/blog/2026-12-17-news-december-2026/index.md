@@ -1,0 +1,147 @@
+---
+slug: "news-december-2026"
+title: rOpenSci News Digest, December 2026
+author:
+  - The rOpenSci Team
+date: "2026-12-17"
+tags:
+  - newsletter
+description:
+params:
+  last_newsletter: "2026-11-26"
+  doi: "10.59350/wshhn-qp429"
+rmd_hash: a92b801d10e34267
+
+---
+
+<!-- Before sending DELETE THE INDEX_CACHE and re-knit! -->
+
+Dear rOpenSci friends, it's time for our monthly news roundup! You can read this post [on our blog](/blog/2026/12/17/news-december-2026). Now let's dive into the activity at and around rOpenSci!
+
+## rOpenSci HQ
+
+### Champions update
+
+TODO YANI
+
+### Quinceañera
+
+We continue to uncover the stories of the people behind rOpenSci. This month, you can read about:
+
+- [Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge/).
+
+Stay tuned for more rOpenSci stories.
+
+### Coworking
+
+Read [all about coworking](/blog/2023/06/21/coworking/)!
+
+- Tuesday January 19th, 2027 17:00 (UTC) ["Getting to know PREreview"](/events/coworking-2027-01/), with [Steffi LaZerte](/author/steffi-lazerte) and co-hosts [Vanessa Fairhurst](/author/vanessa-fairhurst/) and [Daniela Saderi](/author/daniela-saderi/).
+  - [Visit PREreview](https://prereview.org/)
+  - Meet co-hosts, Vanessa Fairhurst and Daniela Saderi, and learn more about PREreview and how you might get involved
+
+And remember, you can always cowork independently on work related to R, work on packages that tend to be neglected, or work on what ever you need to get done!
+
+## Software :package:
+
+The following package recently became a part of our software suite:
+
+Discover [more packages](/packages), read more about [Software Peer Review](/software-review).
+
+### New versions
+
+The following six packages have had an update since the last newsletter: [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
+
+## Software Peer Review
+
+There are fourteen recently closed and active submissions and 6 submissions on hold. Issues are at different stages:
+
+- One at ['5/awaiting-reviewer(s)-response'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%225/awaiting-reviewer(s)-response%22):
+
+  - [RAQSAPI](https://github.com/ropensci/software-review/issues/744), A Simple Interface to the US EPA Air Quality System Data Mart API. Submitted by [mccroweyclinton-EPA](https://github.com/mccroweyclinton-EPA).
+
+- One at ['4/review(s)-in-awaiting-changes'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%224/review(s)-in-awaiting-changes%22):
+
+  - [grumpy](https://github.com/ropensci/software-review/issues/775), Read NumPy .npy and .npz Files. Submitted by [Hugo Gruson](https://hugogruson.fr/).
+
+- Seven at ['3/reviewer(s)-assigned'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%223/reviewer(s)-assigned%22):
+
+  - [GeneExprLupusMx](https://github.com/ropensci/software-review/issues/824), Lupus RNA-Seq Data from Mexican Women with Bilingual Lessons. Submitted by [Evelia Lorena Coss-Navarrete](https://eveliacoss.github.io/).
+
+  - [dyadicMarkov](https://github.com/ropensci/software-review/issues/810), Pattern Estimation and Identification for Dyadic Sequences Using Transition Matrices in R. Submitted by [Mattia Böllenrücher](https://github.com/BoellenruecherM). (Stats).
+
+  - [emodnet.wcs](https://github.com/ropensci/software-review/issues/809), Access EMODnet Web Coverage Service data through R. Submitted by [Maëlle Salmon](https://masalmon.eu/).
+
+  - [corila](https://github.com/ropensci/software-review/issues/808), Sparse modelling with grouped and correlated features allowing for privileged information. Submitted by [Armin Rauschenberger](https://rauschenberger.github.io). (Stats).
+
+  - [qualtdict](https://github.com/ropensci/software-review/issues/807), Generate Variable Dictionaries and Labelled Survey Data for Qualtrics Surveys. Submitted by [lyh970817](https://github.com/lyh970817).
+
+  - [metasurvey.core](https://github.com/ropensci/software-review/issues/796), Local Engine for Reproducible Survey Data Processing. Submitted by [Mauro Loprete](https://github.com/mauroloprete).
+
+  - [tezr](https://github.com/ropensci/software-review/issues/774), Access Thesis Metadata from Turkiye's National Thesis Center. Submitted by [Emrah Er](https://github.com/emraher).
+
+- One at ['2/seeking-reviewer(s)'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%222/seeking-reviewer(s)%22):
+
+  - [tarpolyglot](https://github.com/ropensci/software-review/issues/805), Run Python, Julia, Rust, and C++ Inside targets Pipeline Steps. Submitted by [Pierre9344](https://github.com/Pierre9344).
+
+- Four at ['1/editor-checks'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%221/editor-checks%22):
+
+  - [csquares](https://github.com/ropensci/software-review/issues/830), Concise Spatial Query and Representation System (c-Squares). Submitted by [Pepijn de Vries](https://pepijn-devries.github.io).
+
+  - [seasight](https://github.com/ropensci/software-review/issues/786), Tools for Seasonal Adjustment Diagnostics and Reporting. Submitted by [Philipp Wegmueller](https://p-wegmueller.github.io). (Stats).
+
+  - [OptSurvCutR](https://github.com/ropensci/software-review/issues/777), Optimal Survival Cut-Point Discovery for Time-to-Event Analysis with OptSurvCutR. Submitted by [Payton Yau](https://github.com/paytonyau). (Stats).
+
+  - [ReliaGrowR](https://github.com/ropensci/software-review/issues/747), Reliability Growth Analysis. Submitted by [Paul Govan](https://paulgovan.com). (Stats).
+
+Find out more about [Software Peer Review](/software-review) and how to get involved.
+
+## On the blog
+
+<!-- Do not forget to rebase your branch! -->
+
+### Software Review
+
+- [From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge) by Yanina Bellini Saibene. .
+
+## Calls for contributions
+
+Refer to our [help wanted page](/help-wanted/) -- before opening a PR, we recommend asking in the issue whether help is still needed.
+
+## Package development corner
+
+Some useful information for R package developers. :eyes:
+
+### Wrapping command-line tools from R
+
+Athanasia Monika Mowinckel is running an [Advent Calendar](https://drmowinckels.io/advent/2026/) about wrapping command-line tools (CLIs) from R. Day 4 includes tips on [finding the executable](https://drmowinckels.io/advent/2026/day04/). Maybe one of the later days will include Athanasia's [ventro](https://drmowinckels.io/ventro/), to show a command line tool's own help inside R documentation, generated when the help page is viewed.
+
+### Pre-compile vignettes with rawvignette
+
+The package [rawvignette](https://matthewkling.github.io/rawvignette/) by Matthew Kling offers a streamlined workflow for pre-compiled R package vignettes and pkgdown articles. Jeroen Ooms had posted about a [similar approach on the rOpenSci blog](https://ropensci.org/blog/2019/12/08/precompute-vignettes/). The README of rawvignette explains the [differences](https://matthewkling.github.io/rawvignette/#comparison-to-other-pre-compilation-approaches).
+
+Thanks Elio Campitelli for sharing!
+
+### covr 4.0.0
+
+Jim Hester announced the [release of covr 4.0.0](https://www.jimhester.com/post/covr-4-0-0/) in November. Highlights include:
+
+- [`covr::package_coverage()`](https://covr.r-lib.org/reference/package_coverage.html) and [`covr::report()`](https://covr.r-lib.org/reference/report.html) are now faster.
+- the coverage of Rust code is now measured.
+
+The release features *many* changes, so make sure to skim the [release post](https://www.jimhester.com/post/covr-4-0-0/)!
+
+### Learning with AI: Nic Crane's LatinR 2026 keynote
+
+Nic Crane shared a write-up of their [LatinR 2026 keynote](https://niccrane.com/posts/learning-with-ai-latinr/). It includes this great analogy on boundaries for open-source maintainers:
+
+> So I went back to AI and asked: how do prominent maintainers say no on pull requests that get closed without merging? The answer is that they thank the person, explain why, and move on with their lives. The most useful thing I got from it was the final sentence of the summary: a pull request is a proposal, not a gift.
+
+> A proposal is my friend saying "I've got a spare ticket for a concert tonight, do you want to come?" I might go, I might not, depending on whether I like the artist. A gift is my dad knitting me a horrible jumper for Christmas, and I have to accept it, pretend I like it, and make the best of it.
+
+## Last words
+
+Thanks for reading! If you want to get involved with rOpenSci, check out our [Contributing Guide](https://contributing.ropensci.org). This guide will help direct you to the right place, whether you want to make code contributions, non-code contributions, or contribute in other ways such as through sharing use cases. You can also support our work through [donations](/donate).
+
+If you haven't subscribed to our newsletter yet, you can [do so through our signup form](/news/). Until it's time for our next newsletter, you can keep in touch with us through our [website](/), [Mastodon](https://hachyderm.io/@rOpenSci), or [LinkedIn](https://www.linkedin.com/company/ropensci/). See you soon!
+
