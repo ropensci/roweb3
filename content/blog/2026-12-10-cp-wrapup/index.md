@@ -126,7 +126,7 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
   Participants from previous Champions cohorts will also take part in this initiative and document their experiences so we can incorporate what they’ve learned into rOpenSci’s processes and guidelines.
 
 - **Lucía Rodríguez Planes** from Argentina is another participant in the program, training not only as a package developer but also as a software reviewer.
-  Lucía is [joins the team leading the pilot for group package reviews](https://github.com/ropensci/software-review/issues/796) .
+  Lucía is [joining the team leading the pilot for group package reviews](https://github.com/ropensci/software-review/issues/796).
   This pilot aims to design and document a collaborative review process involving 4 to 6 people, allowing us to perform this task efficiently without compromising rigor when reviewing large packages.
 
 {fig-alt="The Metasurvey poster at useR!
