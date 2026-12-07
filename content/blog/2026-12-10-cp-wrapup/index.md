@@ -136,13 +136,8 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 
 In addition to their main projects, all Champions also perform outreach activities, sharing what they have learned with their own communities.
 
-- **Diana** gave a
-
-- ```
-  lightning talk*        at R/Medicine titled 
-  ```
-  [*The MBCproject R Package: Enabling reproducible analysis of multi-omic data in metastatic breast cancer*](https://rconsortium.github.io/RMedicine_website/Abstracts.html#the-mbcproject-r-package-enabling-reproducible-analysis-of-m), the R Consortium conference, in May 2026, and a poster at the American Association for Cancer Research meeting.
-  She was also a panelist at the rOpenSci event [ “Free Research Software in Latin America”](https://ropensci.org/es/commcalls/champions-latino-2026/) .
+**Diana** gave a lightning talk at R/Medicine titled "[The MBCproject R Package: Enabling reproducible analysis of multi-omic data in metastatic breast cancer](https://rconsortium.github.io/RMedicine_website/Abstracts.html#the-mbcproject-r-package-enabling-reproducible-analysis-of-m)", as well as at the R Consortium conference in May 2026, and a poster at the American Association for Cancer Research meeting.
+She was also a panelist at the rOpenSci event "[Free Research Software in Latin America](https://ropensci.org/es/commcalls/champions-latino-2026/)".
 
 - **Erick** participated alongside Diana in those \* community discussions on\* “Free Research Software in Latin America,” sharing his experience with people who wanted to apply to the program.
   He presented RAMEN at [ LatinR](https://youtu.be/Xn7_q4vI3Uw?si=ZSbw5onUrce-xxIH) and announced [ RAMEN’s approval in the rOpenSci review process on LinkedIn](https://lnkd.in/p/e-ZFibDy) , [ sharing the package’s paper](https://link.springer.com/article/10.1186/s13059-025-03864-4)
