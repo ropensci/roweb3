@@ -73,7 +73,7 @@ El [paquete está abierto en GitHub](https://github.com/Valentina9619/HazardMaps
 </div>
 
 
-**Mónica Ávila**, de Bolivia, viviendo en Suiza, creó el paquete SelectRE4 como parte de su posdoctorado.
+**Mónica Ávila**, de Bolivia, creó el paquete SelectRE4 como parte de su posdoctorado.
 El paquete ayuda a elegir la estructura de efectos aleatorios en modelos mixtos con diseños cruzados (por ejemplo, participantes e ítems en experimentos de psicología o psicolingüística), usando el criterio de información de Akaike condicional.
 Entre sus funciones están `selectmodel()`, que identifica el mejor modelo entre una familia de candidatos, y `getsafeAIC()`, que captura los errores de convergencia que de otro modo pueden llevar a elegir silenciosamente un modelo incorrecto.
 Su mentor fue [Luis D. Verde Arregoitia](/author/luis-d.-verde-arregoitia/) de México.

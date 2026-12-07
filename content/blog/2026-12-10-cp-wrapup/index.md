@@ -37,37 +37,40 @@ Each participant had an individual mentor who supported them throughout this pro
   | Mauro Loprete     | MetaSurveyCore   | Peer review | Reproducible Processing of Sample Surveys                  | Ronny Hernández Mora |
   | Ana Carolina Moreno      | geobr or censobr | Peer review | Pilot review in Portuguese                                 | Milagros Mendoza              |
 
-{fig-alt="7 hex files with the logos and names of the packages: metasurvey, votosCL, HazardMaps, MBCp, SelectRE4, RAMEN, matildaNLP"}}
+{{< figure src="rpackages.png" class="center" alt="7 hex files with the logos and names of the packages: metasurvey, votosCL, HazardMaps, MBCp, SelectRE4, RAMEN, matildaNLP" caption="Pakages developed and reviewed by the 2025-2026 cohort" >}}
 
 ### New packages
 
-- **Diana García Cortez** , from Mexico, a computational biologist at the Dana-Farber Cancer Institute (Boston, USA), created the MBCp package.
+**Diana García Cortez** , from Mexico, a computational biologist at the Dana-Farber Cancer Institute (Boston, USA), created the MBCp package.
   The package provides access to data from the [ Metastatic Breast Cancer Project](https://www.broadinstitute.org/news/metastatic-breast-cancer-project-posts-first-wave-genomic-clinical-and-patient-reported-data) , an initiative of [ Broad Institute](https://www.broadinstitute.org) and the [ Dana-Farber Cancer Institute](https://www.dana-farber.org), developed in collaboration with patients through the nonprofit organization [ Count Me In](https://joincountmein.org) .
   The clinical, genomic, and population data are stored in the [ Harvard Dataverse](https://dataverse.harvard.edu), and MBCp includes functions to import this data into R and clean it, to plot gene expression by tumor subtype, and to maintain consistent labels and colors, ensuring that the project’s analyses are reproducible.
   Her mentor was [ Geraldine Gómez Millán](/author/geraldine-gómez-millán/) from Colombia.
 
-- **Guadalupe Pascal**, from Argentina, created the MatildaNLP package, which facilitates linguistic and computational analysis of the book collection from the [Matilda Latin American Open Chair](https://www.catedramatilda.org) and Women in Engineering (CAL Matilda).
+
+**Guadalupe Pascal**, from Argentina, created the MatildaNLP package, which facilitates linguistic and computational analysis of the book collection from the [Matilda Latin American Open Chair](https://www.catedramatilda.org) and Women in Engineering (CAL Matilda).
   The package provides access to a [corpus of six books written between 2019 and 2025](https://www.catedramatilda.org/libros-cal/), containing more than 200 autobiographical essays by women in engineering from 17 Latin American countries.
   The project has two repositories: a preparation repository, with a documented and reproducible pipeline that preserves idiomatic expressions and metadata such as the year, volume, and place of origin for each author; and an access repository, featuring the `get_matilda()` function to deliver the cleaned data in a *tidy* format, ready for use with tools such as tidytext.
   Guadalupe's mentor was [Carolina Pradier](/author/carolina-pradier/) from Argentina.
   This project also resulted in two articles: one on a workflow to evaluate the limitations of natural language processing models on underrepresented corpora, and another on the data cleaning pipeline and the creation of the package.
 
-- **Valentina Clavijo Mesa**, from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
+
+**Valentina Clavijo Mesa**, from Colombia, a Ph.D. student at the Polytechnic University of Milan (Italy), created the [HazardMaps](https://github.com/Valentina9619/HazardMaps), for modeling spatial dependence and generating pseudo-scenarios of natural disasters affecting critical infrastructure such as energy, transportation, water, and hydrocarbon networks.
   The package offers a unified workflow ranging from data collection and preparation, through the fitting of marginal distributions and the selection of spatial correlation models, to the generation of scenarios using copulas or stochastic fields.
   It works with various types of grids, such as rectangular and rotated grids.
   Valentina's mentor was [Pablo Tiscornia](/author/pablo-tiscornia/) from Argentina.
   The [package is open source on GitHub](https://github.com/Valentina9619/HazardMaps), has a [website with documentation](https://valentina9619.github.io/HazardMaps/) and a seven-step walkthrough, and has already begun [rOpenSci peer-review](https://github.com/ropensci/software-review/issues/814).
 
+
 <div class="row">
 <div class="col-md-6">
 
-{fig-alt="Zoom meeting with the participants in this cohort"}}
+{{< figure src="cohort_meeting.png" alt="Zoom meeting with the participants in this cohort" caption="Zoom meeting with the participants in this cohort">}}
 
 </div>
 
 <div class="col-md-6">
 
-{fig-alt="Zoom meeting with the participants in this cohort"}}
+{{< figure src="second_cohort_meeting.png" alt="Zoom meeting with the participants in this cohort" caption="Zoom meeting with the participants in this cohort">}}
 
 </div>
 </div>
@@ -78,16 +81,10 @@ Among its functions are `selectmodel()`, which identifies the best model from a 
 Monika's mentor's was [Luis D. Verde Arregoitia](/author/luis-d.-verde-arregoitia/) from Mexico.
 The package is still under development, with a README, a vignette, and a pkgdown-generated website already in place and is expected to be released in January 2027 along with the publication of a corresponding paper.
 
-  ```
-     from Mexico.
-     The package is still under development, with a README, a vignette, and a pkgdown-generated website already in place. It is expected to be released in January 2027 along with the publication of the corresponding paper.
-  ```
 
 **Soledad Araya Orrego**, from Chile, created the package [votosCL](https://github.com/snaraya/votosCL), which standardizes the electoral databases of the Chilean Electoral Service (Servel).
 The original databases change format between elections, and the package adds missing variables—such as the gender of candidates and the municipal code—standardizes the names of parties and candidates, and allows for tracking reelections.
-Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
-  Soledad decided to publish the package—even though it hasn’t yet undergone peer review—so it could be used right away: she uses it in her courses, and her students and colleagues provide feedback that helps improve it.
-  The leadership of the Chilean Electoral Service has also expressed interest in the work.
+Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay. Soledad decided to publish the package—even though it hasn’t yet undergone peer review—so it could be used right away: she uses it in her courses, and her students and colleagues provide feedback that helps improve it. The leadership of the Chilean Electoral Service has also expressed interest in the work.
 
 ### Peer Review of existing packages
 
@@ -101,16 +98,17 @@ Soledad's mentor was [Elina Gómez](/author/elina-gómez/) from Uruguay.
 <div class="row">
 <div class="col-md-6">
 
-{fig-alt="Erick presenting RAMEN on LatinR"}}
+{{< figure src="Erik_LatinR.png" alt="Erick presenting RAMEN on LatinR" caption=Erick presenting RAMEN on LatinR" >}}
 
 </div>
 
 <div class="col-md-6">
 
-{fig-alt="Diana teaching her course on targets at LatinR"}}
+{{< figure src="Diana_LatinR.png" alt="Diana teaching her course on targets at LatinR" caption="Diana teaching her course on targets at LatinR">}}
 
 </div>
 </div>
+
 
 - **Mauro Loprete**, from Uruguay holds a bachelor’s degree in Statistics from the University of the Republic, and submitted his MetaSurvey package—developed as part of his final undergraduate thesis—for review.
   The package is an engine for processing sample survey data that logs each transformation step along with the sampling design and allows the procedure to be exported as reusable “recipes.” He validated it using survey examples from Uruguay, Argentina, Brazil, Chile, and the United States.
