@@ -173,13 +173,7 @@ One of the program’s goals is to serve as a bridge to new opportunities, not o
 She also actively collaborated and participated in [LatinR 2025 by leading the workshop](https://youtu.be/6PGmtNjUUwQ?si=GfR1fu_EYWFUKwLy) "[Workflow Automation in R and Python with Targets and Snakemake](https://github.com/ddiannae/latinr-targets)" in Spanish; she has participated in the [mini-hackathons and translathons](/blog/2025/01/24/coworking-hackathons/) at rOpenSci and at [LatinR 2026](https://latinr.org/cronograma/hackear/) where she contributed to various packages.
 Finally, she offered office hours for the 2026–2027 cohort of the Champions Program.
 
-**Erik** , \*\* Monika\*\*
-
-```
- and 
-```
-
-\*\* Gudalupe\*\* joined as [ mentors for the 2026–2027 cohort of the program](https://ropensci.org/blog/2026/05/06/mentors-2026/)
+Further, **Erik**, **Monika**, and **Guadalupe** joined as [mentors for the 2026–2027 cohort of the program](/blog/2026/05/06/mentors-2026/)!
 
 ## Cohort Achievements and Next Steps
 
