@@ -1,6 +1,6 @@
 ---
 name: Mauro Loprete
-bio: Statistician, Champions Program 2025
+bio: Statistician
 github: mauroloprete
 linkedin: mauro-loprete
 ---

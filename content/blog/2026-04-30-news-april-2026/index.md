@@ -28,7 +28,7 @@ Read [Jan Vitek's remembrance of Tomáš](https://prl-prg.github.io/tomas-kalibe
 
 ### New editors Alec Robitaille and Lucy D'Agostino McGowan
 
-We're excited to welcome [Alec Robitaille](/author/alec-robitaille/) and [Lucy D'Agostino McGowan](/author/lucy-dagostino-mcgowan/) as new editors. Alec joins our general review team, and Lucy our statistical software review team. Read more in the [post introducing them](/blog/2026/04/16/editors2026/)!
+We're excited to welcome [Alec Robitaille](/author/alec-l.-robitaille/) and [Lucy D'Agostino McGowan](/author/lucy-dagostino-mcgowan/) as new editors. Alec joins our general review team, and Lucy our statistical software review team. Read more in the [post introducing them](/blog/2026/04/16/editors2026/)!
 
 ### Champions Program update
 

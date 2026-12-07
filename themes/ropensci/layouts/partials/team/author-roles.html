@@ -1,0 +1,61 @@
+{{- /*
+  Renders an author's roles at rOpenSci, one paragraph per program:
+  - current or former associate editor of rOpenSci Software Peer Review, and
+    Editor-in-Chief terms, according to their entry in data/team/team.json,
+    matched on the name;
+  - Champions Program cohorts as a champion (data/team/champions.json) and as a
+    mentor (data/team/mentors.json), matched on the "name" or "alias" of their entries.
+  The program names link to the software-review and champions pages
+  (in the current language, else in English).
+  Renders nothing for other authors.
+  Context: an author page (an _index file in content/author).
+*/ -}}
+{{- $name := .Params.name -}}
+{{- $labelKey := "" -}}
+{{- $eicPeriods := slice -}}
+{{- with index (where hugo.Data.team.team "name" $name) 0 -}}
+  {{- $person := . -}}
+  {{- if in $person.roles "editor" -}}
+    {{- $labelKey = "Associate-editor-of-software-peer-review" -}}
+  {{- else if in $person.past_roles "editor" -}}
+    {{- $labelKey = "Former-associate-editor-of-software-peer-review" -}}
+  {{- end -}}
+  {{- range $period := $person.eic -}}
+    {{- $eicPeriods = $eicPeriods | append (partial "team/eic-period.html" (dict "person" $person "period" $period)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $championCohorts := slice -}}
+{{- range $champion := hugo.Data.team.champions -}}
+  {{- if or (eq $champion.name $name) (eq $champion.alias $name) -}}
+    {{- $championCohorts = $championCohorts | append $champion.roles -}}
+  {{- end -}}
+{{- end -}}
+{{- $mentorCohorts := slice -}}
+{{- range $mentor := hugo.Data.team.mentors -}}
+  {{- if or (eq $mentor.name $name) (eq $mentor.alias $name) -}}
+    {{- $mentorCohorts = $mentorCohorts | append $mentor.roles -}}
+  {{- end -}}
+{{- end -}}
+{{- $softwareReviewLink := dict "url" (partial "localized-page.html" "/software-review").RelPermalink -}}
+{{- $championsLink := dict "url" (partial "localized-page.html" "/champions").RelPermalink -}}
+{{- $softwareReviewParts := slice -}}
+{{- with $labelKey -}}
+  {{- $softwareReviewParts = $softwareReviewParts | append (i18n . $softwareReviewLink) -}}
+{{- end -}}
+{{- with $eicPeriods -}}
+  {{- $softwareReviewParts = $softwareReviewParts | append (printf "%s: %s" (i18n "Editor-in-Chief") (delimit . "; ")) -}}
+{{- end -}}
+{{- $championsProgramParts := slice -}}
+{{- with $championCohorts -}}
+  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Champion-of-champions-program" $championsLink) (delimit . ", ")) -}}
+{{- end -}}
+{{- with $mentorCohorts -}}
+  {{- $championsProgramParts = $championsProgramParts | append (printf "%s: %s" (i18n "Mentor-of-champions-program" $championsLink) (delimit . ", ")) -}}
+{{- end -}}
+{{- range $paragraphParts := slice $softwareReviewParts $championsProgramParts -}}
+  {{- with $paragraphParts }}
+<p>
+  {{ delimit . " • " | safeHTML }}
+</p>
+  {{- end -}}
+{{- end -}}

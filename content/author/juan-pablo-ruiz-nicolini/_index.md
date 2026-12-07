@@ -2,7 +2,6 @@
 name: Juan Pablo Ruiz Nicolini
 bio: Data Scientist. Political Science. 
 link: https://tuqmano.ar/
-twitter: tuqmano
 linkedin: juanpabloruiznicolini/
 mastodon: https://mastodon.social/@tuqmano
 github: tuqmano

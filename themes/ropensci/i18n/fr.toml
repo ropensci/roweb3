@@ -101,13 +101,35 @@
   other = '''Cet article fait partie d'une série sur <a lang="en" href="https://r-universe.dev">r-universe</a>, un projet par rOpenSci dans le cadre duquel nous expérimentions avec plusieurs idées pour améliorer la publication et la découverte de logiciel de recherche en R. Avec l'évolution du projet, nous publierons des nouvelles pour documenter les capacités et détails techniques. Pour plus d'informations, visitez la <a lang="en" href="/r-universe/">page du projet R-universe</a>.'''
 
 [Associate-editor-of-software-peer-review]
-  other = "Membre de l'équipe éditoriale de la revue de logiciels par les pairs de rOpenSci"
+  other = '''Membre de l'équipe éditoriale de la <a href="{{ .url }}">revue de logiciels par les pairs de rOpenSci</a>'''
 
 [Former-associate-editor-of-software-peer-review]
-  other = "A fait partie de l'équipe éditoriale de la revue de logiciels par les pairs de rOpenSci"
+  other = '''A fait partie de l'équipe éditoriale de la <a href="{{ .url }}">revue de logiciels par les pairs de rOpenSci</a>'''
 
 [Editor-in-Chief]
   other = 'Rédacteur·rice en chef'
 
 [now]
   other = "aujourd'hui"
+
+[Our-reviewers]
+  other = 'Nos relecteurs et relectrices'
+
+[review-in-year]
+  other = 'relecture en {{ .Year }}'
+
+[review-number-in-year]
+  other = 'relecture {{ .Number }} en {{ .Year }}'
+
+[Show-all-reviewers]
+  one = 'Afficher la personne ayant fait une relecture'
+  other = 'Afficher les {{ .Count }} relecteurs et relectrices'
+
+[Thanks-to-reviewers]
+  other = 'Merci beaucoup à toutes les personnes ayant fait une relecture !'
+
+[Champion-of-champions-program]
+  other = '<a href="{{ .url }}">Champion·ne rOpenSci</a>'
+
+[Mentor-of-champions-program]
+  other = 'Mentor·e du <a href="{{ .url }}">programme Champions de rOpenSci</a>'
