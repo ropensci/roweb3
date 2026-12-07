@@ -86,6 +86,13 @@ Read [all about coworking](/blog/2023/06/21/coworking/)!
 
 And remember, you can always cowork independently on work related to R, work on packages that tend to be neglected, or work on what ever you need to get done!
 
+### Sofware peer review
+
+As we approach the end of the year, we want to thank all authors, reviewers, and
+editors for your contributions to [software peer
+review](https://ropensci.org/software-review/). We've learned a lot, and we'll
+now take a short break. We'll pause work on new submissions on Dec 18, 2026, and
+we'll resume on Jan 4, 2027.
 
 ## Software :package:
 
