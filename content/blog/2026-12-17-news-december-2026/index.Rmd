@@ -69,8 +69,6 @@ As the 2025–2026 Champions cohort comes to a close, we've published a blog pos
 
 [Read the blog post]() to learn more!
 
-TODO YANI
-
 ### Quinceañera
 
 We continue to uncover the stories of the people behind rOpenSci.
@@ -79,11 +77,23 @@ This month, you can read about:
 - [Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge/).
 
 Stay tuned for more rOpenSci stories.
-## [useR!](https://user2027.r-project.org) and [LatinR](https://latinr.org) join forces in Santiago, Chile, in 2027!
 
-For the first time, the annual useR! conference will come to South America, joining forces with LatinR for a special event in Santiago, Chile, July 20–23, 2027. This will also mark the 10th edition of LatinR, bringing together the global and Latin American R communities to celebrate R, share knowledge, and strengthen connections across the ecosystem.
+
+### Software peer review
+
+As we approach the end of the year, we want to thank all authors, reviewers, and
+editors for your contributions to [software peer review](/software-review/). 
+We've learned a lot, and we'll now take a short break. 
+We'll pause work on new submissions on December 18, 2026, 
+and we'll resume on January 4, 2027.
+
+### useR! and LatinR join forces in Santiago, Chile, in 2027!
+
+For the first time, the annual [useR! conference](https://user2027.r-project.org/) will come to South America, joining forces with LatinR for a special event in Santiago, Chile, July 20–23, 2027. 
+This will also mark the 10th edition of [LatinR](https://latinr.org), bringing together the global and Latin American R communities to celebrate R, share knowledge, and strengthen connections across the ecosystem.
 
 The call for proposals opens December 15, 2026. More details coming soon!
+
 ### Coworking
 
 Read [all about coworking](/blog/2023/06/21/coworking/)!
@@ -94,13 +104,6 @@ Read [all about coworking](/blog/2023/06/21/coworking/)!
 
 And remember, you can always cowork independently on work related to R, work on packages that tend to be neglected, or work on what ever you need to get done!
 
-### Software peer review
-
-As we approach the end of the year, we want to thank all authors, reviewers, and
-editors for your contributions to [software peer
-review](https://ropensci.org/software-review/). We've learned a lot, and we'll
-now take a short break. We'll pause work on new submissions on Dec 18, 2026, and
-we'll resume on Jan 4, 2027.
 
 ## Software :package:
 
@@ -152,7 +155,10 @@ for (commit in commits) {
   }
 }
 if (is.null(old) || nrow(old) <= 100) {
-  stop("No roregistry commit with a full packages.json before ", last_newsletter)
+  stop(
+    "No roregistry commit with a full packages.json before ",
+    last_newsletter
+  )
 }
 
 old <- dplyr::filter(
@@ -703,7 +709,9 @@ if (length(tech_notes) > 0) {
 
 ## Calls for contributions
 
-Refer to our [help wanted page](/help-wanted/) -- before opening a PR, we recommend asking in the issue whether help is still needed.
+New Maintainer Wanted: [robotstxt](https://docs.ropensci.org/robotstxt/), R package for parsing and checking `robots.txt` files. [Issue for volunteering](https://github.com/ropensci/robotstxt/issues/96).
+
+Also refer to our [help wanted page](/help-wanted/) -- before opening a PR, we recommend asking in the issue whether help is still needed.
 
 ## Package development corner
 
