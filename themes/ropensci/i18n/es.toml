@@ -600,7 +600,7 @@
   other = '¿En cuáles de estas áreas tienes experiencia?'
 
 [Volunteer-form-domain-expertise-help]
-  other = 'Selecciona todas las que correspondan. Estas preguntas nos ayudan a asignar a las personas revisoras paquetes acordes a sus intereses y experiencia. Usa el campo de motivación más abajo para mencionar áreas que no aparecen aquí.'
+  other = 'Selecciona todas las que correspondan. Estas preguntas nos ayudan a asignarte revisiones de paquetes acordes a tu interés y experiencia. Usa el campo de motivación más abajo para mencionar áreas que no aparecen aquí.'
 
 [Volunteer-form-technical-areas]
   other = '¿Te sentirías a gusto comentando sobre alguna de estas áreas técnicas en una revisión de paquetes?'
