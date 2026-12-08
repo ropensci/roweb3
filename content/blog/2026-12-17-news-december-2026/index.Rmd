@@ -63,7 +63,11 @@ Now let's dive into the activity at and around rOpenSci!
 
 ## rOpenSci HQ
 
-### Champions update
+### rOpenSci Champions Program: 2025–2026 Cohort Wrap-up
+
+As the 2025–2026 Champions cohort comes to a close, we've published a blog post highlighting the activities, learning experiences, and achievements throughout the program. The post offers a look back at the cohort's journey, the projects developed by Champions, and the community activities that brought participants together.
+
+[Read the blog post]() to learn more!
 
 TODO YANI
 
