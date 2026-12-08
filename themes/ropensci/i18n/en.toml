@@ -546,6 +546,12 @@
 [author-role-stat-peer-review-advisor]
   other = 'Advisor for Statistical Software Peer Review'
 
+[Leads-projects]
+  other = 'Leads: {{ .projects }}'
+
+[Contributes-to-projects]
+  other = 'Contributes to: {{ .projects }}'
+
 [Champion-of-champions-program]
   other = '<a href="{{ .url }}">rOpenSci Champion</a>'
 

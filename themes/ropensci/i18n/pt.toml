@@ -65,6 +65,12 @@
 [author-role-technical-lead]
   other = 'líder técnico'
 
+[Leads-projects]
+  other = 'Lidera: {{ .projects }}'
+
+[Contributes-to-projects]
+  other = 'Contribui para: {{ .projects }}'
+
 [Champion-of-champions-program]
   other = '<a href="{{ .url }}">Campeã(o) da rOpenSci</a>'
 

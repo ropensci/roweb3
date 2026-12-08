@@ -1,6 +1,7 @@
 +++
 date = "2017-07-13T22:00:37-07:00"
 title = "The R-universe platform"
+linkTitle = "R-universe"
 description = "The R-universe platform for improving publication and discovery of research software in R."
 tags = ["r-universe"]
 +++

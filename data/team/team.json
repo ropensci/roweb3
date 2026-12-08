@@ -8,7 +8,7 @@
       "staff",
       "editor"
     ],
-    "participates": [
+    "contributes": [
       "champions",
       "software-review"
     ],
@@ -136,7 +136,7 @@
       "multilingual-publishing",
       "commcalls"
     ],
-    "participates": [
+    "contributes": [
       "blog"
     ],
     "mastodon": "https://rstats.me/@yabellini",
@@ -177,7 +177,7 @@
       "developer",
       "editor"
     ],
-    "participates": [
+    "contributes": [
       "champions",
       "software-review",
       "multilingual-publishing",
@@ -221,7 +221,7 @@
     "leads": [
       "coworking"
     ],
-    "participates": [
+    "contributes": [
       "blog",
       "commcalls",
       "champions",
@@ -242,7 +242,7 @@
       "developer",
       "editor"
     ],
-    "participates": [
+    "contributes": [
       "software-review"
     ],
     "generalreview": true,
