@@ -10,7 +10,7 @@ description:
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
-rmd_hash: 1a9c19cb4f1a0bd2
+rmd_hash: 3030e20872f79463
 
 ---
 
@@ -20,9 +20,11 @@ Dear rOpenSci friends, it's time for our monthly news roundup! You can read this
 
 ## rOpenSci HQ
 
-### Champions update
+### rOpenSci Champions Program: 2025--2026 Cohort Wrap-up
 
-TODO YANI
+As the 2025--2026 Champions cohort comes to a close, we've published a blog post highlighting the activities, learning experiences, and achievements throughout the program. The post offers a look back at the cohort's journey, the projects developed by Champions, and the community activities that brought participants together.
+
+[Read the blog post]() to learn more!
 
 ### Quinceañera
 
@@ -31,6 +33,16 @@ We continue to uncover the stories of the people behind rOpenSci. This month, yo
 - [Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge/).
 
 Stay tuned for more rOpenSci stories.
+
+### Software peer review
+
+As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). We've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and we'll resume on January 4, 2027.
+
+### useR! and LatinR join forces in Santiago, Chile, in 2027!
+
+For the first time, the annual [useR! conference](https://user2027.r-project.org/) will come to South America, joining forces with LatinR for a special event in Santiago, Chile, July 20--23, 2027. This will also mark the 10th edition of [LatinR](https://latinr.org), bringing together the global and Latin American R communities to celebrate R, share knowledge, and strengthen connections across the ecosystem.
+
+The call for proposals opens December 15, 2026. More details coming soon!
 
 ### Coworking
 
@@ -50,7 +62,7 @@ Discover [more packages](/packages), read more about [Software Peer Review](/sof
 
 ### New versions
 
-The following six packages have had an update since the last newsletter: [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
+The following eight packages have had an update since the last newsletter: [tidyhydat](https://docs.ropensci.org/tidyhydat "Extract and Tidy Canadian Hydrometric Data") ([`1.0.2`](https://github.com/ropensci/tidyhydat/releases/tag/1.0.2)), [prism](https://docs.ropensci.org/prism "Access Data from the Oregon State Prism Climate Project") ([`v0.4.0-beta.1`](https://github.com/ropensci/prism/releases/tag/v0.4.0-beta.1)), [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
 
 ## Software Peer Review
 
@@ -104,7 +116,9 @@ Find out more about [Software Peer Review](/software-review) and how to get invo
 
 ## Calls for contributions
 
-Refer to our [help wanted page](/help-wanted/) -- before opening a PR, we recommend asking in the issue whether help is still needed.
+New Maintainer Wanted: [robotstxt](https://docs.ropensci.org/robotstxt/), R package for parsing and checking `robots.txt` files. [Issue for volunteering](https://github.com/ropensci/robotstxt/issues/96).
+
+Also refer to our [help wanted page](/help-wanted/) -- before opening a PR, we recommend asking in the issue whether help is still needed.
 
 ## Package development corner
 
