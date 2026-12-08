@@ -75,7 +75,11 @@ This month, you can read about:
 - [Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge/).
 
 Stay tuned for more rOpenSci stories.
+## [useR!](https://user2027.r-project.org) and [LatinR](https://latinr.org) join forces in Santiago, Chile, in 2027!
 
+For the first time, the annual useR! conference will come to South America, joining forces with LatinR for a special event in Santiago, Chile, July 20–23, 2027. This will also mark the 10th edition of LatinR, bringing together the global and Latin American R communities to celebrate R, share knowledge, and strengthen connections across the ecosystem.
+
+The call for proposals opens December 15, 2026. More details coming soon!
 ### Coworking
 
 Read [all about coworking](/blog/2023/06/21/coworking/)!
