@@ -603,19 +603,19 @@
   other = 'Selecciona todas las que correspondan. Estas preguntas nos ayudan a asignar a las personas revisoras paquetes acordes a sus intereses y experiencia. Usa el campo de motivación más abajo para mencionar áreas que no aparecen aquí.'
 
 [Volunteer-form-technical-areas]
-  other = '¿Te sentirías cómodo/a comentando sobre alguna de estas áreas técnicas en una revisión de paquetes?'
+  other = '¿Te sentirías a gusto comentando sobre alguna de estas áreas técnicas en una revisión de paquetes?'
 
 [Volunteer-form-technical-areas-help]
   other = 'Selecciona todas las que correspondan. En otra pregunta te consultaremos sobre otros lenguajes de programación.'
 
 [Volunteer-form-programming-languages]
-  other = '¿Te sentirías cómodo/a comentando sobre el uso de alguno de estos lenguajes en un paquete de R?'
+  other = '¿Te sentirías a gusto comentando sobre el uso de alguno de estos lenguajes en un paquete de R?'
 
 [Volunteer-form-programming-languages-help]
   other = 'Selecciona todos los que correspondan. ¡También está bien no marcar ninguno!'
 
 [Volunteer-form-statistical-topics]
-  other = '¿Te sentirías cómodo/a comentando sobre alguno de estos temas estadísticos en una revisión de paquetes?'
+  other = '¿Te sentirías a gusto comentando sobre alguno de estos temas estadísticos en una revisión de paquetes?'
 
 [Volunteer-form-statistical-topics-help]
   other = 'Selecciona todos los que correspondan. ¡También está bien no marcar ninguno!'
