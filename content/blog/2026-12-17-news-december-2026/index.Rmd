@@ -73,7 +73,7 @@ As the 2025–2026 Champions cohort comes to a close, we've published a blog pos
 
 Yanina Bellini Saibene, rOpenSci Community Manager, has been selected as part of the 2027 Fellowship cohort of the Institute for Research Software. Through this fellowship, she will explore ways to evaluate and communicate the long-term impact of community programs and map pathways between open communities.
 
-[Read the announcement](https://www.software.ac.uk/blog/introducing-2027-fellowship-cohort-insights-and-celebrations)](https://www.software.ac.uk/blog/introducing-2027-fellowship-cohort-insights-and-celebrations) to learn more!
+[Read the announcement](https://www.software.ac.uk/blog/introducing-2027-fellowship-cohort-insights-and-celebrations) to learn more!
 
 ### Quinceañera
 

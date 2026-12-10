@@ -10,7 +10,7 @@ description:
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
-rmd_hash: 3030e20872f79463
+rmd_hash: 716e005ffde6d613
 
 ---
 
@@ -24,7 +24,13 @@ Dear rOpenSci friends, it's time for our monthly news roundup! You can read this
 
 As the 2025--2026 Champions cohort comes to a close, we've published a blog post highlighting the activities, learning experiences, and achievements throughout the program. The post offers a look back at the cohort's journey, the projects developed by Champions, and the community activities that brought participants together.
 
-[Read the blog post]() to learn more!
+[Read the blog post](/blog/2026/12/10/champions-program-projects-cohort3/) to learn more!
+
+### rOpenSci Community Manager Selected for 2027 Fellowship
+
+Yanina Bellini Saibene, rOpenSci Community Manager, has been selected as part of the 2027 Fellowship cohort of the Institute for Research Software. Through this fellowship, she will explore ways to evaluate and communicate the long-term impact of community programs and map pathways between open communities.
+
+[Read the announcement](https://www.software.ac.uk/blog/introducing-2027-fellowship-cohort-insights-and-celebrations) to learn more!
 
 ### Quinceañera
 
@@ -62,11 +68,11 @@ Discover [more packages](/packages), read more about [Software Peer Review](/sof
 
 ### New versions
 
-The following eight packages have had an update since the last newsletter: [tidyhydat](https://docs.ropensci.org/tidyhydat "Extract and Tidy Canadian Hydrometric Data") ([`1.0.2`](https://github.com/ropensci/tidyhydat/releases/tag/1.0.2)), [prism](https://docs.ropensci.org/prism "Access Data from the Oregon State Prism Climate Project") ([`v0.4.0-beta.1`](https://github.com/ropensci/prism/releases/tag/v0.4.0-beta.1)), [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
+The following eleven packages have had an update since the last newsletter: [circle](https://docs.ropensci.org/circle "R Client Package for Circle CI") ([`v0.7.4`](https://github.com/ropensci/circle/releases/tag/v0.7.4)), [sits](https://docs.ropensci.org/sits "Satellite Image Time Series Analysis for Earth Observation Data Cubes") ([`v2.0.0`](https://github.com/e-sensing/sits/releases/tag/v2.0.0)), [spatsoc](https://docs.ropensci.org/spatsoc "Group Animal Relocation Data by Spatial and Temporal Relationship and Measure Intragroup Social Dynamics") ([`v0.2.14`](https://github.com/ropensci/spatsoc/releases/tag/v0.2.14)), [tidyhydat](https://docs.ropensci.org/tidyhydat "Extract and Tidy Canadian Hydrometric Data") ([`1.0.2`](https://github.com/ropensci/tidyhydat/releases/tag/1.0.2)), [prism](https://docs.ropensci.org/prism "Access Data from the Oregon State Prism Climate Project") ([`v0.4.0-beta.1`](https://github.com/ropensci/prism/releases/tag/v0.4.0-beta.1)), [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
 
 ## Software Peer Review
 
-There are fourteen recently closed and active submissions and 6 submissions on hold. Issues are at different stages:
+There are sixteen recently closed and active submissions and 6 submissions on hold. Issues are at different stages:
 
 - One at ['5/awaiting-reviewer(s)-response'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%225/awaiting-reviewer(s)-response%22):
 
@@ -76,15 +82,13 @@ There are fourteen recently closed and active submissions and 6 submissions on h
 
   - [grumpy](https://github.com/ropensci/software-review/issues/775), Read NumPy .npy and .npz Files. Submitted by [Hugo Gruson](https://hugogruson.fr/).
 
-- Seven at ['3/reviewer(s)-assigned'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%223/reviewer(s)-assigned%22):
+- Six at ['3/reviewer(s)-assigned'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%223/reviewer(s)-assigned%22):
 
   - [GeneExprLupusMx](https://github.com/ropensci/software-review/issues/824), Lupus RNA-Seq Data from Mexican Women with Bilingual Lessons. Submitted by [Evelia Lorena Coss-Navarrete](https://eveliacoss.github.io/).
 
   - [dyadicMarkov](https://github.com/ropensci/software-review/issues/810), Pattern Estimation and Identification for Dyadic Sequences Using Transition Matrices in R. Submitted by [Mattia Böllenrücher](https://github.com/BoellenruecherM). (Stats).
 
   - [emodnet.wcs](https://github.com/ropensci/software-review/issues/809), Access EMODnet Web Coverage Service data through R. Submitted by [Maëlle Salmon](https://masalmon.eu/).
-
-  - [corila](https://github.com/ropensci/software-review/issues/808), Sparse modelling with grouped and correlated features allowing for privileged information. Submitted by [Armin Rauschenberger](https://rauschenberger.github.io). (Stats).
 
   - [qualtdict](https://github.com/ropensci/software-review/issues/807), Generate Variable Dictionaries and Labelled Survey Data for Qualtrics Surveys. Submitted by [lyh970817](https://github.com/lyh970817).
 
@@ -96,15 +100,21 @@ There are fourteen recently closed and active submissions and 6 submissions on h
 
   - [tarpolyglot](https://github.com/ropensci/software-review/issues/805), Run Python, Julia, Rust, and C++ Inside targets Pipeline Steps. Submitted by [Pierre9344](https://github.com/Pierre9344).
 
-- Four at ['1/editor-checks'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%221/editor-checks%22):
+- Seven at ['1/editor-checks'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%221/editor-checks%22):
 
   - [csquares](https://github.com/ropensci/software-review/issues/830), Concise Spatial Query and Representation System (c-Squares). Submitted by [Pepijn de Vries](https://pepijn-devries.github.io).
+
+  - [corila](https://github.com/ropensci/software-review/issues/808), Sparse modelling with grouped and correlated features allowing for privileged information. Submitted by [Armin Rauschenberger](https://rauschenberger.github.io). (Stats).
 
   - [seasight](https://github.com/ropensci/software-review/issues/786), Tools for Seasonal Adjustment Diagnostics and Reporting. Submitted by [Philipp Wegmueller](https://p-wegmueller.github.io). (Stats).
 
   - [OptSurvCutR](https://github.com/ropensci/software-review/issues/777), Optimal Survival Cut-Point Discovery for Time-to-Event Analysis with OptSurvCutR. Submitted by [Payton Yau](https://github.com/paytonyau). (Stats).
 
   - [ReliaGrowR](https://github.com/ropensci/software-review/issues/747), Reliability Growth Analysis. Submitted by [Paul Govan](https://paulgovan.com). (Stats).
+
+  - [seasight](https://github.com/ropensci/software-review/issues/786), Tools for Seasonal Adjustment Diagnostics and Reporting. Submitted by [Philipp Wegmueller](https://p-wegmueller.github.io). (Stats).
+
+  - [corila](https://github.com/ropensci/software-review/issues/808), Sparse modelling with grouped and correlated features allowing for privileged information. Submitted by [Armin Rauschenberger](https://rauschenberger.github.io). (Stats).
 
 Find out more about [Software Peer Review](/software-review) and how to get involved.
 
@@ -113,6 +123,8 @@ Find out more about [Software Peer Review](/software-review) and how to get invo
 <!-- Do not forget to rebase your branch! -->
 
 - [From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge) by Yanina Bellini Saibene. .
+
+- [Third Cohort of the rOpenSci Champions Program: Project Summary](/blog/2026/12/10/champions-program-projects-cohort3) by Yanina Bellini Saibene. A summary of the projects, achievements, and outreach activities of the third cohort of rOpenSci Champions.
 
 ## Calls for contributions
 
