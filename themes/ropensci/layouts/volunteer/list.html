@@ -1,0 +1,219 @@
+{{- /*
+  The volunteer form, posted to Formspree, which passes submissions on to Airtable.
+  Labels are translated (i18n keys "Volunteer-form-*" and "Volunteer-option-*"), but field names and values
+  are the Airtable columns and choices, in English; the hidden "language" field says which page was used.
+  The hidden "confirmation-email-subject" and "confirmation-email" fields hold the subject and text of the email
+  Airtable sends to the volunteer, in the page language; the text is written by the script below on submission
+  (texts from partials/volunteer/confirmation-email.html).
+  The script sends the form in the background and shows a thank-you message instead of Formspree's page
+  (without JavaScript, the form is posted as usual).
+  The ways to help and their options are in data/volunteer.yaml.
+*/ -}}
+{{ define "main" }}
+<section class="section section-contact">
+  <div class="container bg-cubes">
+    <div class="row">
+      <div class="col-md-8 content offset-md-1">
+        <h1>{{ .Title | markdownify }}</h1>
+        {{ .Content }}
+      </div>
+    </div>
+
+    <div class="row contact-form">
+      <div class="col-md-8 offset-md-1">
+        <form id="volunteer-form" action="https://formspree.io/f/xdegvnzz" method="POST">
+          <input type="hidden" name="language" value="{{ .Language.Lang | upper }}" />
+          <input type="hidden" name="_subject" value="New volunteer offer" />
+          <input type="hidden" id="volunteer-confirmation-email" name="confirmation-email" value="" />
+          <input type="hidden" name="confirmation-email-subject" value="{{ partial "volunteer/label.html" "confirmation-subject" }}" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+          <p><small><span class="text-danger" aria-hidden="true">*</span> {{ partial "volunteer/label.html" "required-field" }}</small></p>
+
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label class="font-weight-bold" for="volunteer-name">{{ partial "volunteer/label.html" "name" }} <span class="text-danger" aria-hidden="true">*</span></label>
+              <input type="text" class="form-control" id="volunteer-name" name="Name" aria-describedby="volunteer-name-help" required />
+              <small id="volunteer-name-help" class="form-text text-muted">{{ partial "volunteer/label.html" "name-help" }}</small>
+            </div>
+            <div class="form-group col-md-6">
+              <label class="font-weight-bold" for="volunteer-email">{{ partial "volunteer/label.html" "email" }} <span class="text-danger" aria-hidden="true">*</span></label>
+              <input type="email" class="form-control" id="volunteer-email" name="Email address" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label class="font-weight-bold" for="volunteer-github">{{ partial "volunteer/label.html" "github" }}</label>
+              <input type="text" class="form-control" id="volunteer-github" name="GitHub username" />
+            </div>
+            <div class="form-group col-md-6">
+              <label class="font-weight-bold" for="volunteer-online-presence">{{ partial "volunteer/label.html" "online-presence" }}</label>
+              <input type="url" class="form-control" id="volunteer-online-presence" name="online-presence" placeholder="https://" aria-describedby="volunteer-online-presence-help" />
+              <small id="volunteer-online-presence-help" class="form-text text-muted">{{ partial "volunteer/label.html" "online-presence-help" }}</small>
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="volunteer-underrep" name="underrep_group" value="true" aria-describedby="volunteer-underrep-help" />
+              <label class="form-check-label font-weight-bold" for="volunteer-underrep">{{ partial "volunteer/label.html" "underrep" }}</label>
+              <small id="volunteer-underrep-help" class="form-text text-muted mt-0 mb-2">{{ partial "volunteer/label.html" "underrep-help" }}</small>
+            </div>
+          </div>
+
+          {{- range $section := hugo.Data.volunteer.sections }}
+          <h2 class="h4 mt-5 mb-3">{{ partial "volunteer/label.html" (printf "section-%s" $section.key) }}</h2>
+          {{- range $task := $section.tasks }}
+          {{ partial "volunteer/task.html" $task }}
+          {{- end }}
+          {{- end }}
+
+          <h2 class="h4 mt-5 mb-3">{{ partial "volunteer/label.html" "thanks" }}</h2>
+          <div class="form-group">
+            <label class="font-weight-bold" for="volunteer-comments">{{ partial "volunteer/label.html" "comments" }}</label>
+            <textarea class="form-control" id="volunteer-comments" name="Comments" rows="5"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-linear" id="volunteer-submit">{{ partial "volunteer/label.html" "submit" }}</button>
+          <div id="volunteer-send-error" class="alert alert-danger mt-3" role="alert" hidden>{{ partial "volunteer/label.html" "send-error" }}</div>
+        </form>
+        <div id="volunteer-sent" class="alert alert-success" role="status" tabindex="-1" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var form = document.getElementById("volunteer-form");
+    var taskBoxes = form.querySelectorAll("[data-volunteer-task]");
+    var groups = form.querySelectorAll("[data-required-group]");
+    var chooseTaskMessage = {{ partial "volunteer/label.html" "choose-task" }};
+    var chooseOptionMessage = {{ partial "volunteer/label.html" "choose-option" }};
+
+    function anyChecked(boxes) {
+      return Array.prototype.some.call(boxes, function (box) { return box.checked; });
+    }
+
+    // A disabled fieldset is neither validated nor sent.
+    function showDetails(taskBox) {
+      var details = document.getElementById(taskBox.getAttribute("aria-controls"));
+      details.hidden = !taskBox.checked;
+      details.disabled = !taskBox.checked;
+    }
+
+    // HTML "required" on each checkbox would require all of them,
+    // so validity is set on the first checkbox of each group instead.
+    function checkGroups() {
+      taskBoxes[0].setCustomValidity(anyChecked(taskBoxes) ? "" : chooseTaskMessage);
+      groups.forEach(function (group) {
+        var boxes = group.querySelectorAll('input[type="checkbox"]');
+        boxes[0].setCustomValidity(anyChecked(boxes) ? "" : chooseOptionMessage);
+      });
+    }
+
+    // Keep only the username from "@maelle", "github.com/maelle" or "https://github.com/maelle/".
+    var github = document.getElementById("volunteer-github");
+    function cleanGitHub() {
+      github.value = github.value.trim()
+        .replace(/^(?:https?:\/\/)?(?:www\.)?github\.com\//i, "")
+        .replace(/^@/, "")
+        .replace(/[\/?#].*$/, "");
+    }
+    github.addEventListener("change", cleanGitHub);
+    form.addEventListener("submit", cleanGitHub);
+
+    var confirmationTexts = {{ partial "volunteer/confirmation-email.html" hugo.Data.volunteer.sections }};
+
+    function fieldValue(name) {
+      var field = form.elements[name];
+      return field ? field.value.trim() : "";
+    }
+
+    // The labels of the ticked options, as shown on the page.
+    function tickedLabels(field) {
+      var boxes = form.querySelectorAll('input[name="' + field + '"]:checked:enabled');
+      return Array.prototype.map.call(boxes, function (box) {
+        return form.querySelector('label[for="' + box.id + '"]').textContent.trim();
+      });
+    }
+
+    function confirmationEmail() {
+      var texts = confirmationTexts;
+      var chosenTasks = texts.tasks.filter(function (task) { return form.elements[task.field].checked; });
+      var lines = [texts.greeting.replace("{name}", fieldValue("Name")), "", texts.intro, "", texts.volunteeredFor];
+
+      chosenTasks.forEach(function (task) {
+        var line = "- " + task.name;
+        var options = task.inlineGroup ? tickedLabels(task.inlineGroup) : [];
+        if (options.length) line += " (" + options.join(", ") + ")";
+        var why = fieldValue(task.field + " why");
+        if (why) line += ' -- "' + why + '"';
+        lines.push(line);
+      });
+
+      chosenTasks.forEach(function (task) {
+        var details = [];
+        task.detailsGroups.forEach(function (group) {
+          var options = tickedLabels(group.field);
+          if (options.length) details.push("- " + group.question + " " + options.join(", "));
+        });
+        if (details.length) lines.push("", task.detailsHeading, details.join("\n"));
+      });
+
+      var githubUsername = fieldValue("GitHub username");
+      if (githubUsername) lines.push("", texts.github + " " + githubUsername);
+      var onlinePresence = fieldValue("online-presence");
+      if (onlinePresence) lines.push("", texts.onlinePresence + " " + onlinePresence);
+      var comments = fieldValue("Comments");
+      if (comments) lines.push("", texts.comments + " " + comments);
+
+      lines.push("", texts.resources);
+      chosenTasks.forEach(function (task) {
+        lines.push("- " + task.resourceName + ": " + task.resourceUrl);
+      });
+
+      lines.push("", texts.closing);
+      return lines.join("\n");
+    }
+
+    // Send the answers in the background (the browser only gets here once the form is valid),
+    // then replace the form with a thank-you message, or show an error and let people try again.
+    var submitButton = document.getElementById("volunteer-submit");
+    var submitLabel = submitButton.textContent;
+    var sendingLabel = {{ partial "volunteer/label.html" "sending" }};
+    var sentMessage = {{ partial "volunteer/label.html" "sent" }};
+    var sendError = document.getElementById("volunteer-send-error");
+    var sent = document.getElementById("volunteer-sent");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("volunteer-confirmation-email").value = confirmationEmail();
+      sendError.hidden = true;
+      submitButton.disabled = true;
+      submitButton.textContent = sendingLabel;
+
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Formspree answered " + response.status);
+          sent.textContent = sentMessage.replace("{name}", fieldValue("Name"));
+          form.hidden = true;
+          sent.hidden = false;
+          sent.focus();
+        })
+        .catch(function () {
+          sendError.hidden = false;
+          submitButton.disabled = false;
+          submitButton.textContent = submitLabel;
+        });
+    });
+
+    taskBoxes.forEach(function (taskBox) {
+      taskBox.addEventListener("change", function () { showDetails(taskBox); });
+      showDetails(taskBox);
+    });
+    form.addEventListener("change", checkGroups);
+    checkGroups();
+  })();
+</script>
+{{ partial "whole-page-fragments/brands.html" (dict "divider" "rl") }}
+{{ end }}
