@@ -15,6 +15,8 @@
 #   lists the submissions they handled: guests without a submission there are
 #   not listed. The software-review page leaves out those who are also
 #   current or former editors in data/team/team.json.
+# - The submission date is the opening date of its GitHub issue, reused from
+#   the existing JSON so that only new submissions need a GitHub API call.
 # - Rows without a review URL (pending reviews) are skipped.
 # - The review date is the Airtable date or, if empty, the date of the
 #   review comment on GitHub. Dates are reused from the existing JSON
@@ -272,6 +274,59 @@ if (any(incomplete)) {
 }
 guest_submissions <- guest_submissions[!incomplete, ]
 
+known_submission_dates <- character()
+if (file.exists(guest_editors_path)) {
+  for (guest_editor in jsonlite::read_json(guest_editors_path)) {
+    for (submission in guest_editor$submissions) {
+      # Older versions of the file have URLs without dates.
+      if (is.list(submission) && nzchar(submission$date %||% "")) {
+        known_submission_dates[[submission$url]] <- submission$date
+      }
+    }
+  }
+}
+
+issue_date <- function(issue_url) {
+  parts <- regmatches(
+    issue_url,
+    regexec("github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)", issue_url)
+  )[[1]]
+  issue <- tryCatch(
+    gh::gh(
+      "GET /repos/{owner}/{repo}/issues/{issue_number}",
+      owner = parts[[2]],
+      repo = parts[[3]],
+      issue_number = parts[[4]]
+    ),
+    error = function(e) NULL
+  )
+  if (is.null(issue)) "" else substr(issue$created_at, 1, 10)
+}
+
+submission_urls <- unique(guest_submissions$submission)
+submission_dates <- vapply(
+  submission_urls,
+  \(url) {
+    if (url %in% names(known_submission_dates)) {
+      known_submission_dates[[url]]
+    } else {
+      issue_date(url)
+    }
+  },
+  ""
+)
+no_submission_date <- submission_dates == ""
+if (any(no_submission_date)) {
+  warning(
+    "Submission(s) whose GitHub issue could not be found, skipped: ",
+    toString(submission_urls[no_submission_date]),
+    call. = FALSE
+  )
+}
+guest_submissions <- guest_submissions[
+  !guest_submissions$submission %in% submission_urls[no_submission_date],
+]
+
 guest_logins <- guest_submissions$github[!duplicated(tolower(guest_submissions$github))]
 
 # Names ----
@@ -323,8 +378,10 @@ guest_editors <- lapply(guest_logins, function(login) {
   list(
     github = login,
     name = profile_name(login),
-    # as.list() keeps a single submission as a JSON array.
-    submissions = as.list(own_submissions[order(issue_number(own_submissions))])
+    submissions = lapply(
+      own_submissions[order(issue_number(own_submissions))],
+      \(url) list(url = url, date = submission_dates[[url]])
+    )
   )
 })
 

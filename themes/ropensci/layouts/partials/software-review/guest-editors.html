@@ -1,14 +1,15 @@
 {{- /*
   "Our guest editors" section of the software-review page:
   each guest editor links to their GitHub profile, followed by links to the
-  submissions they handled.
+  submissions they handled, with the year each was submitted.
   Context: none, reads data/reviewers/guest-editors.json
   (written by scripts/update-reviewers.R from Airtable) and data/team/team.json.
   Leaves out the current and former editors of data/team/team.json (same GitHub
   login, ignoring case), who are listed in the sections above, and those
   without submissions, and renders nothing if no guest editor is left.
   Fails the build if the file is missing, or if a guest editor lacks a github
-  or name entry, or has a submission URL that is not a GitHub issue.
+  or name entry, or has a submission without a date or whose URL is not a
+  GitHub issue.
 */ -}}
 {{- $allGuestEditors := index hugo.Data.reviewers "guest-editors" -}}
 {{- $howToFix := "Run scripts/update-reviewers.R to regenerate data/reviewers/guest-editors.json." -}}
@@ -32,8 +33,11 @@
     {{- errorf "Guest editor %q (GitHub %q) in data/reviewers/guest-editors.json lacks a github or name entry. %s" $guestEditor.name $guestEditor.github $howToFix -}}
   {{- end -}}
   {{- range $submission := $guestEditor.submissions -}}
-    {{- if not (findRE `^https://github\.com/[^/]+/[^/]+/issues/[0-9]+$` $submission) -}}
-      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission $guestEditor.github $howToFix -}}
+    {{- if not (findRE `^https://github\.com/[^/]+/[^/]+/issues/[0-9]+$` $submission.url) -}}
+      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission.url $guestEditor.github $howToFix -}}
+    {{- end -}}
+    {{- if not $submission.date -}}
+      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json lacks a date. %s" $submission.url $guestEditor.github $howToFix -}}
     {{- end -}}
   {{- end -}}
   {{- if and $guestEditor.submissions (not (in $teamEditorLogins (lower $guestEditor.github))) -}}
@@ -56,8 +60,11 @@
         <a href="https://github.com/{{ $guestEditor.github }}">{{ $guestEditor.name }}</a> (
         {{- range $submissionIndex, $submission := $guestEditor.submissions -}}
           {{- if $submissionIndex }}, {{ end -}}
-          <a href="{{ $submission }}">
-            {{- i18n "submission-number" (dict "Number" (path.Base $submission)) -}}
+          <a href="{{ $submission.url }}">
+            {{- i18n "submission-number-in-year" (dict
+              "Number" (path.Base $submission.url)
+              "Year" (time $submission.date).Year
+            ) -}}
           </a>
         {{- end -}}
         )

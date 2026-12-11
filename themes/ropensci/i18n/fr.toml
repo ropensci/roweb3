@@ -139,8 +139,8 @@
 [Thanks-to-guest-editors]
   other = 'Merci beaucoup aux personnes ayant été éditrices invitées, qui ont géré des soumissions aux côtés de l’équipe éditoriale !'
 
-[submission-number]
-  other = 'soumission {{ .Number }}'
+[submission-number-in-year]
+  other = 'soumission {{ .Number }} en {{ .Year }}'
 
 [Champion-of-champions-program]
   other = '<a href="{{ .url }}">Champion·ne rOpenSci</a>'

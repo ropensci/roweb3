@@ -3,84 +3,120 @@
     "github": "adamhsparks",
     "name": "Adam H. Sparks",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/436"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436",
+        "date": "2021-03-17"
+      }
     ]
   },
   {
     "github": "anadiedrichs",
     "name": "Ana Laura Diedrichs",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/341"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/341",
+        "date": "2019-09-07"
+      }
     ]
   },
   {
     "github": "emilyriederer",
     "name": "Emily Riederer",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/426"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/426",
+        "date": "2021-02-06"
+      }
     ]
   },
   {
     "github": "etiennebacher",
     "name": "Etienne Bacher",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/769"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/769",
+        "date": "2026-05-08"
+      }
     ]
   },
   {
     "github": "Pakillo",
     "name": "Francisco Rodriguez-Sanchez",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/599"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/599",
+        "date": "2023-07-30"
+      }
     ]
   },
   {
     "github": "haozhu233",
     "name": "Hao Zhu",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/443"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/443",
+        "date": "2021-05-10"
+      }
     ]
   },
   {
     "github": "jhollist",
     "name": "Jeffrey W Hollister",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/437"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/437",
+        "date": "2021-03-21"
+      }
     ]
   },
   {
     "github": "jooolia",
     "name": "Julia Gustavsen",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/367"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/367",
+        "date": "2020-01-31"
+      }
     ]
   },
   {
     "github": "ldecicco-usgs",
     "name": "Laura DeCicco",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/344"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/344",
+        "date": "2019-09-30"
+      }
     ]
   },
   {
     "github": "obrl-soil",
     "name": "Lauren O'Brien",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/667"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/667",
+        "date": "2024-11-02"
+      }
     ]
   },
   {
     "github": "maurolepore",
     "name": "Mauro Lepore",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/380"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/380",
+        "date": "2020-05-27"
+      }
     ]
   },
   {
     "github": "HaoZeke",
     "name": "Rohit Goswami",
     "submissions": [
-      "https://github.com/ropensci/software-review/issues/805"
+      {
+        "url": "https://github.com/ropensci/software-review/issues/805",
+        "date": "2026-09-03"
+      }
     ]
   }
 ]

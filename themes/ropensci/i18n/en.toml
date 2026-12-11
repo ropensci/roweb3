@@ -519,8 +519,8 @@
 [Thanks-to-guest-editors]
   other = 'Thanks a lot to our guest editors, who handled submissions alongside the editorial team!'
 
-[submission-number]
-  other = 'submission {{ .Number }}'
+[submission-number-in-year]
+  other = 'submission {{ .Number }} in {{ .Year }}'
 
 [rOpenSci-role]
   other = 'rOpenSci {{ .role }}'
