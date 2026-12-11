@@ -44,6 +44,14 @@ Stay tuned for more rOpenSci stories.
 
 As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). We've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and we'll resume on January 4, 2027.
 
+### Bioconductor 3.24 builds on R-Universe
+
+:dna: The [Bioconductor 3.24](https://bioconductor.org/news/bioc_3_24_release/) release last month marks another step in our collaboration, as Bioconductor continues to move its daily build, review and release workflows onto the R-Universe infrastructure we now share.
+New package submissions now go through the [BiocContributions](https://github.com/Bioconductor/BiocContributions) workflow, where GitHub Actions drives the review milestones and R-Universe is the build and check backend.
+Just before the release, the data experiment, workflow and book packages were added to both [bioc.r-universe.dev](https://bioc.r-universe.dev) (devel) and [bioc-release.r-universe.dev](https://bioc-release.r-universe.dev) (release), and Bioconductor is now testing the generation and propagation of source and binary packages through R-Universe.
+The [builds page](https://bioc-release.r-universe.dev/builds) shows BiocCheck and `R CMD check` results for every package in the release.
+Read more about the progress, and about Bioconductor's new best practices for data in packages, in the [Bioconductor R-universe Collaboration Update](https://blog.bioconductor.org/posts/2026-12-16-r-universe-collaboration-update/) on the Bioconductor blog.
+
 ### useR! and LatinR join forces in Santiago, Chile, in 2027!
 
 For the first time, the annual [useR! conference](https://user2027.r-project.org/) will come to South America, joining forces with LatinR for a special event in Santiago, Chile, July 20--23, 2027. This will also mark the 10th edition of [LatinR](https://latinr.org), bringing together the global and Latin American R communities to celebrate R, share knowledge, and strengthen connections across the ecosystem.
