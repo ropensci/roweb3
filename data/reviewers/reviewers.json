@@ -3252,6 +3252,16 @@
     ]
   },
   {
+    "github": "pbreheny",
+    "name": "Patrick Breheny",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/808#issuecomment-7170797005",
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  {
     "github": "pat-s",
     "name": "Patrick Schratz",
     "reviews": [
@@ -3298,6 +3308,16 @@
       {
         "url": "https://github.com/ropensci/onboarding/issues/226#issuecomment-414080202",
         "date": "2018-08-18"
+      }
+    ]
+  },
+  {
+    "github": "peremoles",
+    "name": "Pere Moles Seró",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/824#issuecomment-7527469727",
+        "date": "2026-12-08"
       }
     ]
   },
