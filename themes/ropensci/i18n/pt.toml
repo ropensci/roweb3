@@ -36,7 +36,7 @@
   other = 'Muito obrigado às pessoas que atuaram como editoras convidadas e gerenciaram submissões junto à equipe editorial!'
 
 [submission-number]
-  other = 'submissão {{ .Number }}'
+  other = 'submissão {{ .Number }} em {{ .Year }}'
 
 [rOpenSci-role]
   other = '{{ .role }} da rOpenSci'
