@@ -139,9 +139,6 @@
 [submission-number-in-year]
   other = 'soumission {{ .Number }} en {{ .Year }}'
 
-[review-of-package-in-year]
-  other = 'relecture de {{ .Package }} en {{ .Year }}'
-
 [package-in-year]
   other = '{{ .Package }} en {{ .Year }}'
 

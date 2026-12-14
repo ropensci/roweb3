@@ -1,8 +1,9 @@
 {{- /*
   "Reviewers" section of the software-review page:
-  each reviewer links to their GitHub profile, followed by links to their reviews
-  (with the package name, unless the submission is missing from the packages
-  table of Airtable), in a list collapsed by default.
+  each reviewer links to their GitHub profile, followed by links to their reviews,
+  labelled like the guest editors' submissions: the package name and the year
+  ("review in <year>" when the package is unknown), in a list collapsed by
+  default.
   Context: none, reads data/software-review/reviewers.json
   (written by scripts/update-software-review-data.R from Airtable).
   Fails the build if the file is missing, or if a reviewer lacks a github, name
@@ -43,7 +44,7 @@
             {{- $packageNames := partial "software-review/package-names.html" $review.packages -}}
             <a href="{{ $review.url }}">
               {{- if $packageNames -}}
-                {{- i18n "review-of-package-in-year" (dict "Package" $packageNames "Year" $year) -}}
+                {{- i18n "package-in-year" (dict "Package" $packageNames "Year" $year) -}}
               {{- else -}}
                 {{- i18n "review-in-year" (dict "Year" $year) -}}
               {{- end -}}
