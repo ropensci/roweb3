@@ -112,14 +112,11 @@
 [now]
   other = "aujourd'hui"
 
-[Our-reviewers]
-  other = 'Nos relecteurs et relectrices'
+[Reviewers]
+  other = 'Relecteurs et relectrices'
 
 [review-in-year]
   other = 'relecture en {{ .Year }}'
-
-[review-number-in-year]
-  other = 'relecture {{ .Number }} en {{ .Year }}'
 
 [Show-all-reviewers]
   one = 'Afficher la personne ayant fait une relecture'
@@ -133,14 +130,26 @@
 
 [Contributes-to-projects]
   other = 'Contribue à : {{ .projects }}'
-[Our-guest-editors]
-  other = 'Nos éditeurs et éditrices invité·e·s'
+[Guest-editors]
+  other = 'Éditeurs et éditrices invité·e·s'
 
 [Thanks-to-guest-editors]
   other = 'Merci beaucoup aux personnes ayant été éditrices invitées, qui ont géré des soumissions aux côtés de l’équipe éditoriale !'
 
 [submission-number-in-year]
   other = 'soumission {{ .Number }} en {{ .Year }}'
+
+[package-in-year]
+  other = '{{ .Package }} en {{ .Year }}'
+
+[Authors]
+  other = 'Auteurs et autrices'
+
+[Thanks-to-authors]
+  other = 'Merci beaucoup à toutes les personnes dont le paquet a été approuvé après relecture !'
+
+[Show-all-authors]
+  other = 'Afficher les {{ .Count }} auteurs et autrices'
 
 [Champion-of-champions-program]
   other = '<a href="{{ .url }}">Champion·ne rOpenSci</a>'

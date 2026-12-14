@@ -1,0 +1,14 @@
+{{- /*
+  Note below the reviewer and author lists of the software-review page, asking
+  people to report missing names or discrepancies while the data (from
+  Airtable) is being consolidated. The "Reviewers" and "Authors" headings
+  link to it with an asterisk (#software-review-data-note). It links to the
+  contact page, in English for languages without one.
+  Context: none.
+*/ -}}
+{{- $contactLink := dict "url" (partial "localized-page.html" "/contact").RelPermalink -}}
+<div class="row about-block">
+  <div class="col-md-9 offset-md-3 about-block__text">
+    <p class="small" id="software-review-data-note">* {{ i18n "Software-review-data-note" $contactLink | safeHTML }}</p>
+  </div>
+</div>

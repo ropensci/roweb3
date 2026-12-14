@@ -1,31 +1,33 @@
 {{- /*
-  "Our reviewers" section of the software-review page:
+  "Reviewers" section of the software-review page:
   each reviewer links to their GitHub profile, followed by links to their reviews,
-  in a list collapsed by default.
-  Context: none, reads data/reviewers/reviewers.json
-  (written by scripts/update-reviewers.R from Airtable).
+  labelled like the guest editors' submissions: the package name and the year
+  ("review in <year>" when the package is unknown), in a list collapsed by
+  default.
+  Context: none, reads data/software-review/reviewers.json
+  (written by scripts/update-software-review-data.R from Airtable).
   Fails the build if the file is missing, or if a reviewer lacks a github, name
   or reviews entry, or a review lacks a url or date.
 */ -}}
-{{- $reviewers := hugo.Data.reviewers.reviewers -}}
-{{- $howToFix := "Run scripts/update-reviewers.R to regenerate data/reviewers/reviewers.json." -}}
+{{- $reviewers := index hugo.Data "software-review" "reviewers" -}}
+{{- $howToFix := "Run scripts/update-software-review-data.R to regenerate data/software-review/reviewers.json." -}}
 {{- if not $reviewers -}}
-  {{- errorf "data/reviewers/reviewers.json is missing or empty. %s" $howToFix -}}
+  {{- errorf "data/software-review/reviewers.json is missing or empty. %s" $howToFix -}}
 {{- end -}}
 {{- range $reviewer := $reviewers -}}
   {{- if not (and $reviewer.github $reviewer.name $reviewer.reviews) -}}
-    {{- errorf "Reviewer %q (GitHub %q) in data/reviewers/reviewers.json lacks a github, name or reviews entry. %s" $reviewer.name $reviewer.github $howToFix -}}
+    {{- errorf "Reviewer %q (GitHub %q) in data/software-review/reviewers.json lacks a github, name or reviews entry. %s" $reviewer.name $reviewer.github $howToFix -}}
   {{- end -}}
   {{- range $review := $reviewer.reviews -}}
     {{- if not (and $review.url $review.date) -}}
-      {{- errorf "A review by %q in data/reviewers/reviewers.json lacks a url or date (url %q, date %q). %s" $reviewer.github $review.url $review.date $howToFix -}}
+      {{- errorf "A review by %q in data/software-review/reviewers.json lacks a url or date (url %q, date %q). %s" $reviewer.github $review.url $review.date $howToFix -}}
     {{- end -}}
   {{- end -}}
 {{- end }}
 <div class="row about-block">
   <div class="col-md-3 text-md-right">
     <h4 class="about-block__title" id="reviewers">
-      {{ i18n "Our-reviewers" }}
+      {{ i18n "Reviewers" }}<sup><a href="#software-review-data-note">*</a></sup>
     </h4>
   </div>
   <div class="col-md-9 about-block__text">
@@ -36,15 +38,15 @@
         {{- range $reviewerIndex, $reviewer := $reviewers -}}
           {{- if $reviewerIndex }} · {{ end -}}
           <a href="https://github.com/{{ $reviewer.github }}">{{ $reviewer.name }}</a> (
-          {{- $isOnlyReview := eq (len $reviewer.reviews) 1 -}}
           {{- range $reviewIndex, $review := $reviewer.reviews -}}
             {{- if $reviewIndex }}, {{ end -}}
             {{- $year := (time $review.date).Year -}}
+            {{- $packageNames := partial "software-review/package-names.html" $review.packages -}}
             <a href="{{ $review.url }}">
-              {{- if $isOnlyReview -}}
-                {{- i18n "review-in-year" (dict "Year" $year) -}}
+              {{- if $packageNames -}}
+                {{- i18n "package-in-year" (dict "Package" $packageNames "Year" $year) -}}
               {{- else -}}
-                {{- i18n "review-number-in-year" (dict "Number" (add $reviewIndex 1) "Year" $year) -}}
+                {{- i18n "review-in-year" (dict "Year" $year) -}}
               {{- end -}}
             </a>
           {{- end -}}

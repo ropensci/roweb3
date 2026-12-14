@@ -10,9 +10,9 @@ reliability, and maintainability of scientific R packages through a **transparen
 Together, we use the peer review process to curate a [suite of high quality packages](/packages/) 
 and a community of developers and users to support the long-term development and maintenance of scientific software. 
 rOpenSci's software peer-review relies on the volunteer work of _[editors](#editors)_, 
-who manage the incoming flow and ensure progress of submissions; _authors_ who create,
+who manage the incoming flow and ensure progress of submissions; [_authors_](#authors) who create,
 submit and improve their packages; 
-and  *[reviewers](https://devguide.ropensci.org/softwarereview_intro.html#reviewers)*, 
+and  *[reviewers](#reviewers)*, 
 who examine software source code and documentation.
 
 rOpenSci's peer review focuses on scientific applications, 

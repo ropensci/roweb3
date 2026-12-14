@@ -13,14 +13,11 @@
 [now]
   other = 'atualmente'
 
-[Our-reviewers]
-  other = 'Nossa equipe de revisão'
+[Reviewers]
+  other = 'Equipe de revisão'
 
 [review-in-year]
   other = 'revisão em {{ .Year }}'
-
-[review-number-in-year]
-  other = 'revisão {{ .Number }} em {{ .Year }}'
 
 [Show-all-reviewers]
   one = 'Mostrar a pessoa revisora'
@@ -29,14 +26,26 @@
 [Thanks-to-reviewers]
   other = 'Muito obrigado a todas as pessoas revisoras!'
 
-[Our-guest-editors]
-  other = 'Nossa equipe de edição convidada'
+[Guest-editors]
+  other = 'Equipe de edição convidada'
 
 [Thanks-to-guest-editors]
   other = 'Muito obrigado às pessoas que atuaram como editoras convidadas e gerenciaram submissões junto à equipe editorial!'
 
-[submission-number]
+[submission-number-in-year]
   other = 'submissão {{ .Number }} em {{ .Year }}'
+
+[package-in-year]
+  other = '{{ .Package }} em {{ .Year }}'
+
+[Authors]
+  other = 'Pessoas autoras'
+
+[Thanks-to-authors]
+  other = 'Muito obrigado a todas as pessoas autoras cujo pacote foi aprovado após a revisão!'
+
+[Show-all-authors]
+  other = 'Mostrar as {{ .Count }} pessoas autoras'
 
 [rOpenSci-role]
   other = '{{ .role }} da rOpenSci'

@@ -1,0 +1,58 @@
+{{- /*
+  "Authors" section of the software-review page:
+  each author of an approved package links to their GitHub profile, followed by
+  links to the submissions of their packages, with the package name and the
+  year it was submitted, in a list collapsed by default.
+  Context: none, reads data/software-review/authors.json
+  (written by scripts/update-software-review-data.R from the packages table of Airtable).
+  Fails the build if the file is missing or empty, or if an author lacks a
+  github, name or submissions entry, or a submission lacks a date or packages,
+  or has a URL that is not a GitHub issue.
+*/ -}}
+{{- $authors := index hugo.Data "software-review" "authors" -}}
+{{- $howToFix := "Run scripts/update-software-review-data.R to regenerate data/software-review/authors.json." -}}
+{{- if not $authors -}}
+  {{- errorf "data/software-review/authors.json is missing or empty. %s" $howToFix -}}
+{{- end -}}
+{{- range $author := $authors -}}
+  {{- if not (and $author.github $author.name $author.submissions) -}}
+    {{- errorf "Author %q (GitHub %q) in data/software-review/authors.json lacks a github, name or submissions entry. %s" $author.name $author.github $howToFix -}}
+  {{- end -}}
+  {{- range $submission := $author.submissions -}}
+    {{- if not (findRE `^https://github\.com/[^/]+/[^/]+/issues/[0-9]+$` $submission.url) -}}
+      {{- errorf "Submission %q of author %q in data/software-review/authors.json is not a GitHub issue URL. Fix it in the packages table of Airtable. %s" $submission.url $author.github $howToFix -}}
+    {{- end -}}
+    {{- if not (and $submission.date $submission.packages) -}}
+      {{- errorf "Submission %q of author %q in data/software-review/authors.json lacks a date or packages. %s" $submission.url $author.github $howToFix -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+<div class="row about-block">
+  <div class="col-md-3 text-md-right">
+    <h4 class="about-block__title" id="authors">
+      {{ i18n "Authors" }}<sup><a href="#software-review-data-note">*</a></sup>
+    </h4>
+  </div>
+  <div class="col-md-9 about-block__text">
+    <p>{{ i18n "Thanks-to-authors" }}</p>
+    <details>
+      <summary>{{ i18n "Show-all-authors" (len $authors) }}</summary>
+      <p>
+        {{- range $authorIndex, $author := $authors -}}
+          {{- if $authorIndex }} · {{ end -}}
+          <a href="https://github.com/{{ $author.github }}">{{ $author.name }}</a> (
+          {{- range $submissionIndex, $submission := $author.submissions -}}
+            {{- if $submissionIndex }}, {{ end -}}
+            <a href="{{ $submission.url }}">
+              {{- i18n "package-in-year" (dict
+                "Package" (partial "software-review/package-names.html" $submission.packages)
+                "Year" (time $submission.date).Year
+              ) -}}
+            </a>
+          {{- end -}}
+          )
+        {{- end -}}
+      </p>
+    </details>
+  </div>
+</div>
