@@ -1,9 +1,10 @@
 {{- /*
-  "Our guest editors" section of the software-review page:
+  "Guest editors" section of the software-review page:
   each guest editor links to their GitHub profile, followed by links to the
-  submissions they handled, with the year each was submitted.
-  Context: none, reads data/reviewers/guest-editors.json
-  (written by scripts/update-reviewers.R from Airtable) and data/team/team.json.
+  submissions they handled, with the package name (unless the submission is
+  missing from the packages table of Airtable) and the year it was submitted.
+  Context: none, reads data/software-review/guest-editors.json
+  (written by scripts/update-software-review-data.R from Airtable) and data/team/team.json.
   Leaves out the current and former editors of data/team/team.json (same GitHub
   login, ignoring case), who are listed in the sections above, and those
   without submissions, and renders nothing if no guest editor is left.
@@ -11,10 +12,10 @@
   or name entry, or has a submission without a date or whose URL is not a
   GitHub issue.
 */ -}}
-{{- $allGuestEditors := index hugo.Data.reviewers "guest-editors" -}}
-{{- $howToFix := "Run scripts/update-reviewers.R to regenerate data/reviewers/guest-editors.json." -}}
+{{- $allGuestEditors := index hugo.Data "software-review" "guest-editors" -}}
+{{- $howToFix := "Run scripts/update-software-review-data.R to regenerate data/software-review/guest-editors.json." -}}
 {{- if eq $allGuestEditors nil -}}
-  {{- errorf "data/reviewers/guest-editors.json is missing. %s" $howToFix -}}
+  {{- errorf "data/software-review/guest-editors.json is missing. %s" $howToFix -}}
 {{- end -}}
 
 {{- $teamEditors := (where hugo.Data.team.team "roles" "intersect" (slice "editor")) | append
@@ -30,14 +31,14 @@
 {{- $guestEditors := slice -}}
 {{- range $guestEditor := $allGuestEditors -}}
   {{- if not (and $guestEditor.github $guestEditor.name) -}}
-    {{- errorf "Guest editor %q (GitHub %q) in data/reviewers/guest-editors.json lacks a github or name entry. %s" $guestEditor.name $guestEditor.github $howToFix -}}
+    {{- errorf "Guest editor %q (GitHub %q) in data/software-review/guest-editors.json lacks a github or name entry. %s" $guestEditor.name $guestEditor.github $howToFix -}}
   {{- end -}}
   {{- range $submission := $guestEditor.submissions -}}
     {{- if not (findRE `^https://github\.com/[^/]+/[^/]+/issues/[0-9]+$` $submission.url) -}}
-      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission.url $guestEditor.github $howToFix -}}
+      {{- errorf "Submission %q of guest editor %q in data/software-review/guest-editors.json is not a GitHub issue URL. Fix it in the guest-editors table of Airtable. %s" $submission.url $guestEditor.github $howToFix -}}
     {{- end -}}
     {{- if not $submission.date -}}
-      {{- errorf "Submission %q of guest editor %q in data/reviewers/guest-editors.json lacks a date. %s" $submission.url $guestEditor.github $howToFix -}}
+      {{- errorf "Submission %q of guest editor %q in data/software-review/guest-editors.json lacks a date. %s" $submission.url $guestEditor.github $howToFix -}}
     {{- end -}}
   {{- end -}}
   {{- if and $guestEditor.submissions (not (in $teamEditorLogins (lower $guestEditor.github))) -}}
@@ -49,7 +50,7 @@
 <div class="row about-block">
   <div class="col-md-3 text-md-right">
     <h4 class="about-block__title" id="guest-editors">
-      {{ i18n "Our-guest-editors" }}
+      {{ i18n "Guest-editors" }}
     </h4>
   </div>
   <div class="col-md-9 about-block__text">
@@ -60,11 +61,14 @@
         <a href="https://github.com/{{ $guestEditor.github }}">{{ $guestEditor.name }}</a> (
         {{- range $submissionIndex, $submission := $guestEditor.submissions -}}
           {{- if $submissionIndex }}, {{ end -}}
+          {{- $year := (time $submission.date).Year -}}
+          {{- $packageNames := partial "software-review/package-names.html" $submission.packages -}}
           <a href="{{ $submission.url }}">
-            {{- i18n "submission-number-in-year" (dict
-              "Number" (path.Base $submission.url)
-              "Year" (time $submission.date).Year
-            ) -}}
+            {{- if $packageNames -}}
+              {{- i18n "package-in-year" (dict "Package" $packageNames "Year" $year) -}}
+            {{- else -}}
+              {{- i18n "submission-number-in-year" (dict "Number" (path.Base $submission.url) "Year" $year) -}}
+            {{- end -}}
           </a>
         {{- end -}}
         )

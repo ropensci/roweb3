@@ -1,0 +1,4309 @@
+[
+  {
+    "github": "aaronwolen",
+    "name": "Aaron Wolen",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/279",
+        "date": "2019-01-21",
+        "packages": [
+          "osfr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "abigailkeller",
+    "name": "Abigail Keller",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/642",
+        "date": "2024-05-15",
+        "packages": [
+          "eDNAjoint"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "abolvera",
+    "name": "Abraham Olvera Barrios",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/684",
+        "date": "2025-02-10",
+        "packages": [
+          "gtexr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/705",
+        "date": "2025-05-08",
+        "packages": [
+          "trud"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "adamhsparks",
+    "name": "Adam H. Sparks",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/79",
+        "date": "2016-10-14",
+        "packages": [
+          "GSODR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/96",
+        "date": "2017-01-30",
+        "packages": [
+          "getCRUCLdata"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/121",
+        "date": "2017-06-03",
+        "packages": [
+          "bomrang"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/155",
+        "date": "2017-11-04",
+        "packages": [
+          "nasapower"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/667",
+        "date": "2024-11-02",
+        "packages": [
+          "read.abares"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785",
+        "date": "2026-07-06",
+        "packages": [
+          "nert"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "agbarnett",
+    "name": "Adrian Barnett",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/566",
+        "date": "2022-12-21",
+        "packages": [
+          "predictNMB"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "heyairf",
+    "name": "Air Forbes",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/659",
+        "date": "2024-09-25",
+        "packages": [
+          "fireexposuR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "avehtari",
+    "name": "Aki Vehtari",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/704",
+        "date": "2025-05-05",
+        "packages": [
+          "priorsense"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rmgpanw",
+    "name": "Alasdair Warwick",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/684",
+        "date": "2025-02-10",
+        "packages": [
+          "gtexr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/705",
+        "date": "2025-05-08",
+        "packages": [
+          "trud"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "AldoCompagnoni",
+    "name": "Aldo Compagnoni",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/254",
+        "date": "2018-10-01",
+        "packages": [
+          "popler"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "robitalec",
+    "name": "Alec L. Robitaille",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/237",
+        "date": "2018-07-17",
+        "packages": [
+          "spatsoc"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kenarab",
+    "name": "Alejandro Baranek",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/157",
+        "date": "2017-11-09",
+        "packages": [
+          "Rpolyhedra"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "alex-koiter",
+    "name": "Alex Koiter",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/658",
+        "date": "2024-09-22",
+        "packages": [
+          "mbquartR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "azizka",
+    "name": "Alexander Zizka",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/210",
+        "date": "2018-04-09",
+        "packages": [
+          "CoordinateCleaner"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "AliciaSchep",
+    "name": "Alicia Schep",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/107",
+        "date": "2017-03-30",
+        "packages": [
+          "iheatmapr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "milkway",
+    "name": "Andre Leite Wanderley",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/787",
+        "date": "2026-07-09",
+        "packages": [
+          "ibger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "agila5",
+    "name": "Andrea Gilardi",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/395",
+        "date": "2020-08-12",
+        "packages": [
+          "osmextract"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "schneiderpy",
+    "name": "Andreas Schneider",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/559",
+        "date": "2022-10-27",
+        "packages": [
+          "concstats"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "brownag",
+    "name": "Andrew Gene Brown",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/675",
+        "date": "2024-11-29",
+        "packages": [
+          "geotargets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "andysouth",
+    "name": "Andy South",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/22",
+        "date": "2015-11-26",
+        "packages": [
+          "rnaturalearth"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "HzaCode",
+    "name": "Ang",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/728",
+        "date": "2025-10-30",
+        "packages": [
+          "Athlytics"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "arhepworth",
+    "name": "Anna Hepworth",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "annakrystalli",
+    "name": "Anna Krystalli",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/653",
+        "date": "2024-09-03",
+        "packages": [
+          "emodnet.wfs"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wrightaprilm",
+    "name": "April Wright",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/239",
+        "date": "2018-07-23",
+        "packages": [
+          "treestartr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "aurielfournier",
+    "name": "Auriel M.V. Fournier",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/256",
+        "date": "2018-10-03",
+        "packages": [
+          "refnet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "akoontz11",
+    "name": "Austin Koontz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/373",
+        "date": "2020-03-03",
+        "packages": [
+          "SymbiotaR2"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "BatoolMM",
+    "name": "Batool Almarzouq",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/674",
+        "date": "2024-11-26",
+        "packages": [
+          "mapmetadata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "raymondben",
+    "name": "Ben Raymond",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/139",
+        "date": "2017-08-04",
+        "packages": [
+          "bowerbird"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/198",
+        "date": "2018-02-26",
+        "packages": [
+          "antanym"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bretsw",
+    "name": "Bret Staudt Willet",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/382",
+        "date": "2020-06-04",
+        "packages": [
+          "tidytags"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bcaneco",
+    "name": "Bruno Caneco",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/551",
+        "date": "2022-07-27",
+        "packages": [
+          "stochLAB"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bnicenboim",
+    "name": "Bruno Nicenboim",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/575",
+        "date": "2023-02-21",
+        "packages": [
+          "pangoling"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "b-rodrigues",
+    "name": "Bruno Rodrigues",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/625",
+        "date": "2024-02-06",
+        "packages": [
+          "rix"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/706",
+        "date": "2025-05-12",
+        "packages": [
+          "rixpress"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "amoeba",
+    "name": "Bryce Mecum",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/426",
+        "date": "2021-02-06",
+        "packages": [
+          "dataspice"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bcjaeger",
+    "name": "Byron",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/532",
+        "date": "2022-04-22",
+        "packages": [
+          "aorsf"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "BZuckerman97",
+    "name": "BZuckerman97",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/684",
+        "date": "2025-02-10",
+        "packages": [
+          "gtexr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cpiponiot",
+    "name": "Camille Piponiot",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436",
+        "date": "2021-03-17",
+        "packages": [
+          "allodb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cboettig",
+    "name": "Carl Boettiger",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/137",
+        "date": "2015-06-01",
+        "packages": [
+          "rfishbase"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/130",
+        "date": "2017-07-05",
+        "packages": [
+          "codemetar"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/169",
+        "date": "2017-12-12",
+        "packages": [
+          "rdflib"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/220",
+        "date": "2018-05-30",
+        "packages": [
+          "piggyback"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/224",
+        "date": "2018-06-08",
+        "packages": [
+          "arkdb"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/269",
+        "date": "2018-11-27",
+        "packages": [
+          "emld"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/271",
+        "date": "2018-12-04",
+        "packages": [
+          "virtuoso"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/492",
+        "date": "2021-11-30",
+        "packages": [
+          "gbifdb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cagaf",
+    "name": "Carlos Amorim",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/787",
+        "date": "2026-07-09",
+        "packages": [
+          "ibger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "CarlosRealR",
+    "name": "Carlos Real Rodríguez",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/406",
+        "date": "2020-10-29",
+        "packages": [
+          "pixelclasser"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "caropradier",
+    "name": "Carolina Pradier",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "chainsawriot",
+    "name": "chainsawriot",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/386",
+        "date": "2020-06-29",
+        "packages": [
+          "readODS"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "crew102",
+    "name": "Chris Baker",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/112",
+        "date": "2017-04-25",
+        "packages": [
+          "patentsview"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ChrisMuir",
+    "name": "Chris Muir",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/141",
+        "date": "2017-08-08",
+        "packages": [
+          "comtradr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cstubben",
+    "name": "Chris Stubben",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/290",
+        "date": "2019-03-19",
+        "packages": [
+          "tidypmc"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "martinezc1",
+    "name": "Christian Martinez",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/750",
+        "date": "2026-02-08",
+        "packages": [
+          "nycOpenData"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "christophsax",
+    "name": "Christoph Sax",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/464",
+        "date": "2021-09-17",
+        "packages": [
+          "tsbox"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cvitolo",
+    "name": "Claudia Vitolo",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/68",
+        "date": "2016-08-08",
+        "packages": [
+          "rdefra"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/71",
+        "date": "2016-08-16",
+        "packages": [
+          "rdpla"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/73",
+        "date": "2016-09-05",
+        "packages": [
+          "hddtools"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cforgaci",
+    "name": "Claudiu Forgaci",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/718",
+        "date": "2025-08-03",
+        "packages": [
+          "rcrisp"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nevrome",
+    "name": "Clemens Schmid",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/333",
+        "date": "2019-08-05",
+        "packages": [
+          "c14bazAAR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "clnsmth",
+    "name": "Colin Smith",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/498",
+        "date": "2022-01-11",
+        "packages": [
+          "EDIutils"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cromanpa94",
+    "name": "Cristian Román",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/458",
+        "date": "2021-08-03",
+        "packages": [
+          "phruta"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cyu12",
+    "name": "cyu12",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/684",
+        "date": "2025-02-10",
+        "packages": [
+          "gtexr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/705",
+        "date": "2025-05-08",
+        "packages": [
+          "trud"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "antaldaniel",
+    "name": "Daniel Antal",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/681",
+        "date": "2025-01-21",
+        "packages": [
+          "dataset"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Dahaniel",
+    "name": "Daniel Münch",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/34",
+        "date": "2016-04-11",
+        "packages": [
+          "DoOR.functions"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/35",
+        "date": "2016-04-11",
+        "packages": [
+          "DoOR.data"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "danielvartan",
+    "name": "Daniel Vartanian",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/434",
+        "date": "2021-03-10",
+        "packages": [
+          "mctq"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dantonnoriega",
+    "name": "Danton Noriega-Goodwin",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/55",
+        "date": "2016-06-24",
+        "packages": [
+          "gtfsr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "daranzolin",
+    "name": "David Ranzolin",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/145",
+        "date": "2017-08-20",
+        "packages": [
+          "rperseus"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dgrtwo",
+    "name": "David Robinson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/41",
+        "date": "2016-05-02",
+        "packages": [
+          "gutenbergr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "daattali",
+    "name": "Dean Attali",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/56",
+        "date": "2016-06-25",
+        "packages": [
+          "ezknitr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "deanmarchiori",
+    "name": "Dean Marchiori",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dbarneche",
+    "name": "Diego Barneche",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/428",
+        "date": "2021-02-11",
+        "packages": [
+          "dataaimsr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dieghernan",
+    "name": "Diego H.",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/463",
+        "date": "2021-09-16",
+        "packages": [
+          "cffr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "DiegoKoz",
+    "name": "Diego Kozlowski",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "DiCarvalhoB",
+    "name": "Diogoo Bezerra",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/787",
+        "date": "2026-07-09",
+        "packages": [
+          "ibger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "DomBennett",
+    "name": "Dom Bennett",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/187",
+        "date": "2018-01-23",
+        "packages": [
+          "phylotaR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/232",
+        "date": "2018-06-27",
+        "packages": [
+          "restez"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/282",
+        "date": "2019-02-12",
+        "packages": [
+          "outsider"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dylan-turner25",
+    "name": "Dylan Turner",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/484",
+        "date": "2021-11-09",
+        "packages": [
+          "rfema"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ewallace",
+    "name": "Edward Wallace",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/470",
+        "date": "2021-10-07",
+        "packages": [
+          "tidyqpcr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "spatialecology",
+    "name": "Elham Ebrahimi",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/799",
+        "date": "2026-08-10",
+        "packages": [
+          "camtrapReport"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "elinw",
+    "name": "Elin Waring",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/175",
+        "date": "2017-12-20",
+        "packages": [
+          "skimr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "eliocamp",
+    "name": "Elio Campitelli",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/599",
+        "date": "2023-07-30",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ekothe",
+    "name": "Emily Kothe",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/435",
+        "date": "2021-03-16",
+        "packages": [
+          "gendercoder"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "eebrown",
+    "name": "Eric Brown",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/280",
+        "date": "2019-01-25",
+        "packages": [
+          "tacmagic"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/307",
+        "date": "2019-05-24",
+        "packages": [
+          "chlorpromazineR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "aariq",
+    "name": "Eric R. Scott",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/675",
+        "date": "2024-11-29",
+        "packages": [
+          "geotargets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ErickNavarroD",
+    "name": "Erick Navarro-Delgado",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/743",
+        "date": "2026-01-15",
+        "packages": [
+          "RAMEN"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "eribul",
+    "name": "Erik Bülow",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/381",
+        "date": "2020-05-28",
+        "packages": [
+          "coder"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ErikRingen",
+    "name": "Erik Ringen",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/717",
+        "date": "2025-07-24",
+        "packages": [
+          "coevolve"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gonzalezeb",
+    "name": "Erika Gonzalez-Akre",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436",
+        "date": "2021-03-17",
+        "packages": [
+          "allodb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "erykwalczak",
+    "name": "Eryk Walczak",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/176",
+        "date": "2018-01-02",
+        "packages": [
+          "PostcodesioR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "markean",
+    "name": "Eunseop Kim",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/550",
+        "date": "2022-07-15",
+        "packages": [
+          "melt"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "evanodell",
+    "name": "Evan Odell",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/190",
+        "date": "2018-01-30",
+        "packages": [
+          "nomisr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "OldLipe",
+    "name": "Felipe Carvalho",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/596",
+        "date": "2023-07-02",
+        "packages": [
+          "sits"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "flor14",
+    "name": "Florencia D'Andrea",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/619",
+        "date": "2023-12-05",
+        "packages": [
+          "quadkeyr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "florianm",
+    "name": "Florian Mayer",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/335",
+        "date": "2019-08-23",
+        "packages": [
+          "ruODK"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "fnattino",
+    "name": "Francesco Nattino",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/718",
+        "date": "2025-08-03",
+        "packages": [
+          "rcrisp"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "fmichonneau",
+    "name": "François Michonneau",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/17",
+        "date": "2015-06-16",
+        "packages": [
+          "rotl"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "frankfarach",
+    "name": "Frank Farach",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/505",
+        "date": "2022-03-04",
+        "packages": [
+          "npi"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "FranzKrah",
+    "name": "Franz Krah",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/18",
+        "date": "2015-06-29",
+        "packages": [
+          "rusda"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gmbecker",
+    "name": "Gabe Becker",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/47",
+        "date": "2016-05-20",
+        "packages": [
+          "genbankr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sebastiz",
+    "name": "Gastroenterology Data Science",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/153",
+        "date": "2017-09-22",
+        "packages": [
+          "EndoMineR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "agricolamz",
+    "name": "George Moroz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/95",
+        "date": "2017-01-29",
+        "packages": [
+          "lingtypology"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/385",
+        "date": "2020-06-20",
+        "packages": [
+          "phonfieldwork"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gefero",
+    "name": "Germán Rosati",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gilbertocamara",
+    "name": "Gilberto Camara",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/596",
+        "date": "2023-07-02",
+        "packages": [
+          "sits"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "giovsaraceno",
+    "name": "Giovanni Saraceno",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/632",
+        "date": "2024-03-13",
+        "packages": [
+          "QuadratiK"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gshotwell",
+    "name": "Gordon Shotwell",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/40",
+        "date": "2016-04-26",
+        "packages": [
+          "convertr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "grwhumphries",
+    "name": "Grant",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/551",
+        "date": "2022-07-27",
+        "packages": [
+          "stochLAB"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "gfinak",
+    "name": "Greg Finak",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/230",
+        "date": "2018-06-18",
+        "packages": [
+          "DataPackageR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "GuangchuangYu",
+    "name": "Guangchuang Yu",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/179",
+        "date": "2018-01-03",
+        "packages": [
+          "treeio"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Guidowe",
+    "name": "Guido Weksler",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "HajkD",
+    "name": "Hajk-Georg Drost",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/93",
+        "date": "2017-01-25",
+        "packages": [
+          "biomartr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "hannahlowens",
+    "name": "Hannah Owens",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/407",
+        "date": "2020-10-30",
+        "packages": [
+          "occCite"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "hettling",
+    "name": "hettling",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/257",
+        "date": "2018-10-04",
+        "packages": [
+          "nbaR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "HughParsonage",
+    "name": "HughParsonage",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Bisaloo",
+    "name": "Hugo Gruson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/267",
+        "date": "2018-11-26",
+        "packages": [
+          "lightr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "hugoavmedeiros",
+    "name": "Hugo Medeiros",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/787",
+        "date": "2026-07-09",
+        "packages": [
+          "ibger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sigmafelix",
+    "name": "Insang Song",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/638",
+        "date": "2024-04-24",
+        "packages": [
+          "chopin"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "juyeongkim",
+    "name": "J. Kim",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/261",
+        "date": "2018-10-16",
+        "packages": [
+          "DataSpaceR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jimjam-slam",
+    "name": "James Goldie",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "JasperHG90",
+    "name": "Jasper Ginn",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/192",
+        "date": "2018-02-04",
+        "packages": [
+          "qualtRics"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jotegui",
+    "name": "Javier Otegui",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/28",
+        "date": "2016-03-11",
+        "packages": [
+          "rgeospatialquality"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "JeffreyRStevens",
+    "name": "Jeffrey Stevens",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/455",
+        "date": "2021-07-26",
+        "packages": [
+          "excluder"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jsta",
+    "name": "Jemma Stachelek",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/61",
+        "date": "2016-08-01",
+        "packages": [
+          "dbhydroR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jeremylfarrell",
+    "name": "jeremylfarrell",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/762",
+        "date": "2026-03-27",
+        "packages": [
+          "lakefetch"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jimii19",
+    "name": "jimii19",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "JingningShi",
+    "name": "Jingning Shi",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/287",
+        "date": "2019-03-02",
+        "packages": [
+          "MtreeRing"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jmaspons",
+    "name": "Joan Maspons",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/633",
+        "date": "2024-03-17",
+        "packages": [
+          "osmapiR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "josh45-source",
+    "name": "Joash Joshua Ayo",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/792",
+        "date": "2026-07-24",
+        "packages": [
+          "brapiR2"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "joelnitta",
+    "name": "Joel Nitta",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/475",
+        "date": "2021-10-26",
+        "packages": [
+          "canaper"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/574",
+        "date": "2023-02-16",
+        "packages": [
+          "dwctaxon"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jdeck88",
+    "name": "John Deck",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/207",
+        "date": "2018-03-31",
+        "packages": [
+          "rppo"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "JonasGeschke",
+    "name": "Jonas Geschke",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/244",
+        "date": "2018-08-15",
+        "packages": [
+          "rcites"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jonocarroll",
+    "name": "Jonathan Carroll",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jonkeane",
+    "name": "Jonathan Keane",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/366",
+        "date": "2020-01-29",
+        "packages": [
+          "dittodb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "cimentadaj",
+    "name": "Jorge Cimentada",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/201",
+        "date": "2018-03-04",
+        "packages": [
+          "ess"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Jorge-Elizondo-C",
+    "name": "Jorge Elizondo-Calvo",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/729",
+        "date": "2025-11-11",
+        "packages": [
+          "suwo"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "uyedaj",
+    "name": "Josef Uyeda",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/367",
+        "date": "2020-01-31",
+        "packages": [
+          "treedata.table"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jospueyo",
+    "name": "Josep Pueyo-Ros",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/576",
+        "date": "2023-02-23",
+        "packages": [
+          "credit"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "helske",
+    "name": "Jouni Helske",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/554",
+        "date": "2022-08-18",
+        "packages": [
+          "dynamite"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jgjuara",
+    "name": "Juan Gabriel Juara",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "karinorman",
+    "name": "Kari Norman",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/344",
+        "date": "2019-09-30",
+        "packages": [
+          "taxadb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "katarzynam-165",
+    "name": "Katarzyna Markowska",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/595",
+        "date": "2023-06-29",
+        "packages": [
+          "rangr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kauedesousa",
+    "name": "Kauê de Sousa",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/357",
+        "date": "2020-01-06",
+        "packages": [
+          "chirps"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Keith-Pembleton",
+    "name": "Keith-Pembleton",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kelliejarcher",
+    "name": "kelliejarcher",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/692",
+        "date": "2025-03-12",
+        "packages": [
+          "hdcuremodels"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "krlmlr",
+    "name": "Kirill Müller",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/305",
+        "date": "2019-05-23",
+        "packages": [
+          "tic"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kmartinet",
+    "name": "kmartinet",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/685",
+        "date": "2025-02-13",
+        "packages": [
+          "SSARP"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "khufkens",
+    "name": "Koen Hufkens",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/246",
+        "date": "2018-08-24",
+        "packages": [
+          "MODISTools"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kvantas",
+    "name": "Konstantinos Vantas",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/185",
+        "date": "2018-01-10",
+        "packages": [
+          "hydroscoper"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "krausewe",
+    "name": "krauwe",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/623",
+        "date": "2024-01-26",
+        "packages": [
+          "nuts"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "teixeirak",
+    "name": "Kristina Anderson-Teixeira",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436",
+        "date": "2021-03-17",
+        "packages": [
+          "allodb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "hanecakr",
+    "name": "Kristof Haneca",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/618",
+        "date": "2023-11-20",
+        "packages": [
+          "fellingdateR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kshtzgupta1",
+    "name": "Kshitiz Gupta",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/264",
+        "date": "2018-11-21",
+        "packages": [
+          "ramlegacy"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kylesnap",
+    "name": "Kyle Dewsnap",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/730",
+        "date": "2025-11-12",
+        "packages": [
+          "ernest"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "laurajanegraham",
+    "name": "Laura Jane Graham",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/289",
+        "date": "2019-03-14",
+        "packages": [
+          "grainchanger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "LechoslawKuczynski",
+    "name": "Lechosław Kuczyński",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/595",
+        "date": "2023-06-29",
+        "packages": [
+          "rangr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "GLOrozcoM",
+    "name": "Leo Orozco-Mulfinger",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/418",
+        "date": "2020-12-15",
+        "packages": [
+          "epair"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "lmullen",
+    "name": "Lincoln Mullen",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/20",
+        "date": "2015-09-18",
+        "packages": [
+          "textreuse"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/33",
+        "date": "2016-04-04",
+        "packages": [
+          "tokenizers"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "llrs",
+    "name": "Lluís Revilla",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/359",
+        "date": "2020-01-20",
+        "packages": [
+          "BaseSet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "lbusett",
+    "name": "Lorenzo Busetto",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/184",
+        "date": "2018-01-07",
+        "packages": [
+          "MODIStsp"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "lottepohl",
+    "name": "Lotte Pohl",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/590",
+        "date": "2023-04-26",
+        "packages": [
+          "mregions2"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "lukas-rokka",
+    "name": "Lukas Lundström",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/72",
+        "date": "2016-08-22",
+        "packages": [
+          "camsRad"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mcguinlu",
+    "name": "Luke McGuinness",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/380",
+        "date": "2020-05-27",
+        "packages": [
+          "medrxivr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "maelle",
+    "name": "Maëlle Salmon",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/24",
+        "date": "2015-01-01",
+        "packages": [
+          "ropenaq"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/36",
+        "date": "2016-04-12",
+        "packages": [
+          "opencage"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/39",
+        "date": "2016-04-25",
+        "packages": [
+          "riem"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/43",
+        "date": "2016-05-08",
+        "packages": [
+          "geoparser"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/45",
+        "date": "2016-05-19",
+        "packages": [
+          "monkeylearn"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/126",
+        "date": "2017-06-14",
+        "packages": [
+          "rtimicropem"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/653",
+        "date": "2024-09-03",
+        "packages": [
+          "emodnet.wfs"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/663",
+        "date": "2024-10-04",
+        "packages": [
+          "rredlist"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/720",
+        "date": "2025-08-18",
+        "packages": [
+          "babelquarto"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/754",
+        "date": "2026-02-25",
+        "packages": [
+          "saperlipopette"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "MahShaaban",
+    "name": "Mahmoud Ahmed",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/149",
+        "date": "2017-09-06",
+        "packages": [
+          "cRegulome"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/243",
+        "date": "2018-08-06",
+        "packages": [
+          "colocr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Rainiefantasy",
+    "name": "Mahwish Mohammad",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/674",
+        "date": "2024-11-26",
+        "packages": [
+          "mapmetadata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mem48",
+    "name": "Malcolm Morgan",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/295",
+        "date": "2019-04-17",
+        "packages": [
+          "opentripplanner"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "marcboschmatas",
+    "name": "Marc Bosch",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/703",
+        "date": "2025-05-05",
+        "packages": [
+          "partialling.out"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "marcburri",
+    "name": "Marc Burri",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/709",
+        "date": "2025-05-28",
+        "packages": [
+          "reviser"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "maRce10",
+    "name": "Marcelo Araya-Salas",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/568",
+        "date": "2022-12-25",
+        "packages": [
+          "ohun"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/609",
+        "date": "2023-09-29",
+        "packages": [
+          "baRulho"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/729",
+        "date": "2025-11-11",
+        "packages": [
+          "suwo"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "msperlin",
+    "name": "Marcelo S. Perlin",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/523",
+        "date": "2022-03-30",
+        "packages": [
+          "yFR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/534",
+        "date": "2022-05-11",
+        "packages": [
+          "rb3"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "marcosci",
+    "name": "Marco Sciaini",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/188",
+        "date": "2018-01-24",
+        "packages": [
+          "NLMR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mpru",
+    "name": "Marcos Prunello",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/620",
+        "date": "2023-12-28",
+        "packages": [
+          "karel"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "marcoswasiliew",
+    "name": "MARCOS WASILIEW",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/787",
+        "date": "2026-07-09",
+        "packages": [
+          "ibger"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "quishqa",
+    "name": "Mario Gavidia Calderón",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/474",
+        "date": "2021-10-15",
+        "packages": [
+          "qualR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "MarkEdmondson1234",
+    "name": "Mark Edmondson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/127",
+        "date": "2017-06-18",
+        "packages": [
+          "googleLanguageR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mpadge",
+    "name": "mark padgham",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/27",
+        "date": "2016-03-04",
+        "packages": [
+          "osmplotr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/103",
+        "date": "2017-03-08",
+        "packages": [
+          "osmdata"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/116",
+        "date": "2017-05-31",
+        "packages": [
+          "bikedata"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/330",
+        "date": "2019-07-25",
+        "packages": [
+          "mapscanner"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/671",
+        "date": "2024-11-07",
+        "packages": [
+          "pkgmatch"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Visorbearer",
+    "name": "Mason Maron",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/698",
+        "date": "2025-04-11",
+        "packages": [
+          "PFW"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "massimoaria",
+    "name": "Massimo Aria",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/560",
+        "date": "2022-11-08",
+        "packages": [
+          "openalexR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mwmclean",
+    "name": "Mathew W. McLean",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/119",
+        "date": "2017-06-02",
+        "packages": [
+          "RefManageR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "leonawicz",
+    "name": "Matt Leonawicz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/222",
+        "date": "2018-06-05",
+        "packages": [
+          "epubr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/226",
+        "date": "2018-06-12",
+        "packages": [
+          "tiler"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/342",
+        "date": "2019-09-16",
+        "packages": [
+          "eia"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mstrimas",
+    "name": "Matt Strimas-Mackey",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/136",
+        "date": "2017-07-19",
+        "packages": [
+          "auk"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Rekyt",
+    "name": "Matthias Grenié",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/285",
+        "date": "2019-02-26",
+        "packages": [
+          "rromeo"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "MatGreco90",
+    "name": "Mattia Greco",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/660",
+        "date": "2024-09-28",
+        "packages": [
+          "forcis"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "pachadotdev",
+    "name": "Mauricio \"Pachá\" Vargas Sepúlveda",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/274",
+        "date": "2019-01-03",
+        "packages": [
+          "tradestatistics"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/414",
+        "date": "2020-11-25",
+        "packages": [
+          "censo2017"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "maurolepore",
+    "name": "Mauro Lepore",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436",
+        "date": "2021-03-17",
+        "packages": [
+          "allodb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mbjoseph",
+    "name": "Max Joseph",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/231",
+        "date": "2018-06-20",
+        "packages": [
+          "smapr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "max578",
+    "name": "Max Moldovan",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785",
+        "date": "2026-07-06",
+        "packages": [
+          "nert"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "micha-silver",
+    "name": "Micha Silver",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/612",
+        "date": "2023-10-12",
+        "packages": [
+          "roptram"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mccallc",
+    "name": "Michael C. McCall",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/432",
+        "date": "2021-05-05",
+        "packages": [
+          "awardFindR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kaneplusplus",
+    "name": "Michael Kane",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/120",
+        "date": "2017-06-02",
+        "packages": [
+          "bittrex"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mikemahoney218",
+    "name": "Michael Mahoney",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/416",
+        "date": "2020-12-11",
+        "packages": [
+          "terrainr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/521",
+        "date": "2022-03-24",
+        "packages": [
+          "unifir"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/571",
+        "date": "2023-01-11",
+        "packages": [
+          "waywiser"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/636",
+        "date": "2024-03-30",
+        "packages": [
+          "rsi"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mdsumner",
+    "name": "Michael Sumner",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/174",
+        "date": "2017-12-19",
+        "packages": [
+          "tidync"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mkearney",
+    "name": "Michael W. Kearney",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/302",
+        "date": "2019-05-17",
+        "packages": [
+          "rtweet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kamapu",
+    "name": "Miguel Alvarez",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/233",
+        "date": "2018-06-28",
+        "packages": [
+          "taxlist"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "MKLau",
+    "name": "MKLau",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/327",
+        "date": "2019-07-23",
+        "packages": [
+          "Rclean"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "MohammedFCIS",
+    "name": "Mohammed Ali",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/347",
+        "date": "2019-10-24",
+        "packages": [
+          "dbparser"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "AAoritz",
+    "name": "Moritz Hennicke",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/623",
+        "date": "2024-01-26",
+        "packages": [
+          "nuts"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "njahn82",
+    "name": "Najko Jahn",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/29",
+        "date": "2016-03-11",
+        "packages": [
+          "rebi"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/115",
+        "date": "2017-05-17",
+        "packages": [
+          "roadoi"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "NatiGattinoni",
+    "name": "Natalia Gattinoni",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/599",
+        "date": "2023-07-30",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nathansam",
+    "name": "Nathan Constantine-Cooke",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/533",
+        "date": "2022-04-29",
+        "packages": [
+          "datefixR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Dr-Nathan-Fox",
+    "name": "Nathan Fox",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/325",
+        "date": "2019-07-19",
+        "packages": [
+          "photosearcher"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "natsushok",
+    "name": "Natsumi Shokida",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "econpotter",
+    "name": "Nicholas Potter",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/298",
+        "date": "2019-05-04",
+        "packages": [
+          "rnassqs"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "njtierney",
+    "name": "Nicholas Tierney",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/87",
+        "date": "2017-01-04",
+        "packages": [
+          "visdat"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/675",
+        "date": "2024-11-29",
+        "packages": [
+          "geotargets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nbenn",
+    "name": "Nicolas Bennett",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/218",
+        "date": "2018-05-18",
+        "packages": [
+          "infx"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ahasverus",
+    "name": "Nicolas Casajus",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/660",
+        "date": "2024-09-28",
+        "packages": [
+          "forcis"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nicolemwhite",
+    "name": "Nicole White",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/603",
+        "date": "2023-08-23",
+        "packages": [
+          "GLMMcosinor"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nldoc",
+    "name": "nldoc",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/262",
+        "date": "2018-10-19",
+        "packages": [
+          "nlrx"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nmpieyeskey",
+    "name": "nmpieyeskey",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/532",
+        "date": "2022-04-22",
+        "packages": [
+          "aorsf"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "n-kall",
+    "name": "Noa Kallioinen",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/704",
+        "date": "2025-05-05",
+        "packages": [
+          "priorsense"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "noamross",
+    "name": "Noam Ross",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/292",
+        "date": "2019-04-05",
+        "packages": [
+          "citesdb"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "OJWatson",
+    "name": "OJ Watson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/238",
+        "date": "2018-07-20",
+        "packages": [
+          "rdhs"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Eales96",
+    "name": "Oliver Eales",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/763",
+        "date": "2026-03-27",
+        "packages": [
+          "EpiStrainDynamics"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "oliverjayasinghe",
+    "name": "Oliver Jayasinghe",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/603",
+        "date": "2023-08-23",
+        "packages": [
+          "GLMMcosinor"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "osorensen",
+    "name": "Øystein Sørensen",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/615",
+        "date": "2023-10-20",
+        "packages": [
+          "galamm"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "pablotis",
+    "name": "Pablo Tiscornia",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/593",
+        "date": "2023-06-26",
+        "packages": [
+          "eph"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "paocorrales",
+    "name": "Pao Corrales",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/599",
+        "date": "2023-07-30",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Nenuial",
+    "name": "Pascal Burkhard",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/720",
+        "date": "2025-08-18",
+        "packages": [
+          "babelquarto"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "pat-s",
+    "name": "Patrick Schratz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/356",
+        "date": "2020-01-01",
+        "packages": [
+          "circle"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "PaulMelloy",
+    "name": "Paul Melloy",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "paul-buerkner",
+    "name": "Paul-Christian Bürkner",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/704",
+        "date": "2025-05-05",
+        "packages": [
+          "priorsense"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "datapumpernickel",
+    "name": "paulbochtler",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/613",
+        "date": "2023-10-15",
+        "packages": [
+          "comtradr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "pedro-andrade-inpe",
+    "name": "Pedro R. Andrade",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/596",
+        "date": "2023-07-02",
+        "packages": [
+          "sits"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "perrystephenson",
+    "name": "Perry",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/78",
+        "date": "2016-10-03",
+        "packages": [
+          "refimpact"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "peterdesmet",
+    "name": "Peter Desmet",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/495",
+        "date": "2022-01-03",
+        "packages": [
+          "frictionless"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "petermeissner",
+    "name": "Peter Meissner",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/25",
+        "date": "2016-01-09",
+        "packages": [
+          "robotstxt"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "philipp-baumann",
+    "name": "Philipp Baumann",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/625",
+        "date": "2024-02-06",
+        "packages": [
+          "rix"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ottlngr",
+    "name": "Philipp Ottolinger",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/124",
+        "date": "2017-06-06",
+        "packages": [
+          "bib2df"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "p-wegmueller",
+    "name": "Philipp Wegmueller",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/709",
+        "date": "2025-05-28",
+        "packages": [
+          "reviser"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "PMassicotte",
+    "name": "Philippe Massicotte",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/303",
+        "date": "2019-05-21",
+        "packages": [
+          "gitignore"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "phuongquan",
+    "name": "Phuong Quan",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/535",
+        "date": "2022-05-16",
+        "packages": [
+          "daiquiri"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/710",
+        "date": "2025-06-10",
+        "packages": [
+          "mantis"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bocinsky",
+    "name": "R. Kyle Bocinsky",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/13",
+        "date": "2015-05-06",
+        "packages": [
+          "FedData"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "RayStick",
+    "name": "Rachael Stickland",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/674",
+        "date": "2024-11-26",
+        "packages": [
+          "mapmetadata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rtaph",
+    "name": "Rafael P. H.",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/213",
+        "date": "2018-04-28",
+        "packages": [
+          "outcomerate"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rmj3197",
+    "name": "Raktim Mukhopadhyay",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/632",
+        "date": "2024-03-13",
+        "packages": [
+          "QuadratiK"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/760",
+        "date": "2026-03-17",
+        "packages": [
+          "pvEBayes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "becoleary",
+    "name": "Rebecca O'Leary",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "diazrenata",
+    "name": "Renata Diaz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/577",
+        "date": "2023-02-24",
+        "packages": [
+          "birdsize"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "RWParsons",
+    "name": "Rex Parsons",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/566",
+        "date": "2022-12-21",
+        "packages": [
+          "predictNMB"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/603",
+        "date": "2023-08-23",
+        "packages": [
+          "GLMMcosinor"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "temospena",
+    "name": "RFlx",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/420",
+        "date": "2021-01-08",
+        "packages": [
+          "slopes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "richfitz",
+    "name": "Rich FitzJohn",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/6",
+        "date": "2015-03-31",
+        "packages": [
+          "rrlite"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/114",
+        "date": "2017-05-08",
+        "packages": [
+          "cyphr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "richelbilderbeek",
+    "name": "Richèl Bilderbeek",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/209",
+        "date": "2018-04-05",
+        "packages": [
+          "babette"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/360",
+        "date": "2020-01-21",
+        "packages": [
+          "mcbette"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rnluben",
+    "name": "rnluben",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/684",
+        "date": "2025-02-10",
+        "packages": [
+          "gtexr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/705",
+        "date": "2025-05-08",
+        "packages": [
+          "trud"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "robbriers",
+    "name": "robbriers",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/284",
+        "date": "2019-02-25",
+        "packages": [
+          "cde"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "robinblythe",
+    "name": "Robin Blythe",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/566",
+        "date": "2022-12-21",
+        "packages": [
+          "predictNMB"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "RobinLovelace",
+    "name": "Robin Lovelace",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/10",
+        "date": "2015-04-08",
+        "packages": [
+          "stplanr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/266",
+        "date": "2018-11-23",
+        "packages": [
+          "stats19"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Rodotasso",
+    "name": "Rodolfo Tasso",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/765",
+        "date": "2026-04-04",
+        "packages": [
+          "ciecl"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "bozaah",
+    "name": "Rodrigo Pires",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "HaoZeke",
+    "name": "Rohit Goswami",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/606",
+        "date": "2023-09-02",
+        "packages": [
+          "fastMatMR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rolfsimoes",
+    "name": "Rolf Simoes",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/596",
+        "date": "2023-07-02",
+        "packages": [
+          "sits"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "RonaldVisser",
+    "name": "Ronald Visser",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/627",
+        "date": "2024-02-08",
+        "packages": [
+          "dendroNetwork"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rorynolan",
+    "name": "Rory Nolan",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/164",
+        "date": "2017-12-01",
+        "packages": [
+          "ijtiff"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "RussellAndrewEdson",
+    "name": "Russell Andrew Edson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785",
+        "date": "2026-07-06",
+        "packages": [
+          "nert"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ryanzomorrodi",
+    "name": "Ryan Zomorrodi",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/673",
+        "date": "2024-11-18",
+        "packages": [
+          "sasquatch"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rbagd",
+    "name": "Rytis Bagdziunas",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/556",
+        "date": "2022-10-07",
+        "packages": [
+          "dfms"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "salvafern",
+    "name": "Salvador Jesus Fernandez Bejarano",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/590",
+        "date": "2023-04-26",
+        "packages": [
+          "mregions2"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/653",
+        "date": "2024-09-03",
+        "packages": [
+          "emodnet.wfs"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "boshek",
+    "name": "Sam Albers",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/152",
+        "date": "2017-09-13",
+        "packages": [
+          "tidyhat"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "rogerssam",
+    "name": "Sam Rogers",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785",
+        "date": "2026-07-06",
+        "packages": [
+          "nert"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "santikka",
+    "name": "Santtu Tikka",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/554",
+        "date": "2022-08-18",
+        "packages": [
+          "dynamite"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "c7rishi",
+    "name": "Saptarshi Chakraborty",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/760",
+        "date": "2026-03-17",
+        "packages": [
+          "pvEBayes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "smwindecker",
+    "name": "Saras Windecker",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/763",
+        "date": "2026-03-27",
+        "packages": [
+          "EpiStrainDynamics"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "soshsquatch",
+    "name": "Sasha Goodman Chase",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/191",
+        "date": "2018-01-31",
+        "packages": [
+          "rtika"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sawyerWeld",
+    "name": "Sawyer Welden",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/532",
+        "date": "2022-04-22",
+        "packages": [
+          "aorsf"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sckott",
+    "name": "Scott Chamberlain",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/137",
+        "date": "2015-06-01",
+        "packages": [
+          "rfishbase"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/19",
+        "date": "2015-08-21",
+        "packages": [
+          "oai"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/53",
+        "date": "2016-06-16",
+        "packages": [
+          "mregions"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/58",
+        "date": "2016-07-13",
+        "packages": [
+          "getlandsat"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/82",
+        "date": "2016-10-27",
+        "packages": [
+          "ccafs"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/94",
+        "date": "2017-01-28",
+        "packages": [
+          "charlatan"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/341",
+        "date": "2019-09-07",
+        "packages": [
+          "parzer"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/663",
+        "date": "2024-10-04",
+        "packages": [
+          "rredlist"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ScottClaessens",
+    "name": "Scott Claessens",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/717",
+        "date": "2025-07-24",
+        "packages": [
+          "coevolve"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "seaaan",
+    "name": "Sean Hughes",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/60",
+        "date": "2016-07-26",
+        "packages": [
+          "plateR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "SebKrantz",
+    "name": "Sebastian Krantz",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/556",
+        "date": "2022-10-07",
+        "packages": [
+          "dfms"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sebastian-fox",
+    "name": "sebastian-fox",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/168",
+        "date": "2017-12-08",
+        "packages": [
+          "fingertipsR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "shaunpwilkinson",
+    "name": "Shaun Wilkinson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/212",
+        "date": "2018-04-24",
+        "packages": [
+          "phylogram"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/214",
+        "date": "2018-04-30",
+        "packages": [
+          "skynet"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ShixiangWang",
+    "name": "Shixiang Wang (王诗翔)",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/315",
+        "date": "2019-06-18",
+        "packages": [
+          "UCSCXenaTools"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "smnnlt",
+    "name": "Simon Nolte",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/541",
+        "date": "2022-06-09",
+        "packages": [
+          "spiro"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/686",
+        "date": "2025-02-17",
+        "packages": [
+          "c3dr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "simpar1471",
+    "name": "Simon Parker",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/626",
+        "date": "2024-02-07",
+        "packages": [
+          "gigs"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sinanshi",
+    "name": "Sinan Shi",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/102",
+        "date": "2017-02-21",
+        "packages": [
+          "cleanEHR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ChaabaneS",
+    "name": "Sonia Chaabane",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/660",
+        "date": "2024-09-28",
+        "packages": [
+          "forcis"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "steffilazerte",
+    "name": "Steffi LaZerte",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/160",
+        "date": "2017-11-24",
+        "packages": [
+          "weathercan"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "syntrix",
+    "name": "Steve Collins",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/598",
+        "date": "2023-07-28",
+        "packages": [
+          "weatherOz"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "SteveViss",
+    "name": "Steve Vissault",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/332",
+        "date": "2019-07-30",
+        "packages": [
+          "rmangal"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "stijnvanhoey",
+    "name": "Stijn Van Hoey",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/255",
+        "date": "2018-10-02",
+        "packages": [
+          "wateRinfo"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ThierryO",
+    "name": "Thierry Onkelinx",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/263",
+        "date": "2018-11-14",
+        "packages": [
+          "git2rdata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "leeper",
+    "name": "Thomas J. Leeper",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/42",
+        "date": "2016-05-07",
+        "packages": [
+          "tabulizer"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "tklebel",
+    "name": "Thomas Klebel",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/189",
+        "date": "2018-01-26",
+        "packages": [
+          "jstor"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "thomaszwagerman",
+    "name": "Thomas Zwagerman",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/676",
+        "date": "2024-11-29",
+        "packages": [
+          "butterfly"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "timtrice",
+    "name": "Tim Trice",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/118",
+        "date": "2017-06-01",
+        "packages": [
+          "rrricanes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "tonyfischetti",
+    "name": "Tony Fischetti",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/23",
+        "date": "2015-12-24",
+        "packages": [
+          "assertr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "topipa",
+    "name": "topipa",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/704",
+        "date": "2025-05-05",
+        "packages": [
+          "priorsense"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "trangdata",
+    "name": "Trang Le",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/560",
+        "date": "2022-11-08",
+        "packages": [
+          "openalexR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "tylerlittlefield",
+    "name": "Tyler Littlefield",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/309",
+        "date": "2019-05-25",
+        "packages": [
+          "exoplanets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "unai-perez",
+    "name": "Unai Pérez-Goya",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/437",
+        "date": "2021-03-21",
+        "packages": [
+          "rsat"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "BroVic",
+    "name": "Victor Ordu",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/600",
+        "date": "2023-08-13",
+        "packages": [
+          "naijR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "vbaliga",
+    "name": "Vikram Baliga",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/326",
+        "date": "2019-07-22",
+        "packages": [
+          "workloopR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/409",
+        "date": "2020-11-12",
+        "packages": [
+          "pathviewR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "vincenzocoia",
+    "name": "Vincenzo Coia",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/688",
+        "date": "2025-02-19",
+        "packages": [
+          "distionary"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wvjgsuhp",
+    "name": "Wasin Pipattungsakul",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785",
+        "date": "2026-07-06",
+        "packages": [
+          "nert"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wfrierson",
+    "name": "Will Frierson",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/522",
+        "date": "2022-03-27",
+        "packages": [
+          "wmm"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wlandau",
+    "name": "Will Landau",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/401",
+        "date": "2020-10-02",
+        "packages": [
+          "tarchetypes",
+          "targets"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/425",
+        "date": "2021-02-02",
+        "packages": [
+          "jagstargets"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/430",
+        "date": "2021-02-19",
+        "packages": [
+          "stantargets"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/486",
+        "date": "2021-11-17",
+        "packages": [
+          "gittargets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wlandau-lilly",
+    "name": "Will Landau",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/156",
+        "date": "2017-11-09",
+        "packages": [
+          "drake"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "willpearse",
+    "name": "Will Pearse",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/195",
+        "date": "2018-02-07",
+        "packages": [
+          "suppdata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "willgearty",
+    "name": "William Gearty",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/663",
+        "date": "2024-10-04",
+        "packages": [
+          "rredlist"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "wilsonfreitas",
+    "name": "Wilson Freitas",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/534",
+        "date": "2022-05-11",
+        "packages": [
+          "rb3"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "xgiraud",
+    "name": "xgiraud",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/660",
+        "date": "2024-09-28",
+        "packages": [
+          "forcis"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "yabellini",
+    "name": "Yanina Bellini Saibene",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/599",
+        "date": "2023-07-30",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/754",
+        "date": "2026-02-25",
+        "packages": [
+          "saperlipopette"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "yihanwu",
+    "name": "yihanwu",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/338",
+        "date": "2019-09-03",
+        "packages": [
+          "baRcodeR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "YihaoTancn",
+    "name": "Yihao Tan",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/760",
+        "date": "2026-03-17",
+        "packages": [
+          "pvEBayes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "arendsee",
+    "name": "Zebulun Arendsee",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/178",
+        "date": "2018-01-02",
+        "packages": [
+          "oneKP"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kyle-messier",
+    "name": "{SET}group",
+    "submissions": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/638",
+        "date": "2024-04-24",
+        "packages": [
+          "chopin"
+        ]
+      }
+    ]
+  }
+]

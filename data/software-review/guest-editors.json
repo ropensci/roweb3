@@ -5,7 +5,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/436",
-        "date": "2021-03-17"
+        "date": "2021-03-17",
+        "packages": [
+          "allodb"
+        ]
       }
     ]
   },
@@ -15,7 +18,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/341",
-        "date": "2019-09-07"
+        "date": "2019-09-07",
+        "packages": [
+          "parzer"
+        ]
       }
     ]
   },
@@ -25,7 +31,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/426",
-        "date": "2021-02-06"
+        "date": "2021-02-06",
+        "packages": [
+          "dataspice"
+        ]
       }
     ]
   },
@@ -35,7 +44,8 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/769",
-        "date": "2026-05-08"
+        "date": "2026-05-08",
+        "packages": []
       }
     ]
   },
@@ -45,7 +55,11 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/599",
-        "date": "2023-07-30"
+        "date": "2023-07-30",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
       }
     ]
   },
@@ -55,7 +69,8 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/443",
-        "date": "2021-05-10"
+        "date": "2021-05-10",
+        "packages": []
       }
     ]
   },
@@ -65,7 +80,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/437",
-        "date": "2021-03-21"
+        "date": "2021-03-21",
+        "packages": [
+          "rsat"
+        ]
       }
     ]
   },
@@ -75,7 +93,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/367",
-        "date": "2020-01-31"
+        "date": "2020-01-31",
+        "packages": [
+          "treedata.table"
+        ]
       }
     ]
   },
@@ -85,7 +106,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/344",
-        "date": "2019-09-30"
+        "date": "2019-09-30",
+        "packages": [
+          "taxadb"
+        ]
       }
     ]
   },
@@ -95,7 +119,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/667",
-        "date": "2024-11-02"
+        "date": "2024-11-02",
+        "packages": [
+          "read.abares"
+        ]
       }
     ]
   },
@@ -105,7 +132,10 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/380",
-        "date": "2020-05-27"
+        "date": "2020-05-27",
+        "packages": [
+          "medrxivr"
+        ]
       }
     ]
   },
@@ -115,7 +145,8 @@
     "submissions": [
       {
         "url": "https://github.com/ropensci/software-review/issues/805",
-        "date": "2026-09-03"
+        "date": "2026-09-03",
+        "packages": []
       }
     ]
   }

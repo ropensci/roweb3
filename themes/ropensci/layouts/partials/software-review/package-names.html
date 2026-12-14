@@ -1,0 +1,7 @@
+{{- /*
+  The package names of a submission, as shown in the reviewer, guest editor
+  and author lists of the software-review page, e.g. "agroclimatico & agromet".
+  Context: the packages slice of a review or submission in data/software-review/*.json.
+  Returns: a string, empty if the slice is.
+*/ -}}
+{{- return (delimit . " & ") -}}

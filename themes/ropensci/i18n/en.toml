@@ -497,14 +497,11 @@
 [Former-associate-editor-of-software-peer-review]
   other = 'Former associate editor of <a href="{{ .url }}">rOpenSci Software Peer Review</a>'
 
-[Our-reviewers]
-  other = 'Our reviewers'
+[Reviewers]
+  other = 'Reviewers'
 
 [review-in-year]
   other = 'review in {{ .Year }}'
-
-[review-number-in-year]
-  other = 'review {{ .Number }} in {{ .Year }}'
 
 [Show-all-reviewers]
   one = 'Show the reviewer'
@@ -513,14 +510,29 @@
 [Thanks-to-reviewers]
   other = 'Thanks a lot to all reviewers!'
 
-[Our-guest-editors]
-  other = 'Our guest editors'
+[Guest-editors]
+  other = 'Guest editors'
 
 [Thanks-to-guest-editors]
   other = 'Thanks a lot to our guest editors, who handled submissions alongside the editorial team!'
 
 [submission-number-in-year]
   other = 'submission {{ .Number }} in {{ .Year }}'
+
+[review-of-package-in-year]
+  other = 'review of {{ .Package }} in {{ .Year }}'
+
+[package-in-year]
+  other = '{{ .Package }} in {{ .Year }}'
+
+[Authors]
+  other = 'Authors'
+
+[Thanks-to-authors]
+  other = 'Thanks a lot to all authors whose package was approved after review!'
+
+[Show-all-authors]
+  other = 'Show all {{ .Count }} authors'
 
 [rOpenSci-role]
   other = 'rOpenSci {{ .role }}'
@@ -557,3 +569,6 @@
 
 [Mentor-of-champions-program]
   other = 'Mentor in the <a href="{{ .url }}">rOpenSci Champions Program</a>'
+
+[Software-review-data-note]
+  other = "Is your name missing when it shouldn't? Any discrepancy? Please <a href=\"{{ .url }}\">tell us</a>, as we're consolidating the data."

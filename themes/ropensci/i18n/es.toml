@@ -497,14 +497,11 @@
 [Former-associate-editor-of-software-peer-review]
   other = 'Ex integrante del equipo editorial de la <a href="{{ .url }}">Revisión de software por pares de rOpenSci</a>'
 
-[Our-reviewers]
-  other = 'Nuestro equipo de revisión'
+[Reviewers]
+  other = 'Equipo de revisión'
 
 [review-in-year]
   other = 'revisión en {{ .Year }}'
-
-[review-number-in-year]
-  other = 'revisión {{ .Number }} en {{ .Year }}'
 
 [Show-all-reviewers]
   one = 'Mostrar la persona revisora'
@@ -513,14 +510,29 @@
 [Thanks-to-reviewers]
   other = '¡Muchas gracias a todas las personas revisoras!'
 
-[Our-guest-editors]
-  other = 'Nuestro equipo de edición invitado'
+[Guest-editors]
+  other = 'Equipo de edición invitado'
 
 [Thanks-to-guest-editors]
   other = '¡Muchas gracias a las personas que han sido editoras invitadas y han gestionado envíos junto al equipo editorial!'
 
 [submission-number-in-year]
   other = 'envío {{ .Number }} en {{ .Year }}'
+
+[review-of-package-in-year]
+  other = 'revisión de {{ .Package }} en {{ .Year }}'
+
+[package-in-year]
+  other = '{{ .Package }} en {{ .Year }}'
+
+[Authors]
+  other = 'Personas autoras'
+
+[Thanks-to-authors]
+  other = '¡Muchas gracias a todas las personas autoras cuyo paquete fue aprobado tras la revisión!'
+
+[Show-all-authors]
+  other = 'Mostrar las {{ .Count }} personas autoras'
 
 [rOpenSci-role]
   other = '{{ .role }} de rOpenSci'
@@ -557,3 +569,6 @@
 
 [Mentor-of-champions-program]
   other = 'Mentor(a) en el <a href="{{ .url }}">Programa Campeon(e|a)s de rOpenSci</a>'
+
+[Software-review-data-note]
+  other = "¿Falta tu nombre y no debería? ¿Alguna discrepancia? Por favor, <a href=\"{{ .url }}\">avísanos</a>: estamos consolidando los datos."

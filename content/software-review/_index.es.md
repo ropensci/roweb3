@@ -10,9 +10,9 @@ fiabilidad y mantenimiento de los paquetes científicos de R a través de una **
 Utilizamos el proceso de revisión por pares para curar un [conjunto de paquetes de alta calidad](/packages/)
 y una comunidad de personas que desarrollan y usan software científico para apoyar el desarrollo y mantenimiento a largo plazo de dicho software.
 La revisión por pares del software de rOpenSci se basa en el trabajo voluntario de *[editores y editoras](#editors)*,
-que gestionan el flujo de entrada y garantizan el progreso de los envíos; *autores* y *autoras* que crean,
+que gestionan el flujo de entrada y garantizan el progreso de los envíos; [*autores* y *autoras*](#authors) que crean,
 envían y mejoran sus paquetes;
-y personas que *[revisan](https://devguide.ropensci.org/es/softwarereview_intro.es.html#editors-and-reviewers)*,
+y personas que *[revisan](#reviewers)*,
 que examinan el código fuente y la documentación del software.
 
 La revisión por pares de rOpenSci se centra en las aplicaciones científicas,

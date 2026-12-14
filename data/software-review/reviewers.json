@@ -5,7 +5,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/600#issuecomment-1742267778",
-        "date": "2023-10-02"
+        "date": "2023-10-02",
+        "packages": [
+          "naijR"
+        ]
       }
     ]
   },
@@ -15,7 +18,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/214#issuecomment-392574585",
-        "date": "2018-05-28"
+        "date": "2018-05-28",
+        "packages": [
+          "skynet"
+        ]
       }
     ]
   },
@@ -25,7 +31,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/426#issuecomment-797765961",
-        "date": "2021-03-12"
+        "date": "2021-03-12",
+        "packages": [
+          "dataspice"
+        ]
       }
     ]
   },
@@ -35,15 +44,44 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/124#issuecomment-308617830",
-        "date": "2017-06-15"
+        "date": "2017-06-15",
+        "packages": [
+          "bib2df"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/266#issuecomment-450324567",
-        "date": "2018-12-28"
+        "date": "2018-12-28",
+        "packages": [
+          "stats19"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/298#issuecomment-511095693",
-        "date": "2019-07-13"
+        "date": "2019-07-13",
+        "packages": [
+          "rnassqs"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/386#issuecomment-664806326",
+        "date": "2020-07-28",
+        "packages": [
+          "readODS"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "aloy",
+    "name": "adam loy",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/703#issuecomment-3189405236",
+        "date": "2025-08-14",
+        "packages": [
+          "partialling.out"
+        ]
       }
     ]
   },
@@ -53,7 +91,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/418#issuecomment-933641167",
-        "date": "2021-10-04"
+        "date": "2021-10-04",
+        "packages": [
+          "epair"
+        ]
       }
     ]
   },
@@ -63,7 +104,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/660#issuecomment-2759474577",
-        "date": "2025-03-27"
+        "date": "2025-03-27",
+        "packages": [
+          "forcis"
+        ]
       }
     ]
   },
@@ -73,7 +117,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/533#issuecomment-1177076018",
-        "date": "2022-07-07"
+        "date": "2022-07-07",
+        "packages": [
+          "datefixR"
+        ]
       }
     ]
   },
@@ -83,15 +130,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/568#issuecomment-1572923447",
-        "date": "2023-06-01"
+        "date": "2023-06-01",
+        "packages": [
+          "ohun"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/638#issuecomment-2181114794",
-        "date": "2024-06-20"
+        "date": "2024-06-20",
+        "packages": [
+          "chopin"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/653#issuecomment-2414871259",
-        "date": "2024-10-15"
+        "date": "2024-10-15",
+        "packages": [
+          "emodnet.wfs"
+        ]
       }
     ]
   },
@@ -101,7 +157,36 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/769#issuecomment-5634884791",
-        "date": "2026-09-11"
+        "date": "2026-09-11",
+        "packages": [
+          "lowess-project"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "AlexGibberd",
+    "name": "Alex Gibberd",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/709#issuecomment-3150402185",
+        "date": "2025-08-04",
+        "packages": [
+          "reviser"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "alexgleith",
+    "name": "Alex Leith",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/596#issuecomment-2752429783",
+        "date": "2025-03-25",
+        "packages": [
+          "sits"
+        ]
       }
     ]
   },
@@ -111,7 +196,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/550#issuecomment-1218524923",
-        "date": "2022-08-17"
+        "date": "2022-08-17",
+        "packages": [
+          "melt"
+        ]
       }
     ]
   },
@@ -121,7 +209,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/523#issuecomment-1140410709",
-        "date": "2022-05-29"
+        "date": "2022-05-29",
+        "packages": [
+          "yFR"
+        ]
       }
     ]
   },
@@ -131,7 +222,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/705#issuecomment-2982184454",
-        "date": "2025-06-18"
+        "date": "2025-06-18",
+        "packages": [
+          "trud"
+        ]
       }
     ]
   },
@@ -141,7 +235,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/141#issuecomment-327687769",
-        "date": "2017-09-07"
+        "date": "2017-09-07",
+        "packages": [
+          "comtradr"
+        ]
       }
     ]
   },
@@ -151,7 +248,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/61#issuecomment-239934260",
-        "date": "2016-08-15"
+        "date": "2016-08-15",
+        "packages": [
+          "dbhydroR"
+        ]
       }
     ]
   },
@@ -161,7 +261,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/155#issuecomment-351177785",
-        "date": "2017-12-12"
+        "date": "2017-12-12",
+        "packages": [
+          "nasapower"
+        ]
       }
     ]
   },
@@ -171,7 +274,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/787#issuecomment-5360408658",
-        "date": "2026-08-20"
+        "date": "2026-08-20",
+        "packages": [
+          "ibger"
+        ]
       }
     ]
   },
@@ -181,7 +287,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/485#issuecomment-1049290009",
-        "date": "2022-02-23"
+        "date": "2022-02-23",
+        "packages": [
+          "ReLTER"
+        ]
       }
     ]
   },
@@ -191,11 +300,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/217#issuecomment-399801749",
-        "date": "2018-06-25"
+        "date": "2018-06-25",
+        "packages": [
+          "oec"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/303#issuecomment-495354858",
-        "date": "2019-05-23"
+        "date": "2019-05-23",
+        "packages": [
+          "gitignore"
+        ]
       }
     ]
   },
@@ -205,7 +320,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/119#issuecomment-315850800",
-        "date": "2017-07-17"
+        "date": "2017-07-17",
+        "packages": [
+          "RefManageR"
+        ]
       }
     ]
   },
@@ -215,7 +333,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/718#issuecomment-3928093410",
-        "date": "2026-02-19"
+        "date": "2026-02-19",
+        "packages": [
+          "rcrisp"
+        ]
       }
     ]
   },
@@ -225,11 +346,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/58#issuecomment-234357254",
-        "date": "2016-07-21"
+        "date": "2016-07-21",
+        "packages": [
+          "getlandsat"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/107#issuecomment-295913565",
-        "date": "2017-04-20"
+        "date": "2017-04-20",
+        "packages": [
+          "iheatmapr"
+        ]
       }
     ]
   },
@@ -239,7 +366,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/302#issuecomment-498927826",
-        "date": "2019-06-05"
+        "date": "2019-06-05",
+        "packages": [
+          "rtweet"
+        ]
       }
     ]
   },
@@ -249,11 +379,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/24#issuecomment-177408867",
-        "date": "2016-01-31"
+        "date": "2016-01-31",
+        "packages": [
+          "ropenaq"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/102#issuecomment-300349152",
-        "date": "2017-05-10"
+        "date": "2017-05-10",
+        "packages": [
+          "cleanEHR"
+        ]
       }
     ]
   },
@@ -263,11 +399,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/24#issuecomment-176629959",
-        "date": "2016-01-29"
+        "date": "2016-01-29",
+        "packages": [
+          "ropenaq"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/420#issuecomment-858231647",
-        "date": "2021-06-10"
+        "date": "2021-06-10",
+        "packages": [
+          "slopes"
+        ]
       }
     ]
   },
@@ -277,15 +419,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/130#issuecomment-320318889",
-        "date": "2017-08-04"
+        "date": "2017-08-04",
+        "packages": [
+          "codemetar"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/169#issuecomment-361778092",
-        "date": "2018-01-31"
+        "date": "2018-01-31",
+        "packages": [
+          "rdflib"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/502#issuecomment-1149620624",
-        "date": "2022-06-08"
+        "date": "2022-06-08",
+        "packages": [
+          "octolog"
+        ]
       }
     ]
   },
@@ -295,7 +446,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/332#issuecomment-524682312",
-        "date": "2019-08-26"
+        "date": "2019-08-26",
+        "packages": [
+          "rmangal"
+        ]
       }
     ]
   },
@@ -305,7 +459,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/409#issuecomment-742580744",
-        "date": "2020-12-10"
+        "date": "2020-12-10",
+        "packages": [
+          "pathviewR"
+        ]
       }
     ]
   },
@@ -315,11 +472,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/675#issuecomment-2569898099",
-        "date": "2025-01-03"
+        "date": "2025-01-03",
+        "packages": [
+          "geotargets"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/706#issuecomment-3109964972",
-        "date": "2025-07-23"
+        "date": "2025-07-23",
+        "packages": [
+          "rixpress"
+        ]
       }
     ]
   },
@@ -329,7 +492,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/618#issuecomment-1872633358",
-        "date": "2023-12-31"
+        "date": "2023-12-31",
+        "packages": [
+          "fellingdateR"
+        ]
       }
     ]
   },
@@ -339,7 +505,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/522#issuecomment-1293953528",
-        "date": "2022-10-27"
+        "date": "2022-10-27",
+        "packages": [
+          "wmm"
+        ]
       }
     ]
   },
@@ -349,7 +518,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/136#issuecomment-324459783",
-        "date": "2017-08-23"
+        "date": "2017-08-23",
+        "packages": [
+          "auk"
+        ]
       }
     ]
   },
@@ -359,7 +531,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/686#issuecomment-2758764843",
-        "date": "2025-03-27"
+        "date": "2025-03-27",
+        "packages": [
+          "c3dr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "schloerke",
+    "name": "Barret Schloerke",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/157#issuecomment-459592803",
+        "date": "2019-02-01",
+        "packages": [
+          "Rpolyhedra"
+        ]
       }
     ]
   },
@@ -369,7 +557,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/116#issuecomment-309265604",
-        "date": "2017-06-18"
+        "date": "2017-06-18",
+        "packages": [
+          "bikedata"
+        ]
       }
     ]
   },
@@ -379,11 +570,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/474#issuecomment-981622813",
-        "date": "2021-11-29"
+        "date": "2021-11-29",
+        "packages": [
+          "qualR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/495#issuecomment-1025860861",
-        "date": "2022-01-31"
+        "date": "2022-01-31",
+        "packages": [
+          "frictionless"
+        ]
       }
     ]
   },
@@ -393,11 +590,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/99#issuecomment-286058530",
-        "date": "2017-03-13"
+        "date": "2017-03-13",
+        "packages": [
+          "cmipr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/254#issuecomment-464016203",
-        "date": "2019-02-15"
+        "date": "2019-02-15",
+        "packages": [
+          "popler"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/373#issuecomment-656042682",
+        "date": "2020-07-09",
+        "packages": [
+          "SymbiotaR2"
+        ]
       }
     ]
   },
@@ -407,21 +617,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/156#issuecomment-350419112",
-        "date": "2017-12-09"
+        "date": "2017-12-09",
+        "packages": [
+          "drake"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/333#issuecomment-528520289",
-        "date": "2019-09-05"
-      }
-    ]
-  },
-  {
-    "github": "BenJWard",
-    "name": "Ben Ward",
-    "reviews": [
-      {
-        "url": "https://github.com/ropensci/onboarding/issues/212#issuecomment-392789129",
-        "date": "2018-05-29"
+        "date": "2019-09-05",
+        "packages": [
+          "c14bazAAR"
+        ]
       }
     ]
   },
@@ -431,7 +637,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/256#issuecomment-451916836",
-        "date": "2019-01-07"
+        "date": "2019-01-07",
+        "packages": [
+          "refnet"
+        ]
       }
     ]
   },
@@ -441,15 +650,37 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/43#issuecomment-225089007",
-        "date": "2016-06-10"
+        "date": "2016-06-10",
+        "packages": [
+          "geoparser"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/114#issuecomment-317411152",
-        "date": "2017-07-24"
+        "date": "2017-07-24",
+        "packages": [
+          "cyphr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/282#issuecomment-475893743",
-        "date": "2019-03-23"
+        "date": "2019-03-23",
+        "packages": [
+          "outsider"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mbcann01",
+    "name": "Brad Cannell",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/535#issuecomment-1208260357",
+        "date": "2022-08-08",
+        "packages": [
+          "daiquiri"
+        ]
       }
     ]
   },
@@ -459,11 +690,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/280#issuecomment-462957348",
-        "date": "2019-02-12"
+        "date": "2019-02-12",
+        "packages": [
+          "tacmagic"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/287#issuecomment-487422544",
-        "date": "2019-04-28"
+        "date": "2019-04-28",
+        "packages": [
+          "MtreeRing"
+        ]
       }
     ]
   },
@@ -473,7 +710,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/560#issuecomment-1409244254",
-        "date": "2023-01-30"
+        "date": "2023-01-30",
+        "packages": [
+          "openalexR"
+        ]
       }
     ]
   },
@@ -483,7 +723,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/688#issuecomment-3161080785",
-        "date": "2025-08-06"
+        "date": "2025-08-06",
+        "packages": [
+          "distionary"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "brodieG",
+    "name": "Brodie Gaslam",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/263#issuecomment-482317349",
+        "date": "2019-04-11",
+        "packages": [
+          "git2rdata"
+        ]
       }
     ]
   },
@@ -493,15 +749,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/39#issuecomment-219771105",
-        "date": "2016-05-17"
+        "date": "2016-05-17",
+        "packages": [
+          "riem"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/94#issuecomment-284578088",
-        "date": "2017-03-07"
+        "date": "2017-03-07",
+        "packages": [
+          "charlatan"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/121#issuecomment-315410182",
-        "date": "2017-07-14"
+        "date": "2017-07-14",
+        "packages": [
+          "bomrang"
+        ]
       }
     ]
   },
@@ -511,7 +776,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/285#issuecomment-478217157",
-        "date": "2019-03-30"
+        "date": "2019-03-30",
+        "packages": [
+          "rromeo"
+        ]
       }
     ]
   },
@@ -521,7 +789,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/169#issuecomment-359703694",
-        "date": "2018-01-23"
+        "date": "2018-01-23",
+        "packages": [
+          "rdflib"
+        ]
       }
     ]
   },
@@ -531,7 +802,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/222#issuecomment-401948358",
-        "date": "2018-07-02"
+        "date": "2018-07-02",
+        "packages": [
+          "epubr"
+        ]
       }
     ]
   },
@@ -541,11 +815,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/119#issuecomment-311459131",
-        "date": "2017-06-27"
+        "date": "2017-06-27",
+        "packages": [
+          "RefManageR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/279#issuecomment-466459153",
-        "date": "2019-02-22"
+        "date": "2019-02-22",
+        "packages": [
+          "osfr"
+        ]
       }
     ]
   },
@@ -555,19 +835,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/107#issuecomment-292250684",
-        "date": "2017-04-06"
+        "date": "2017-04-06",
+        "packages": [
+          "iheatmapr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/168#issuecomment-355112839",
-        "date": "2018-01-03"
+        "date": "2018-01-03",
+        "packages": [
+          "fingertipsR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/213#issuecomment-392132784",
-        "date": "2018-05-25"
+        "date": "2018-05-25",
+        "packages": [
+          "outcomerate"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/315#issuecomment-514478115",
-        "date": "2019-07-24"
+        "date": "2019-07-24",
+        "packages": [
+          "UCSCXenaTools"
+        ]
       }
     ]
   },
@@ -577,7 +869,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/633#issuecomment-2160182185",
-        "date": "2024-06-11"
+        "date": "2024-06-11",
+        "packages": [
+          "osmapiR"
+        ]
       }
     ]
   },
@@ -587,7 +882,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/799#issuecomment-6216293441",
-        "date": "2026-10-16"
+        "date": "2026-10-16",
+        "packages": [
+          "camtrapReport"
+        ]
       }
     ]
   },
@@ -597,7 +895,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/464#issuecomment-986979096",
-        "date": "2021-12-06"
+        "date": "2021-12-06",
+        "packages": [
+          "tsbox"
+        ]
       }
     ]
   },
@@ -607,7 +908,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/160#issuecomment-352741678",
-        "date": "2017-12-19"
+        "date": "2017-12-19",
+        "packages": [
+          "weathercan"
+        ]
       }
     ]
   },
@@ -617,7 +921,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/307#issuecomment-525949462",
-        "date": "2019-08-28"
+        "date": "2019-08-28",
+        "packages": [
+          "chlorpromazineR"
+        ]
       }
     ]
   },
@@ -627,7 +934,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/261#issuecomment-441886170",
-        "date": "2018-11-27"
+        "date": "2018-11-27",
+        "packages": [
+          "DataSpaceR"
+        ]
       }
     ]
   },
@@ -636,8 +946,18 @@
     "name": "Chitra M Saraswati",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/626#issuecomment-2376502260",
+        "date": "2024-09-26",
+        "packages": [
+          "gigs"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/642#issuecomment-2376055557",
-        "date": "2024-09-26"
+        "date": "2024-09-26",
+        "packages": [
+          "eDNAjoint"
+        ]
       }
     ]
   },
@@ -647,7 +967,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/532#issuecomment-1187723800",
-        "date": "2022-07-18"
+        "date": "2022-07-18",
+        "packages": [
+          "aorsf"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "ctesta01",
+    "name": "Christian Testa",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/703#issuecomment-3043221461",
+        "date": "2025-07-07",
+        "packages": [
+          "partialling.out"
+        ]
       }
     ]
   },
@@ -657,7 +993,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/732#issuecomment-4248613377",
-        "date": "2026-04-15"
+        "date": "2026-04-15",
+        "packages": [
+          "ActiGlobe"
+        ]
       }
     ]
   },
@@ -667,7 +1006,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/315#issuecomment-513993385",
-        "date": "2019-07-22"
+        "date": "2019-07-22",
+        "packages": [
+          "UCSCXenaTools"
+        ]
       }
     ]
   },
@@ -677,7 +1019,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/190#issuecomment-364675289",
-        "date": "2018-02-10"
+        "date": "2018-02-10",
+        "packages": [
+          "nomisr"
+        ]
       }
     ]
   },
@@ -687,7 +1032,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/688#issuecomment-3074403079",
-        "date": "2025-07-15"
+        "date": "2025-07-15",
+        "packages": [
+          "distionary"
+        ]
       }
     ]
   },
@@ -697,7 +1045,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/559#issuecomment-1445204953",
-        "date": "2023-02-25"
+        "date": "2023-02-25",
+        "packages": [
+          "concstats"
+        ]
       }
     ]
   },
@@ -707,7 +1058,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/551#issuecomment-1340101540",
-        "date": "2022-12-06"
+        "date": "2022-12-06",
+        "packages": [
+          "stochLAB"
+        ]
       }
     ]
   },
@@ -717,15 +1071,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/99#issuecomment-285906930",
-        "date": "2017-03-11"
+        "date": "2017-03-11",
+        "packages": [
+          "cmipr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/176#issuecomment-359291802",
-        "date": "2018-01-21"
+        "date": "2018-01-21",
+        "packages": [
+          "PostcodesioR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/357#issuecomment-578040609",
-        "date": "2020-01-24"
+        "date": "2020-01-24",
+        "packages": [
+          "chirps"
+        ]
       }
     ]
   },
@@ -735,7 +1098,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/327#issuecomment-534956035",
-        "date": "2019-09-25"
+        "date": "2019-09-25",
+        "packages": [
+          "Rclean"
+        ]
       }
     ]
   },
@@ -745,7 +1111,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/760#issuecomment-4199939523",
-        "date": "2026-04-07"
+        "date": "2026-04-07",
+        "packages": [
+          "pvEBayes"
+        ]
       }
     ]
   },
@@ -755,7 +1124,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/574#issuecomment-1521174676",
-        "date": "2023-04-25"
+        "date": "2023-04-25",
+        "packages": [
+          "dwctaxon"
+        ]
       }
     ]
   },
@@ -765,11 +1137,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/80#issuecomment-260506062",
-        "date": "2016-11-15"
+        "date": "2016-11-15",
+        "packages": [
+          "EML"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/254#issuecomment-463422553",
-        "date": "2019-02-13"
+        "date": "2019-02-13",
+        "packages": [
+          "popler"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "damianooldoni",
+    "name": "Damiano Oldoni",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/407#issuecomment-820665780",
+        "date": "2021-04-15",
+        "packages": [
+          "occCite"
+        ]
       }
     ]
   },
@@ -779,7 +1170,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/420#issuecomment-857662657",
-        "date": "2021-06-09"
+        "date": "2021-06-09",
+        "packages": [
+          "slopes"
+        ]
       }
     ]
   },
@@ -789,7 +1183,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/808#issuecomment-7049614965",
-        "date": "2026-11-20"
+        "date": "2026-11-20",
+        "packages": [
+          "corila"
+        ]
       }
     ]
   },
@@ -799,7 +1196,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/282#issuecomment-471329722",
-        "date": "2019-03-10"
+        "date": "2019-03-10",
+        "packages": [
+          "outsider"
+        ]
       }
     ]
   },
@@ -809,7 +1209,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/239#issuecomment-422838817",
-        "date": "2018-09-19"
+        "date": "2018-09-19",
+        "packages": [
+          "treestartr"
+        ]
       }
     ]
   },
@@ -819,11 +1222,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/42#issuecomment-221240129",
-        "date": "2016-05-24"
+        "date": "2016-05-24",
+        "packages": [
+          "tabulizer"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/191#issuecomment-367166658",
-        "date": "2018-02-21"
+        "date": "2018-02-21",
+        "packages": [
+          "rtika"
+        ]
       }
     ]
   },
@@ -833,7 +1242,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/486#issuecomment-1008248927",
-        "date": "2022-01-09"
+        "date": "2022-01-09",
+        "packages": [
+          "gittargets"
+        ]
       }
     ]
   },
@@ -843,11 +1255,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/266#issuecomment-445504007",
-        "date": "2018-12-09"
+        "date": "2018-12-09",
+        "packages": [
+          "stats19"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/342#issuecomment-543983703",
-        "date": "2019-10-18"
+        "date": "2019-10-18",
+        "packages": [
+          "eia"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "dgrtwo",
+    "name": "David Robinson",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/381#issuecomment-656863368",
+        "date": "2020-07-10",
+        "packages": [
+          "coder"
+        ]
       }
     ]
   },
@@ -857,7 +1288,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/671#issuecomment-2654565738",
-        "date": "2025-02-12"
+        "date": "2025-02-12",
+        "packages": [
+          "pkgmatch"
+        ]
       }
     ]
   },
@@ -867,7 +1301,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/792#issuecomment-5515654926",
-        "date": "2026-09-02"
+        "date": "2026-09-02",
+        "packages": [
+          "brapiR2"
+        ]
       }
     ]
   },
@@ -877,7 +1314,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/625#issuecomment-1979894880",
-        "date": "2024-03-06"
+        "date": "2024-03-06",
+        "packages": [
+          "rix"
+        ]
       }
     ]
   },
@@ -887,11 +1327,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/47#issuecomment-226968257",
-        "date": "2016-06-18"
+        "date": "2016-06-18",
+        "packages": [
+          "genbankr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/209#issuecomment-399874987",
-        "date": "2018-06-25"
+        "date": "2018-06-25",
+        "packages": [
+          "babette"
+        ]
       }
     ]
   },
@@ -901,11 +1347,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/40#issuecomment-216736487",
-        "date": "2016-05-04"
+        "date": "2016-05-04",
+        "packages": [
+          "convertr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/60#issuecomment-238119958",
-        "date": "2016-08-08"
+        "date": "2016-08-08",
+        "packages": [
+          "plateR"
+        ]
       }
     ]
   },
@@ -915,7 +1367,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/609#issuecomment-1879632688",
-        "date": "2024-01-06"
+        "date": "2024-01-06",
+        "packages": [
+          "baRulho"
+        ]
       }
     ]
   },
@@ -925,11 +1380,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/593#issuecomment-1712427212",
-        "date": "2023-09-09"
+        "date": "2023-09-09",
+        "packages": [
+          "eph"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/675#issuecomment-2614809731",
-        "date": "2025-01-27"
+        "date": "2025-01-27",
+        "packages": [
+          "geotargets"
+        ]
       }
     ]
   },
@@ -939,7 +1400,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/574#issuecomment-1512072208",
-        "date": "2023-04-17"
+        "date": "2023-04-17",
+        "packages": [
+          "dwctaxon"
+        ]
       }
     ]
   },
@@ -949,7 +1413,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/787#issuecomment-5744626528",
-        "date": "2026-09-19"
+        "date": "2026-09-19",
+        "packages": [
+          "ibger"
+        ]
       }
     ]
   },
@@ -959,7 +1426,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/79#issuecomment-257843151",
-        "date": "2016-11-02"
+        "date": "2016-11-02",
+        "packages": [
+          "GSODR"
+        ]
       }
     ]
   },
@@ -968,8 +1438,18 @@
     "name": "DL Miller",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/425#issuecomment-833703928",
+        "date": "2021-05-06",
+        "packages": [
+          "jagstargets"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/615#issuecomment-3045619752",
-        "date": "2025-07-07"
+        "date": "2025-07-07",
+        "packages": [
+          "galamm"
+        ]
       }
     ]
   },
@@ -979,7 +1459,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/257#issuecomment-437140047",
-        "date": "2018-11-08"
+        "date": "2018-11-08",
+        "packages": [
+          "nbaR"
+        ]
       }
     ]
   },
@@ -989,7 +1472,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/207#issuecomment-387109678",
-        "date": "2018-05-07"
+        "date": "2018-05-07",
+        "packages": [
+          "rppo"
+        ]
       }
     ]
   },
@@ -999,7 +1485,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/168#issuecomment-354463784",
-        "date": "2017-12-29"
+        "date": "2017-12-29",
+        "packages": [
+          "fingertipsR"
+        ]
       }
     ]
   },
@@ -1009,7 +1498,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/238#issuecomment-430227061",
-        "date": "2018-10-16"
+        "date": "2018-10-16",
+        "packages": [
+          "rdhs"
+        ]
       }
     ]
   },
@@ -1019,7 +1511,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/704#issuecomment-4048793583",
-        "date": "2026-03-12"
+        "date": "2026-03-12",
+        "packages": [
+          "priorsense"
+        ]
       }
     ]
   },
@@ -1029,7 +1524,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/271#issuecomment-456149486",
-        "date": "2019-01-21"
+        "date": "2019-01-21",
+        "packages": [
+          "virtuoso"
+        ]
       }
     ]
   },
@@ -1039,7 +1537,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/136#issuecomment-324541958",
-        "date": "2017-08-24"
+        "date": "2017-08-24",
+        "packages": [
+          "auk"
+        ]
       }
     ]
   },
@@ -1049,11 +1550,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/103#issuecomment-292992221",
-        "date": "2017-04-10"
+        "date": "2017-04-10",
+        "packages": [
+          "osmdata"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/596#issuecomment-3019211625",
-        "date": "2025-06-30"
+        "date": "2025-06-30",
+        "packages": [
+          "sits"
+        ]
       }
     ]
   },
@@ -1063,7 +1570,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/116#issuecomment-315899239",
-        "date": "2017-07-17"
+        "date": "2017-07-17",
+        "packages": [
+          "bikedata"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "eeholmes",
+    "name": "Eli Holmes",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/556#issuecomment-1426360342",
+        "date": "2023-02-10",
+        "packages": [
+          "dfms"
+        ]
       }
     ]
   },
@@ -1073,11 +1596,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/189#issuecomment-387058685",
-        "date": "2018-05-07"
+        "date": "2018-05-07",
+        "packages": [
+          "jstor"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/435#issuecomment-858479842",
-        "date": "2021-06-10"
+        "date": "2021-06-10",
+        "packages": [
+          "gendercoder"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "techisdead",
+    "name": "Elizabeth",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/428#issuecomment-798845783",
+        "date": "2021-03-14",
+        "packages": [
+          "dataaimsr"
+        ]
       }
     ]
   },
@@ -1087,11 +1629,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/720#issuecomment-3394643022",
-        "date": "2025-10-12"
+        "date": "2025-10-12",
+        "packages": [
+          "babelquarto"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/775#issuecomment-5309616772",
-        "date": "2026-08-16"
+        "date": "2026-08-16",
+        "packages": [
+          "grumpy"
+        ]
       }
     ]
   },
@@ -1101,7 +1649,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/658#issuecomment-2530238917",
-        "date": "2024-12-10"
+        "date": "2024-12-10",
+        "packages": [
+          "mbquartR"
+        ]
       }
     ]
   },
@@ -1111,11 +1662,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/566#issuecomment-1447725606",
-        "date": "2023-02-28"
+        "date": "2023-02-28",
+        "packages": [
+          "predictNMB"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/632#issuecomment-2620815324",
-        "date": "2025-01-29"
+        "date": "2025-01-29",
+        "packages": [
+          "QuadratiK"
+        ]
       }
     ]
   },
@@ -1125,11 +1682,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/381#issuecomment-652977223",
-        "date": "2020-07-02"
+        "date": "2020-07-02",
+        "packages": [
+          "coder"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/505#issuecomment-1090531882",
-        "date": "2022-04-06"
+        "date": "2022-04-06",
+        "packages": [
+          "npi"
+        ]
       }
     ]
   },
@@ -1139,7 +1702,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/274#issuecomment-453857640",
-        "date": "2019-01-13"
+        "date": "2019-01-13",
+        "packages": [
+          "tradestatistics"
+        ]
       }
     ]
   },
@@ -1149,7 +1715,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/118#issuecomment-314262768",
-        "date": "2017-07-10"
+        "date": "2017-07-10",
+        "packages": [
+          "rrricanes"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "emmamendelsohn",
+    "name": "Emma Mendelsohn",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/347#issuecomment-563712798",
+        "date": "2019-12-10",
+        "packages": [
+          "dbparser"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/386#issuecomment-672460269",
+        "date": "2020-08-12",
+        "packages": [
+          "readODS"
+        ]
       }
     ]
   },
@@ -1159,7 +1748,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/333#issuecomment-529524461",
-        "date": "2019-09-09"
+        "date": "2019-09-09",
+        "packages": [
+          "c14bazAAR"
+        ]
       }
     ]
   },
@@ -1169,7 +1761,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/326#issuecomment-539725072",
-        "date": "2019-10-08"
+        "date": "2019-10-08",
+        "packages": [
+          "workloopR"
+        ]
       }
     ]
   },
@@ -1179,11 +1774,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/638#issuecomment-2187531795",
-        "date": "2024-06-24"
+        "date": "2024-06-24",
+        "packages": [
+          "chopin"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/729#issuecomment-3725574928",
-        "date": "2026-01-08"
+        "date": "2026-01-08",
+        "packages": [
+          "suwo"
+        ]
       }
     ]
   },
@@ -1193,7 +1794,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/73#issuecomment-251563218",
-        "date": "2016-10-05"
+        "date": "2016-10-05",
+        "packages": [
+          "hddtools"
+        ]
       }
     ]
   },
@@ -1202,12 +1806,25 @@
     "name": "Ernest Guevarra",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/425#issuecomment-879813386",
+        "date": "2021-07-14",
+        "packages": [
+          "jagstargets"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/613#issuecomment-1796296108",
-        "date": "2023-11-06"
+        "date": "2023-11-06",
+        "packages": [
+          "comtradr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/684#issuecomment-2692790201",
-        "date": "2025-03-02"
+        "date": "2025-03-02",
+        "packages": [
+          "gtexr"
+        ]
       }
     ]
   },
@@ -1217,11 +1834,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/246#issuecomment-426872922",
-        "date": "2018-10-04"
+        "date": "2018-10-04",
+        "packages": [
+          "MODISTools"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/366#issuecomment-615002697",
-        "date": "2020-04-17"
+        "date": "2020-04-17",
+        "packages": [
+          "dittodb"
+        ]
       }
     ]
   },
@@ -1231,7 +1854,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/728#issuecomment-3738549865",
-        "date": "2026-01-12"
+        "date": "2026-01-12",
+        "packages": [
+          "Athlytics"
+        ]
       }
     ]
   },
@@ -1241,7 +1867,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/232#issuecomment-409633975",
-        "date": "2018-08-01"
+        "date": "2018-08-01",
+        "packages": [
+          "restez"
+        ]
       }
     ]
   },
@@ -1251,7 +1880,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/636#issuecomment-2218720373",
-        "date": "2024-07-09"
+        "date": "2024-07-09",
+        "packages": [
+          "rsi"
+        ]
       }
     ]
   },
@@ -1261,7 +1893,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/237#issuecomment-408395706",
-        "date": "2018-07-27"
+        "date": "2018-07-27",
+        "packages": [
+          "spatsoc"
+        ]
       }
     ]
   },
@@ -1271,7 +1906,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/799#issuecomment-5711698250",
-        "date": "2026-09-17"
+        "date": "2026-09-17",
+        "packages": [
+          "camtrapReport"
+        ]
       }
     ]
   },
@@ -1281,11 +1919,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/210#issuecomment-403126137",
-        "date": "2018-07-06"
+        "date": "2018-07-06",
+        "packages": [
+          "CoordinateCleaner"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/492#issuecomment-1012556350",
-        "date": "2022-01-13"
+        "date": "2022-01-13",
+        "packages": [
+          "gbifdb"
+        ]
       }
     ]
   },
@@ -1295,7 +1939,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/302#issuecomment-496923031",
-        "date": "2019-05-29"
+        "date": "2019-05-29",
+        "packages": [
+          "rtweet"
+        ]
       }
     ]
   },
@@ -1305,19 +1952,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/71#issuecomment-247891832",
-        "date": "2016-09-18"
+        "date": "2016-09-18",
+        "packages": [
+          "rdpla"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/145#issuecomment-330586717",
-        "date": "2017-09-19"
+        "date": "2017-09-19",
+        "packages": [
+          "rperseus"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/179#issuecomment-366800716",
-        "date": "2018-02-19"
+        "date": "2018-02-19",
+        "packages": [
+          "treeio"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/484#issuecomment-1000279991",
-        "date": "2021-12-23"
+        "date": "2021-12-23",
+        "packages": [
+          "rfema"
+        ]
       }
     ]
   },
@@ -1327,7 +1986,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/98#issuecomment-287891269",
-        "date": "2017-03-20"
+        "date": "2017-03-20",
+        "packages": [
+          "rBBS"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/414#issuecomment-761697708",
+        "date": "2021-01-17",
+        "packages": [
+          "censo2017"
+        ]
       }
     ]
   },
@@ -1337,11 +2006,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/307#issuecomment-527255376",
-        "date": "2019-09-02"
+        "date": "2019-09-02",
+        "packages": [
+          "chlorpromazineR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/458#issuecomment-1007766694",
-        "date": "2022-01-07"
+        "date": "2022-01-07",
+        "packages": [
+          "phruta"
+        ]
       }
     ]
   },
@@ -1351,7 +2026,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/80#issuecomment-259755701",
-        "date": "2016-11-10"
+        "date": "2016-11-10",
+        "packages": [
+          "EML"
+        ]
       }
     ]
   },
@@ -1361,7 +2039,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/98#issuecomment-291569619",
-        "date": "2017-04-04"
+        "date": "2017-04-04",
+        "packages": [
+          "rBBS"
+        ]
       }
     ]
   },
@@ -1371,7 +2052,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/671#issuecomment-4676164886",
-        "date": "2026-06-11"
+        "date": "2026-06-11",
+        "packages": [
+          "pkgmatch"
+        ]
       }
     ]
   },
@@ -1381,7 +2065,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/637#issuecomment-2163610098",
-        "date": "2024-06-12"
+        "date": "2024-06-12",
+        "packages": [
+          "cancerprof"
+        ]
       }
     ]
   },
@@ -1391,7 +2078,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/593#issuecomment-1709968472",
-        "date": "2023-09-07"
+        "date": "2023-09-07",
+        "packages": [
+          "eph"
+        ]
       }
     ]
   },
@@ -1401,15 +2091,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/68#issuecomment-239561238",
-        "date": "2016-08-12"
+        "date": "2016-08-12",
+        "packages": [
+          "rdefra"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/102#issuecomment-300016214",
-        "date": "2017-05-08"
+        "date": "2017-05-08",
+        "packages": [
+          "cleanEHR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/243#issuecomment-417797862",
-        "date": "2018-08-31"
+        "date": "2018-08-31",
+        "packages": [
+          "colocr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/347#issuecomment-563381877",
+        "date": "2019-12-09",
+        "packages": [
+          "dbparser"
+        ]
       }
     ]
   },
@@ -1419,7 +2125,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/750#issuecomment-4383818160",
-        "date": "2026-05-05"
+        "date": "2026-05-05",
+        "packages": [
+          "nycOpenData"
+        ]
       }
     ]
   },
@@ -1429,7 +2138,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/612#issuecomment-2027336215",
-        "date": "2024-03-29"
+        "date": "2024-03-29",
+        "packages": [
+          "roptram"
+        ]
       }
     ]
   },
@@ -1439,7 +2151,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/155#issuecomment-347244339",
-        "date": "2017-11-27"
+        "date": "2017-11-27",
+        "packages": [
+          "nasapower"
+        ]
       }
     ]
   },
@@ -1449,7 +2164,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/279#issuecomment-458882143",
-        "date": "2019-01-30"
+        "date": "2019-01-30",
+        "packages": [
+          "osfr"
+        ]
       }
     ]
   },
@@ -1459,7 +2177,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/366#issuecomment-615031659",
-        "date": "2020-04-17"
+        "date": "2020-04-17",
+        "packages": [
+          "dittodb"
+        ]
       }
     ]
   },
@@ -1469,11 +2190,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/367#issuecomment-662996139",
-        "date": "2020-07-23"
+        "date": "2020-07-23",
+        "packages": [
+          "treedata.table"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/729#issuecomment-3745017139",
-        "date": "2026-01-13"
+        "date": "2026-01-13",
+        "packages": [
+          "suwo"
+        ]
       }
     ]
   },
@@ -1483,19 +2210,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/145#issuecomment-326431201",
-        "date": "2017-08-31"
+        "date": "2017-08-31",
+        "packages": [
+          "rperseus"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/271#issuecomment-451781747",
-        "date": "2019-01-06"
+        "date": "2019-01-06",
+        "packages": [
+          "virtuoso"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/358#issuecomment-596103755",
-        "date": "2020-03-07"
+        "date": "2020-03-07",
+        "packages": [
+          "healthdatacsv"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/606#issuecomment-1751660212",
-        "date": "2023-10-07"
+        "date": "2023-10-07",
+        "packages": [
+          "fastMatMR"
+        ]
       }
     ]
   },
@@ -1505,7 +2244,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/210#issuecomment-392644209",
-        "date": "2018-05-29"
+        "date": "2018-05-29",
+        "packages": [
+          "CoordinateCleaner"
+        ]
       }
     ]
   },
@@ -1515,7 +2257,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/96#issuecomment-281212614",
-        "date": "2017-02-21"
+        "date": "2017-02-21",
+        "packages": [
+          "getCRUCLdata"
+        ]
       }
     ]
   },
@@ -1525,7 +2270,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/625#issuecomment-1987436941",
-        "date": "2024-03-11"
+        "date": "2024-03-11",
+        "packages": [
+          "rix"
+        ]
       }
     ]
   },
@@ -1535,7 +2283,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/281#issuecomment-477402300",
-        "date": "2019-03-28"
+        "date": "2019-03-28",
+        "packages": [
+          "CytoRSuite"
+        ]
       }
     ]
   },
@@ -1545,7 +2296,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/357#issuecomment-587173966",
-        "date": "2020-02-17"
+        "date": "2020-02-17",
+        "packages": [
+          "chirps"
+        ]
       }
     ]
   },
@@ -1555,15 +2309,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/174#issuecomment-361093471",
-        "date": "2018-01-28"
+        "date": "2018-01-28",
+        "packages": [
+          "tidync"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/571#issuecomment-1413602448",
-        "date": "2023-02-02"
+        "date": "2023-02-02",
+        "packages": [
+          "waywiser"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/596#issuecomment-3019114622",
-        "date": "2025-06-30"
+        "date": "2025-06-30",
+        "packages": [
+          "sits"
+        ]
       }
     ]
   },
@@ -1573,7 +2336,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/541#issuecomment-1207438417",
-        "date": "2022-08-07"
+        "date": "2022-08-07",
+        "packages": [
+          "spiro"
+        ]
       }
     ]
   },
@@ -1583,7 +2349,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/220#issuecomment-397120388",
-        "date": "2018-06-13"
+        "date": "2018-06-13",
+        "packages": [
+          "piggyback"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jamiecmontgomery",
+    "name": "Jamie Montgomery (Afflerbach)",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/264#issuecomment-455386963",
+        "date": "2019-01-18",
+        "packages": [
+          "ramlegacy"
+        ]
       }
     ]
   },
@@ -1593,7 +2375,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/226#issuecomment-405302151",
-        "date": "2018-07-16"
+        "date": "2018-07-16",
+        "packages": [
+          "tiler"
+        ]
       }
     ]
   },
@@ -1603,7 +2388,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/498#issuecomment-1038707902",
-        "date": "2022-02-14"
+        "date": "2022-02-14",
+        "packages": [
+          "EDIutils"
+        ]
       }
     ]
   },
@@ -1613,11 +2401,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/71#issuecomment-247448088",
-        "date": "2016-09-15"
+        "date": "2016-09-15",
+        "packages": [
+          "rdpla"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/189#issuecomment-367188154",
-        "date": "2018-02-21"
+        "date": "2018-02-21",
+        "packages": [
+          "jstor"
+        ]
       }
     ]
   },
@@ -1627,7 +2421,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/335#issuecomment-542019403",
-        "date": "2019-10-15"
+        "date": "2019-10-15",
+        "packages": [
+          "ruODK"
+        ]
       }
     ]
   },
@@ -1637,11 +2434,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/79#issuecomment-254977741",
-        "date": "2016-10-20"
+        "date": "2016-10-20",
+        "packages": [
+          "GSODR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/184#issuecomment-363765797",
-        "date": "2018-02-07"
+        "date": "2018-02-07",
+        "packages": [
+          "MODIStsp"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436#issuecomment-863704236",
+        "date": "2021-06-18",
+        "packages": [
+          "allodb"
+        ]
       }
     ]
   },
@@ -1651,7 +2461,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/754#issuecomment-4172245979",
-        "date": "2026-04-01"
+        "date": "2026-04-01",
+        "packages": [
+          "saperlipopette"
+        ]
       }
     ]
   },
@@ -1661,15 +2474,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/27#issuecomment-202943405",
-        "date": "2016-03-29"
+        "date": "2016-03-29",
+        "packages": [
+          "osmplotr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/72#issuecomment-251758563",
-        "date": "2016-10-05"
+        "date": "2016-10-05",
+        "packages": [
+          "camsRad"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/188#issuecomment-369310831",
-        "date": "2018-02-28"
+        "date": "2018-02-28",
+        "packages": [
+          "NLMR"
+        ]
       }
     ]
   },
@@ -1679,7 +2501,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/118#issuecomment-310503322",
-        "date": "2017-06-22"
+        "date": "2017-06-22",
+        "packages": [
+          "rrricanes"
+        ]
       }
     ]
   },
@@ -1689,7 +2514,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/792#issuecomment-5592067413",
-        "date": "2026-09-08"
+        "date": "2026-09-08",
+        "packages": [
+          "brapiR2"
+        ]
       }
     ]
   },
@@ -1699,7 +2527,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/113#issuecomment-314315200",
-        "date": "2017-07-11"
+        "date": "2017-07-11",
+        "packages": [
+          "gitlabr"
+        ]
       }
     ]
   },
@@ -1709,7 +2540,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/359#issuecomment-649679465",
-        "date": "2020-06-25"
+        "date": "2020-06-25",
+        "packages": [
+          "BaseSet"
+        ]
       }
     ]
   },
@@ -1719,7 +2553,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/175#issuecomment-361479234",
-        "date": "2018-01-30"
+        "date": "2018-01-30",
+        "packages": [
+          "skimr"
+        ]
       }
     ]
   },
@@ -1729,23 +2566,38 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/6#issuecomment-92150548",
-        "date": "2015-04-12"
+        "date": "2015-04-12",
+        "packages": [
+          "rrlite"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/15#issuecomment-111882942",
-        "date": "2015-06-14"
+        "date": "2015-06-14",
+        "packages": [
+          "rsdmx"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/92#issuecomment-280616216",
-        "date": "2017-02-17"
+        "date": "2017-02-17",
+        "packages": [
+          "wordVectors"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/164#issuecomment-354574774",
-        "date": "2017-12-30"
+        "date": "2017-12-30",
+        "packages": [
+          "ijtiff"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/267#issuecomment-496471442",
-        "date": "2019-05-28"
+        "date": "2019-05-28",
+        "packages": [
+          "lightr"
+        ]
       }
     ]
   },
@@ -1755,7 +2607,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/192#issuecomment-366764831",
-        "date": "2018-02-19"
+        "date": "2018-02-19",
+        "packages": [
+          "qualtRics"
+        ]
       }
     ]
   },
@@ -1765,7 +2620,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/178#issuecomment-365427502",
-        "date": "2018-02-13"
+        "date": "2018-02-13",
+        "packages": [
+          "oneKP"
+        ]
       }
     ]
   },
@@ -1775,7 +2633,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/175#issuecomment-361385214",
-        "date": "2018-01-29"
+        "date": "2018-01-29",
+        "packages": [
+          "skimr"
+        ]
       }
     ]
   },
@@ -1785,7 +2646,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/741#issuecomment-3993016097",
-        "date": "2026-03-03"
+        "date": "2026-03-03",
+        "packages": [
+          "logolink"
+        ]
       }
     ]
   },
@@ -1795,11 +2659,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/595#issuecomment-1788232241",
-        "date": "2023-11-01"
+        "date": "2023-11-01",
+        "packages": [
+          "rangr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/676#issuecomment-2677272212",
-        "date": "2025-02-24"
+        "date": "2025-02-24",
+        "packages": [
+          "butterfly"
+        ]
       }
     ]
   },
@@ -1809,7 +2679,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/720#issuecomment-3368864843",
-        "date": "2025-10-05"
+        "date": "2025-10-05",
+        "packages": [
+          "babelquarto"
+        ]
       }
     ]
   },
@@ -1819,7 +2692,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/603#issuecomment-1820575066",
-        "date": "2023-11-21"
+        "date": "2023-11-21",
+        "packages": [
+          "GLMMcosinor"
+        ]
       }
     ]
   },
@@ -1829,7 +2705,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/160#issuecomment-347745694",
-        "date": "2017-11-29"
+        "date": "2017-11-29",
+        "packages": [
+          "weathercan"
+        ]
       }
     ]
   },
@@ -1839,11 +2718,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/620#issuecomment-2033093650",
-        "date": "2024-04-02"
+        "date": "2024-04-02",
+        "packages": [
+          "karel"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/685#issuecomment-2908817257",
-        "date": "2025-05-26"
+        "date": "2025-05-26",
+        "packages": [
+          "SSARP"
+        ]
       }
     ]
   },
@@ -1853,11 +2738,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/209#issuecomment-389812820",
-        "date": "2018-05-17"
+        "date": "2018-05-17",
+        "packages": [
+          "babette"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/360#issuecomment-601780313",
-        "date": "2020-03-20"
+        "date": "2020-03-20",
+        "packages": [
+          "mcbette"
+        ]
       }
     ]
   },
@@ -1867,11 +2758,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/198#issuecomment-385845053",
-        "date": "2018-05-02"
+        "date": "2018-05-02",
+        "packages": [
+          "antanym"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/289#issuecomment-488046596",
-        "date": "2019-04-30"
+        "date": "2019-04-30",
+        "packages": [
+          "grainchanger"
+        ]
       }
     ]
   },
@@ -1881,19 +2778,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/153#issuecomment-352174196",
-        "date": "2017-12-16"
+        "date": "2017-12-16",
+        "packages": [
+          "EndoMineR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/164#issuecomment-355612812",
-        "date": "2018-01-05"
+        "date": "2018-01-05",
+        "packages": [
+          "ijtiff"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/280#issuecomment-464840579",
-        "date": "2019-02-18"
+        "date": "2019-02-18",
+        "packages": [
+          "tacmagic"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/705#issuecomment-2980715273",
-        "date": "2025-06-17"
+        "date": "2025-06-17",
+        "packages": [
+          "trud"
+        ]
       }
     ]
   },
@@ -1903,7 +2812,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/633#issuecomment-2121192135",
-        "date": "2024-05-20"
+        "date": "2024-05-20",
+        "packages": [
+          "osmapiR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jstillh",
+    "name": "Jonas Stillhard",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/436#issuecomment-860737938",
+        "date": "2021-06-14",
+        "packages": [
+          "allodb"
+        ]
       }
     ]
   },
@@ -1912,8 +2837,18 @@
     "name": "Jonathan Keane",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/385#issuecomment-678713604",
+        "date": "2020-08-23",
+        "packages": [
+          "phonfieldwork"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/434#issuecomment-846411763",
-        "date": "2021-05-22"
+        "date": "2021-05-22",
+        "packages": [
+          "mctq"
+        ]
       }
     ]
   },
@@ -1923,7 +2858,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/217#issuecomment-399710318",
-        "date": "2018-06-23"
+        "date": "2018-06-23",
+        "packages": [
+          "oec"
+        ]
       }
     ]
   },
@@ -1933,7 +2871,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/762#issuecomment-4592075726",
-        "date": "2026-06-01"
+        "date": "2026-06-01",
+        "packages": [
+          "lakefetch"
+        ]
       }
     ]
   },
@@ -1943,7 +2884,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/179#issuecomment-365144565",
-        "date": "2018-02-13"
+        "date": "2018-02-13",
+        "packages": [
+          "treeio"
+        ]
       }
     ]
   },
@@ -1953,7 +2897,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/623#issuecomment-1951446662",
-        "date": "2024-02-18"
+        "date": "2024-02-18",
+        "packages": [
+          "nuts"
+        ]
       }
     ]
   },
@@ -1963,7 +2910,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/455#issuecomment-928885183",
-        "date": "2021-09-28"
+        "date": "2021-09-28",
+        "packages": [
+          "excluder"
+        ]
       }
     ]
   },
@@ -1973,7 +2923,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/763#issuecomment-4985880015",
-        "date": "2026-07-15"
+        "date": "2026-07-15",
+        "packages": [
+          "EpiStrainDynamics"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "jtr13",
+    "name": "Joyce Robbins",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/263#issuecomment-460899144",
+        "date": "2019-02-01",
+        "packages": [
+          "git2rdata"
+        ]
       }
     ]
   },
@@ -1983,19 +2949,38 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/13#issuecomment-103220778",
-        "date": "2015-05-18"
+        "date": "2015-05-18",
+        "packages": [
+          "FedData"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/18#issuecomment-120445737",
-        "date": "2015-07-10"
+        "date": "2015-07-10",
+        "packages": [
+          "rusda"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/60#issuecomment-240441588",
-        "date": "2016-08-17"
+        "date": "2016-08-17",
+        "packages": [
+          "plateR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/127#issuecomment-319365248",
-        "date": "2017-08-01"
+        "date": "2017-08-01",
+        "packages": [
+          "googleLanguageR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/470#issuecomment-1114160848",
+        "date": "2022-05-01",
+        "packages": [
+          "tidyqpcr"
+        ]
       }
     ]
   },
@@ -2005,11 +2990,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/326#issuecomment-539480276",
-        "date": "2019-10-08"
+        "date": "2019-10-08",
+        "packages": [
+          "workloopR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/637#issuecomment-2129520979",
-        "date": "2024-05-24"
+        "date": "2024-05-24",
+        "packages": [
+          "cancerprof"
+        ]
       }
     ]
   },
@@ -2019,27 +3010,45 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/36#issuecomment-215123733",
-        "date": "2016-04-27"
+        "date": "2016-04-27",
+        "packages": [
+          "opencage"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/92#issuecomment-284916451",
-        "date": "2017-03-08"
+        "date": "2017-03-08",
+        "packages": [
+          "wordVectors"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/191#issuecomment-368254623",
-        "date": "2018-02-24"
+        "date": "2018-02-24",
+        "packages": [
+          "rtika"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/290#issuecomment-489380536",
-        "date": "2019-05-05"
+        "date": "2019-05-05",
+        "packages": [
+          "tidypmc"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/435#issuecomment-846448293",
-        "date": "2021-05-22"
+        "date": "2021-05-22",
+        "packages": [
+          "gendercoder"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/455#issuecomment-927394390",
-        "date": "2021-09-26"
+        "date": "2021-09-26",
+        "packages": [
+          "excluder"
+        ]
       }
     ]
   },
@@ -2049,11 +3058,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/156#issuecomment-355196161",
-        "date": "2018-01-04"
-      },
-      {
-        "url": "https://github.com/ropensci/software-review/issues/264#issuecomment-455386963",
-        "date": "2019-01-18"
+        "date": "2018-01-04",
+        "packages": [
+          "drake"
+        ]
       }
     ]
   },
@@ -2063,7 +3071,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/341#issuecomment-551392489",
-        "date": "2019-11-08"
+        "date": "2019-11-08",
+        "packages": [
+          "parzer"
+        ]
       }
     ]
   },
@@ -2073,7 +3084,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/686#issuecomment-2714925545",
-        "date": "2025-03-11"
+        "date": "2025-03-11",
+        "packages": [
+          "c3dr"
+        ]
       }
     ]
   },
@@ -2083,7 +3097,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/627#issuecomment-1993235710",
-        "date": "2024-03-13"
+        "date": "2024-03-13",
+        "packages": [
+          "dendroNetwork"
+        ]
       }
     ]
   },
@@ -2093,7 +3110,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/533#issuecomment-1144924437",
-        "date": "2022-06-02"
+        "date": "2022-06-02",
+        "packages": [
+          "datefixR"
+        ]
       }
     ]
   },
@@ -2103,15 +3123,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/126#issuecomment-312776417",
-        "date": "2017-07-04"
+        "date": "2017-07-04",
+        "packages": [
+          "rtimicropem"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/230#issuecomment-405489908",
-        "date": "2018-07-17"
+        "date": "2018-07-17",
+        "packages": [
+          "DataPackageR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/432#issuecomment-850915687",
-        "date": "2021-05-29"
+        "date": "2021-05-29",
+        "packages": [
+          "awardFindR"
+        ]
       }
     ]
   },
@@ -2121,7 +3150,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/367#issuecomment-668787678",
-        "date": "2020-08-04"
+        "date": "2020-08-04",
+        "packages": [
+          "treedata.table"
+        ]
       }
     ]
   },
@@ -2131,7 +3163,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/335#issuecomment-541438418",
-        "date": "2019-10-13"
+        "date": "2019-10-13",
+        "packages": [
+          "ruODK"
+        ]
       }
     ]
   },
@@ -2141,11 +3176,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/19#issuecomment-149360949",
-        "date": "2015-10-19"
+        "date": "2015-10-19",
+        "packages": [
+          "oai"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/56#issuecomment-239560972",
-        "date": "2016-08-12"
+        "date": "2016-08-12",
+        "packages": [
+          "ezknitr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/267#issuecomment-543875015",
+        "date": "2019-10-18",
+        "packages": [
+          "lightr"
+        ]
       }
     ]
   },
@@ -2155,7 +3203,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/632#issuecomment-2475535234",
-        "date": "2024-11-14"
+        "date": "2024-11-14",
+        "packages": [
+          "QuadratiK"
+        ]
       }
     ]
   },
@@ -2165,7 +3216,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/760#issuecomment-4200805058",
-        "date": "2026-04-07"
+        "date": "2026-04-07",
+        "packages": [
+          "pvEBayes"
+        ]
       }
     ]
   },
@@ -2175,7 +3229,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/474#issuecomment-993949807",
-        "date": "2021-12-14"
+        "date": "2021-12-14",
+        "packages": [
+          "qualR"
+        ]
       }
     ]
   },
@@ -2185,19 +3242,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/269#issuecomment-451599073",
-        "date": "2019-01-04"
+        "date": "2019-01-04",
+        "packages": [
+          "emld"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/330#issuecomment-528962487",
-        "date": "2019-09-06"
+        "date": "2019-09-06",
+        "packages": [
+          "mapscanner"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/437#issuecomment-866331039",
-        "date": "2021-06-22"
+        "date": "2021-06-22",
+        "packages": [
+          "rsat"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/762#issuecomment-4829131153",
-        "date": "2026-06-29"
+        "date": "2026-06-29",
+        "packages": [
+          "lakefetch"
+        ]
       }
     ]
   },
@@ -2207,7 +3276,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/551#issuecomment-1304346908",
-        "date": "2022-11-05"
+        "date": "2022-11-05",
+        "packages": [
+          "stochLAB"
+        ]
       }
     ]
   },
@@ -2217,7 +3289,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/470#issuecomment-974548665",
-        "date": "2021-11-20"
+        "date": "2021-11-20",
+        "packages": [
+          "tidyqpcr"
+        ]
       }
     ]
   },
@@ -2227,11 +3302,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/78#issuecomment-258470094",
-        "date": "2016-11-04"
+        "date": "2016-11-04",
+        "packages": [
+          "refimpact"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/86#issuecomment-286576753",
-        "date": "2017-03-14"
+        "date": "2017-03-14",
+        "packages": [
+          "JSTORr"
+        ]
       }
     ]
   },
@@ -2241,7 +3322,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/95#issuecomment-285187561",
-        "date": "2017-03-08"
+        "date": "2017-03-08",
+        "packages": [
+          "lingtypology"
+        ]
       }
     ]
   },
@@ -2251,11 +3335,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/418#issuecomment-932956313",
-        "date": "2021-10-03"
+        "date": "2021-10-03",
+        "packages": [
+          "epair"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/663#issuecomment-2465103921",
-        "date": "2024-11-08"
+        "date": "2024-11-08",
+        "packages": [
+          "rredlist"
+        ]
       }
     ]
   },
@@ -2265,7 +3355,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/33#issuecomment-211198696",
-        "date": "2016-04-18"
+        "date": "2016-04-18",
+        "packages": [
+          "tokenizers"
+        ]
       }
     ]
   },
@@ -2275,7 +3368,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/295#issuecomment-498928265",
-        "date": "2019-06-05"
+        "date": "2019-06-05",
+        "packages": [
+          "opentripplanner"
+        ]
       }
     ]
   },
@@ -2285,7 +3381,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/475#issuecomment-1047045172",
-        "date": "2022-02-21"
+        "date": "2022-02-21",
+        "packages": [
+          "canaper"
+        ]
       }
     ]
   },
@@ -2295,7 +3394,36 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/717#issuecomment-5309737511",
-        "date": "2026-08-16"
+        "date": "2026-08-16",
+        "packages": [
+          "coevolve"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "sakrejda",
+    "name": "Krzysztof Sakrejda",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/430#issuecomment-812592625",
+        "date": "2021-04-02",
+        "packages": [
+          "stantargets"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "kylebutts",
+    "name": "Kyle F Butts",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/703#issuecomment-3083318034",
+        "date": "2025-07-17",
+        "packages": [
+          "partialling.out"
+        ]
       }
     ]
   },
@@ -2305,7 +3433,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/524#issuecomment-1143772151",
-        "date": "2022-06-01"
+        "date": "2022-06-01",
+        "packages": [
+          "rhud"
+        ]
       }
     ]
   },
@@ -2315,7 +3446,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/95#issuecomment-288040371",
-        "date": "2017-03-21"
+        "date": "2017-03-21",
+        "packages": [
+          "lingtypology"
+        ]
       }
     ]
   },
@@ -2325,23 +3459,38 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/96#issuecomment-280703196",
-        "date": "2017-02-17"
+        "date": "2017-02-17",
+        "packages": [
+          "getCRUCLdata"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/152#issuecomment-337708478",
-        "date": "2017-10-18"
+        "date": "2017-10-18",
+        "packages": [
+          "tidyhat"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/231#issuecomment-406485689",
-        "date": "2018-07-20"
+        "date": "2018-07-20",
+        "packages": [
+          "smapr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/255#issuecomment-442282220",
-        "date": "2018-11-28"
+        "date": "2018-11-28",
+        "packages": [
+          "wateRinfo"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/305#issuecomment-508271766",
-        "date": "2019-07-03"
+        "date": "2019-07-03",
+        "packages": [
+          "tic"
+        ]
       }
     ]
   },
@@ -2351,7 +3500,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/188#issuecomment-368042693",
-        "date": "2018-02-23"
+        "date": "2018-02-23",
+        "packages": [
+          "NLMR"
+        ]
       }
     ]
   },
@@ -2361,7 +3513,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/612#issuecomment-2053591926",
-        "date": "2024-04-13"
+        "date": "2024-04-13",
+        "packages": [
+          "roptram"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "layamane",
+    "name": "Lauren Yamane",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/rfishbase/issues/46",
+        "date": "2015-05-18",
+        "packages": [
+          "rfishbase"
+        ]
       }
     ]
   },
@@ -2371,7 +3539,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/598#issuecomment-1865995877",
-        "date": "2023-12-21"
+        "date": "2023-12-21",
+        "packages": [
+          "weatherOz"
+        ]
       }
     ]
   },
@@ -2381,11 +3552,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/139#issuecomment-342380870",
-        "date": "2017-11-07"
+        "date": "2017-11-07",
+        "packages": [
+          "bowerbird"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/184#issuecomment-364986506",
-        "date": "2018-02-12"
+        "date": "2018-02-12",
+        "packages": [
+          "MODIStsp"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "yulijia",
+    "name": "Lijia Yu",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/157#issuecomment-459052416",
+        "date": "2019-01-30",
+        "packages": [
+          "Rpolyhedra"
+        ]
       }
     ]
   },
@@ -2395,11 +3585,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/22#issuecomment-164580884",
-        "date": "2015-12-14"
+        "date": "2015-12-14",
+        "packages": [
+          "rnaturalearth"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/42#issuecomment-222883625",
-        "date": "2016-06-01"
+        "date": "2016-06-01",
+        "packages": [
+          "tabulizer"
+        ]
       }
     ]
   },
@@ -2409,7 +3605,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/344#issuecomment-546778325",
-        "date": "2019-10-28"
+        "date": "2019-10-28",
+        "packages": [
+          "taxadb"
+        ]
       }
     ]
   },
@@ -2419,7 +3618,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/575#issuecomment-1568757288",
-        "date": "2023-05-30"
+        "date": "2023-05-30",
+        "packages": [
+          "pangoling"
+        ]
       }
     ]
   },
@@ -2429,7 +3631,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/653#issuecomment-2444825911",
-        "date": "2024-10-29"
+        "date": "2024-10-29",
+        "packages": [
+          "emodnet.wfs"
+        ]
       }
     ]
   },
@@ -2439,15 +3644,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/338#issuecomment-536199121",
-        "date": "2019-09-28"
+        "date": "2019-09-28",
+        "packages": [
+          "baRcodeR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/382#issuecomment-813034287",
-        "date": "2021-04-04"
+        "date": "2021-04-04",
+        "packages": [
+          "tidytags"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/743#issuecomment-4412217577",
-        "date": "2026-05-09"
+        "date": "2026-05-09",
+        "packages": [
+          "RAMEN"
+        ]
       }
     ]
   },
@@ -2457,7 +3671,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/596#issuecomment-2772835335",
-        "date": "2025-04-02"
+        "date": "2025-04-02",
+        "packages": [
+          "sits"
+        ]
       }
     ]
   },
@@ -2467,7 +3684,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/198#issuecomment-384070245",
-        "date": "2018-04-24"
+        "date": "2018-04-24",
+        "packages": [
+          "antanym"
+        ]
       }
     ]
   },
@@ -2477,11 +3697,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/126#issuecomment-312515336",
-        "date": "2017-07-02"
+        "date": "2017-07-02",
+        "packages": [
+          "rtimicropem"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/238#issuecomment-422474948",
-        "date": "2018-09-18"
+        "date": "2018-09-18",
+        "packages": [
+          "rdhs"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/554#issuecomment-1339614792",
+        "date": "2022-12-06",
+        "packages": [
+          "dynamite"
+        ]
       }
     ]
   },
@@ -2491,7 +3724,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/475#issuecomment-1002754119",
-        "date": "2021-12-29"
+        "date": "2021-12-29",
+        "packages": [
+          "canaper"
+        ]
       }
     ]
   },
@@ -2501,7 +3737,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/532#issuecomment-1249184517",
-        "date": "2022-09-16"
+        "date": "2022-09-16",
+        "packages": [
+          "aorsf"
+        ]
       }
     ]
   },
@@ -2511,7 +3750,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/281#issuecomment-483829708",
-        "date": "2019-04-16"
+        "date": "2019-04-16",
+        "packages": [
+          "CytoRSuite"
+        ]
       }
     ]
   },
@@ -2521,7 +3763,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/152#issuecomment-336919418",
-        "date": "2017-10-16"
+        "date": "2017-10-16",
+        "packages": [
+          "tidyhat"
+        ]
       }
     ]
   },
@@ -2531,7 +3776,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/341#issuecomment-552048621",
-        "date": "2019-11-09"
+        "date": "2019-11-09",
+        "packages": [
+          "parzer"
+        ]
       }
     ]
   },
@@ -2541,19 +3789,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/41#issuecomment-216887566",
-        "date": "2016-05-04"
+        "date": "2016-05-04",
+        "packages": [
+          "gutenbergr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/68#issuecomment-238896299",
-        "date": "2016-08-10"
+        "date": "2016-08-10",
+        "packages": [
+          "rdefra"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/309#issuecomment-830625433",
-        "date": "2021-05-01"
+        "date": "2021-05-01",
+        "packages": [
+          "exoplanets"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/765#issuecomment-5237964358",
-        "date": "2026-08-10"
+        "date": "2026-08-10",
+        "packages": [
+          "ciecl"
+        ]
       }
     ]
   },
@@ -2563,11 +3823,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/82#issuecomment-262725221",
-        "date": "2016-11-24"
+        "date": "2016-11-24",
+        "packages": [
+          "ccafs"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/541#issuecomment-1189164376",
-        "date": "2022-07-19"
+        "date": "2022-07-19",
+        "packages": [
+          "spiro"
+        ]
       }
     ]
   },
@@ -2577,7 +3843,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/87#issuecomment-274800380",
-        "date": "2017-01-24"
+        "date": "2017-01-24",
+        "packages": [
+          "visdat"
+        ]
       }
     ]
   },
@@ -2587,7 +3856,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/437#issuecomment-865428055",
-        "date": "2021-06-22"
+        "date": "2021-06-22",
+        "packages": [
+          "rsat"
+        ]
       }
     ]
   },
@@ -2597,11 +3869,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/553#issuecomment-1244076662",
-        "date": "2022-09-12"
+        "date": "2022-09-12",
+        "packages": [
+          "dataset"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/576#issuecomment-1476722900",
-        "date": "2023-03-20"
+        "date": "2023-03-20",
+        "packages": [
+          "credit"
+        ]
       }
     ]
   },
@@ -2611,11 +3889,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/231#issuecomment-405034160",
-        "date": "2018-07-14"
+        "date": "2018-07-14",
+        "packages": [
+          "smapr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/409#issuecomment-744037480",
-        "date": "2020-12-13"
+        "date": "2020-12-13",
+        "packages": [
+          "pathviewR"
+        ]
       }
     ]
   },
@@ -2625,11 +3909,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/61#issuecomment-239559280",
-        "date": "2016-08-12"
+        "date": "2016-08-12",
+        "packages": [
+          "dbhydroR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/484#issuecomment-991946084",
-        "date": "2021-12-12"
+        "date": "2021-12-12",
+        "packages": [
+          "rfema"
+        ]
       }
     ]
   },
@@ -2639,7 +3929,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/710#issuecomment-3272021768",
-        "date": "2025-09-09"
+        "date": "2025-09-09",
+        "packages": [
+          "mantis"
+        ]
       }
     ]
   },
@@ -2649,19 +3942,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/244#issuecomment-420000883",
-        "date": "2018-09-10"
+        "date": "2018-09-10",
+        "packages": [
+          "rcites"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/344#issuecomment-547226614",
-        "date": "2019-10-29"
+        "date": "2019-10-29",
+        "packages": [
+          "taxadb"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/233#issuecomment-647779815",
-        "date": "2020-06-22"
+        "date": "2020-06-22",
+        "packages": [
+          "taxlist"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/600#issuecomment-1732091598",
-        "date": "2023-09-22"
+        "date": "2023-09-22",
+        "packages": [
+          "naijR"
+        ]
       }
     ]
   },
@@ -2671,7 +3976,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/824#issuecomment-7116619582",
-        "date": "2026-11-23"
+        "date": "2026-11-23",
+        "packages": [
+          "GeneExprLupusMx"
+        ]
       }
     ]
   },
@@ -2680,12 +3988,25 @@
     "name": "María Paula Caldas",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/414#issuecomment-774679863",
+        "date": "2021-02-07",
+        "packages": [
+          "censo2017"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/619#issuecomment-1905986027",
-        "date": "2024-01-23"
+        "date": "2024-01-23",
+        "packages": [
+          "quadkeyr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/667#issuecomment-2922460144",
-        "date": "2025-05-30"
+        "date": "2025-05-30",
+        "packages": [
+          "read.abares"
+        ]
       }
     ]
   },
@@ -2695,7 +4016,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/262#issuecomment-448535759",
-        "date": "2018-12-19"
+        "date": "2018-12-19",
+        "packages": [
+          "nlrx"
+        ]
       }
     ]
   },
@@ -2705,7 +4029,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/534#issuecomment-1295555685",
-        "date": "2022-10-28"
+        "date": "2022-10-28",
+        "packages": [
+          "rb3"
+        ]
       }
     ]
   },
@@ -2715,7 +4042,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/434#issuecomment-860751106",
-        "date": "2021-06-14"
+        "date": "2021-06-14",
+        "packages": [
+          "mctq"
+        ]
       }
     ]
   },
@@ -2725,11 +4055,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/382#issuecomment-825884936",
-        "date": "2021-04-23"
+        "date": "2021-04-23",
+        "packages": [
+          "tidytags"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/774#issuecomment-5879364954",
-        "date": "2026-09-28"
+        "date": "2026-09-28",
+        "packages": [
+          "tezr"
+        ]
       }
     ]
   },
@@ -2739,7 +4075,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/133#issuecomment-320227309",
-        "date": "2017-08-04"
+        "date": "2017-08-04",
+        "packages": [
+          "data.world"
+        ]
       }
     ]
   },
@@ -2749,19 +4088,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/121#issuecomment-310839849",
-        "date": "2017-06-24"
+        "date": "2017-06-24",
+        "packages": [
+          "bomrang"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/220#issuecomment-400250369",
-        "date": "2018-06-26"
+        "date": "2018-06-26",
+        "packages": [
+          "piggyback"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/274#issuecomment-454743248",
-        "date": "2019-01-16"
+        "date": "2019-01-16",
+        "packages": [
+          "tradestatistics"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/718#issuecomment-4529096425",
-        "date": "2026-05-24"
+        "date": "2026-05-24",
+        "packages": [
+          "rcrisp"
+        ]
       }
     ]
   },
@@ -2771,19 +4122,31 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/432#issuecomment-851939864",
-        "date": "2021-06-01"
+        "date": "2021-06-01",
+        "packages": [
+          "awardFindR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/463#issuecomment-941040544",
-        "date": "2021-10-12"
+        "date": "2021-10-12",
+        "packages": [
+          "cffr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/495#issuecomment-1033049584",
-        "date": "2022-02-08"
+        "date": "2022-02-08",
+        "packages": [
+          "frictionless"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/576#issuecomment-1494981269",
-        "date": "2023-04-03"
+        "date": "2023-04-03",
+        "packages": [
+          "credit"
+        ]
       }
     ]
   },
@@ -2793,7 +4156,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/532#issuecomment-1235275312",
-        "date": "2022-09-02"
+        "date": "2022-09-02",
+        "packages": [
+          "aorsf"
+        ]
       }
     ]
   },
@@ -2803,7 +4169,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/149#issuecomment-337028793",
-        "date": "2017-10-16"
+        "date": "2017-10-16",
+        "packages": [
+          "cRegulome"
+        ]
       }
     ]
   },
@@ -2813,7 +4182,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/464#issuecomment-1263297128",
-        "date": "2022-09-30"
+        "date": "2022-09-30",
+        "packages": [
+          "tsbox"
+        ]
       }
     ]
   },
@@ -2823,7 +4195,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/577#issuecomment-1478615356",
-        "date": "2023-03-21"
+        "date": "2023-03-21",
+        "packages": [
+          "birdsize"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mattwarkentin",
+    "name": "Matt Warkentin",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/430#issuecomment-811424758",
+        "date": "2021-03-31",
+        "packages": [
+          "stantargets"
+        ]
       }
     ]
   },
@@ -2833,7 +4221,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/505#issuecomment-1087579526",
-        "date": "2022-04-04"
+        "date": "2022-04-04",
+        "packages": [
+          "npi"
+        ]
       }
     ]
   },
@@ -2842,18 +4233,25 @@
     "name": "Mauricio \"Pachá\" Vargas Sepúlveda",
     "reviews": [
       {
-        "url": "https://github.com/ropensci/software-review/issues/534#issuecomment-1289832660",
-        "date": "2022-10-25"
-      }
-    ]
-  },
-  {
-    "github": "pachamaltese",
-    "name": "Mauricio Vargas",
-    "reviews": [
-      {
         "url": "https://github.com/ropensci/software-review/issues/292#issuecomment-483755607",
-        "date": "2019-04-16"
+        "date": "2019-04-16",
+        "packages": [
+          "citesdb"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/534#issuecomment-1289832660",
+        "date": "2022-10-25",
+        "packages": [
+          "rb3"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/560#issuecomment-1419932073",
+        "date": "2023-02-06",
+        "packages": [
+          "openalexR"
+        ]
       }
     ]
   },
@@ -2863,11 +4261,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/303#issuecomment-496514351",
-        "date": "2019-05-28"
+        "date": "2019-05-28",
+        "packages": [
+          "gitignore"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/535#issuecomment-1250387945",
+        "date": "2022-09-18",
+        "packages": [
+          "daiquiri"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/681#issuecomment-2870424492",
-        "date": "2025-05-12"
+        "date": "2025-05-12",
+        "packages": [
+          "dataset"
+        ]
       }
     ]
   },
@@ -2877,7 +4288,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/305#issuecomment-504762517",
-        "date": "2019-06-23"
+        "date": "2019-06-23",
+        "packages": [
+          "tic"
+        ]
       }
     ]
   },
@@ -2887,11 +4301,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/257#issuecomment-437603704",
-        "date": "2018-11-10"
+        "date": "2018-11-10",
+        "packages": [
+          "nbaR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/289#issuecomment-481716906",
-        "date": "2019-04-10"
+        "date": "2019-04-10",
+        "packages": [
+          "grainchanger"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/356#issuecomment-741084556",
+        "date": "2020-12-08",
+        "packages": [
+          "circle"
+        ]
       }
     ]
   },
@@ -2901,7 +4328,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/172#issuecomment-367781853",
-        "date": "2018-02-22"
+        "date": "2018-02-22",
+        "packages": [
+          "coinmarketcapr"
+        ]
       }
     ]
   },
@@ -2911,7 +4341,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/609#issuecomment-1785830265",
-        "date": "2023-10-30"
+        "date": "2023-10-30",
+        "packages": [
+          "baRulho"
+        ]
       }
     ]
   },
@@ -2921,7 +4354,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/750#issuecomment-4371822151",
-        "date": "2026-05-04"
+        "date": "2026-05-04",
+        "packages": [
+          "nycOpenData"
+        ]
       }
     ]
   },
@@ -2931,7 +4367,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/603#issuecomment-1744900580",
-        "date": "2023-10-03"
+        "date": "2023-10-03",
+        "packages": [
+          "GLMMcosinor"
+        ]
       }
     ]
   },
@@ -2941,19 +4380,38 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/53#issuecomment-228337878",
-        "date": "2016-06-24"
+        "date": "2016-06-24",
+        "packages": [
+          "mregions"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/73#issuecomment-253384312",
-        "date": "2016-10-13"
+        "date": "2016-10-13",
+        "packages": [
+          "hddtools"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/636#issuecomment-2283110229",
-        "date": "2024-08-12"
+        "date": "2024-08-12",
+        "packages": [
+          "rsi"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/596#issuecomment-2998833745",
-        "date": "2025-06-24"
+        "date": "2025-06-24",
+        "packages": [
+          "sits"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785#issuecomment-5771506326",
+        "date": "2026-09-22",
+        "packages": [
+          "nert"
+        ]
       }
     ]
   },
@@ -2963,7 +4421,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/416#issuecomment-776430212",
-        "date": "2021-02-10"
+        "date": "2021-02-10",
+        "packages": [
+          "terrainr"
+        ]
       }
     ]
   },
@@ -2973,7 +4434,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/82#issuecomment-263965301",
-        "date": "2016-11-30"
+        "date": "2016-11-30",
+        "packages": [
+          "ccafs"
+        ]
       }
     ]
   },
@@ -2983,7 +4447,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/93#issuecomment-285396555",
-        "date": "2017-03-09"
+        "date": "2017-03-09",
+        "packages": [
+          "biomartr"
+        ]
       }
     ]
   },
@@ -2993,7 +4460,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/744#issuecomment-4649594022",
-        "date": "2026-06-08"
+        "date": "2026-06-08",
+        "packages": [
+          "RAQSAPI"
+        ]
       }
     ]
   },
@@ -3003,7 +4473,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/139#issuecomment-342724843",
-        "date": "2017-11-08"
+        "date": "2017-11-08",
+        "packages": [
+          "bowerbird"
+        ]
       }
     ]
   },
@@ -3013,7 +4486,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/754#issuecomment-4324492956",
-        "date": "2026-04-27"
+        "date": "2026-04-27",
+        "packages": [
+          "saperlipopette"
+        ]
       }
     ]
   },
@@ -3023,7 +4499,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/325#issuecomment-528128302",
-        "date": "2019-09-04"
+        "date": "2019-09-04",
+        "packages": [
+          "photosearcher"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "Kattuvan",
+    "name": "Muralidhar M.A.",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/590#issuecomment-1586344543",
+        "date": "2023-06-11",
+        "packages": [
+          "mregions2"
+        ]
       }
     ]
   },
@@ -3033,15 +4525,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/78#issuecomment-257263924",
-        "date": "2016-10-31"
+        "date": "2016-10-31",
+        "packages": [
+          "refimpact"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/256#issuecomment-447844789",
-        "date": "2018-12-17"
+        "date": "2018-12-17",
+        "packages": [
+          "refnet"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/380#issuecomment-655653425",
-        "date": "2020-07-08"
+        "date": "2020-07-08",
+        "packages": [
+          "medrxivr"
+        ]
       }
     ]
   },
@@ -3051,7 +4552,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/608#issuecomment-1894601089",
-        "date": "2024-01-16"
+        "date": "2024-01-16",
+        "packages": [
+          "rgeeExtra"
+        ]
       }
     ]
   },
@@ -3061,15 +4565,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/93#issuecomment-287643466",
-        "date": "2017-03-19"
+        "date": "2017-03-19",
+        "packages": [
+          "biomartr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/187#issuecomment-376258436",
-        "date": "2018-03-26"
+        "date": "2018-03-26",
+        "packages": [
+          "phylotaR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/232#issuecomment-414193654",
-        "date": "2018-08-20"
+        "date": "2018-08-20",
+        "packages": [
+          "restez"
+        ]
       }
     ]
   },
@@ -3079,15 +4592,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/127#issuecomment-318552360",
-        "date": "2017-07-28"
+        "date": "2017-07-28",
+        "packages": [
+          "googleLanguageR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/213#issuecomment-391580299",
-        "date": "2018-05-24"
+        "date": "2018-05-24",
+        "packages": [
+          "outcomerate"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/298#issuecomment-511608826",
-        "date": "2019-07-15"
+        "date": "2019-07-15",
+        "packages": [
+          "rnassqs"
+        ]
       }
     ]
   },
@@ -3097,7 +4619,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/724#issuecomment-3636624002",
-        "date": "2025-12-10"
+        "date": "2025-12-10",
+        "packages": [
+          "cowfootR"
+        ]
       }
     ]
   },
@@ -3107,11 +4632,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/523#issuecomment-1147960056",
-        "date": "2022-06-06"
+        "date": "2022-06-06",
+        "packages": [
+          "yFR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/673#issuecomment-2833364073",
-        "date": "2025-04-27"
+        "date": "2025-04-27",
+        "packages": [
+          "sasquatch"
+        ]
       }
     ]
   },
@@ -3120,26 +4651,52 @@
     "name": "Nicholas Clark",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/554#issuecomment-1341808955",
+        "date": "2022-12-08",
+        "packages": [
+          "dynamite"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/615#issuecomment-2458739906",
-        "date": "2024-11-06"
+        "date": "2024-11-06",
+        "packages": [
+          "galamm"
+        ]
       }
     ]
   },
   {
-    "github": "potterzot",
+    "github": "econpotter",
     "name": "Nicholas Potter",
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/330#issuecomment-524492943",
-        "date": "2019-08-23"
+        "date": "2019-08-23",
+        "packages": [
+          "mapscanner"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/395#issuecomment-737551925",
-        "date": "2020-12-02"
+        "date": "2020-12-02",
+        "packages": [
+          "osmextract"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/613#issuecomment-1848610962",
-        "date": "2023-12-09"
+        "date": "2023-12-09",
+        "packages": [
+          "comtradr"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/667#issuecomment-2852842228",
+        "date": "2025-05-06",
+        "packages": [
+          "read.abares"
+        ]
       }
     ]
   },
@@ -3149,7 +4706,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/618#issuecomment-1867354502",
-        "date": "2023-12-22"
+        "date": "2023-12-22",
+        "packages": [
+          "fellingdateR"
+        ]
       }
     ]
   },
@@ -3159,7 +4719,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/309#issuecomment-534216875",
-        "date": "2019-09-23"
+        "date": "2019-09-23",
+        "packages": [
+          "exoplanets"
+        ]
       }
     ]
   },
@@ -3169,7 +4732,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/714#issuecomment-3156299105",
-        "date": "2025-08-05"
+        "date": "2025-08-05",
+        "packages": [
+          "openFDA"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "nikopartanen",
+    "name": "Niko Partanen",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/385#issuecomment-682589061",
+        "date": "2020-08-28",
+        "packages": [
+          "phonfieldwork"
+        ]
       }
     ]
   },
@@ -3179,7 +4758,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/133#issuecomment-324214756",
-        "date": "2017-08-23"
+        "date": "2017-08-23",
+        "packages": [
+          "data.world"
+        ]
       }
     ]
   },
@@ -3188,16 +4770,39 @@
     "name": "Noam Ross",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/geojsonio/issues/45",
+        "date": "2015-04-22",
+        "packages": [
+          "geojsonio"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/rfishbase/issues/49",
+        "date": "2015-06-03",
+        "packages": [
+          "rfishbase"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/onboarding/issues/20#issuecomment-148773403",
-        "date": "2015-10-16"
+        "date": "2015-10-16",
+        "packages": [
+          "textreuse"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/120#issuecomment-310855776",
-        "date": "2017-06-24"
+        "date": "2017-06-24",
+        "packages": [
+          "bittrex"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/244#issuecomment-414770830",
-        "date": "2018-08-21"
+        "date": "2018-08-21",
+        "packages": [
+          "rcites"
+        ]
       }
     ]
   },
@@ -3207,7 +4812,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/623#issuecomment-1961501137",
-        "date": "2024-02-23"
+        "date": "2024-02-23",
+        "packages": [
+          "nuts"
+        ]
       }
     ]
   },
@@ -3217,7 +4825,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/201#issuecomment-372153243",
-        "date": "2018-03-11"
+        "date": "2018-03-11",
+        "packages": [
+          "ess"
+        ]
       }
     ]
   },
@@ -3227,7 +4838,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/25#issuecomment-170741615",
-        "date": "2016-01-12"
+        "date": "2016-01-12",
+        "packages": [
+          "robotstxt"
+        ]
       }
     ]
   },
@@ -3237,7 +4851,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/606#issuecomment-1731654678",
-        "date": "2023-09-22"
+        "date": "2023-09-22",
+        "packages": [
+          "fastMatMR"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "mqbssppe",
+    "name": "Panagiotis Papastamoulis",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/692#issuecomment-3263967465",
+        "date": "2025-09-07",
+        "packages": [
+          "hdcuremodels"
+        ]
       }
     ]
   },
@@ -3247,7 +4877,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/724#issuecomment-3636543234",
-        "date": "2025-12-10"
+        "date": "2025-12-10",
+        "packages": [
+          "cowfootR"
+        ]
       }
     ]
   },
@@ -3257,7 +4890,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/808#issuecomment-7170797005",
-        "date": "2026-11-25"
+        "date": "2026-11-25",
+        "packages": [
+          "corila"
+        ]
       }
     ]
   },
@@ -3267,7 +4903,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/502#issuecomment-1067080447",
-        "date": "2022-03-14"
+        "date": "2022-03-14",
+        "packages": [
+          "octolog"
+        ]
       }
     ]
   },
@@ -3277,7 +4916,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/698#issuecomment-2955810508",
-        "date": "2025-06-09"
+        "date": "2025-06-09",
+        "packages": [
+          "PFW"
+        ]
       }
     ]
   },
@@ -3287,7 +4929,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/190#issuecomment-367922536",
-        "date": "2018-02-23"
+        "date": "2018-02-23",
+        "packages": [
+          "nomisr"
+        ]
       }
     ]
   },
@@ -3297,7 +4942,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/112#issuecomment-305554522",
-        "date": "2017-06-01"
+        "date": "2017-06-01",
+        "packages": [
+          "patentsview"
+        ]
       }
     ]
   },
@@ -3307,7 +4955,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/226#issuecomment-414080202",
-        "date": "2018-08-18"
+        "date": "2018-08-18",
+        "packages": [
+          "tiler"
+        ]
       }
     ]
   },
@@ -3317,7 +4968,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/824#issuecomment-7527469727",
-        "date": "2026-12-08"
+        "date": "2026-12-08",
+        "packages": [
+          "GeneExprLupusMx"
+        ]
       }
     ]
   },
@@ -3327,7 +4981,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/149#issuecomment-336006288",
-        "date": "2017-10-12"
+        "date": "2017-10-12",
+        "packages": [
+          "cRegulome"
+        ]
       }
     ]
   },
@@ -3337,11 +4994,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/156#issuecomment-359496067",
-        "date": "2018-01-22"
+        "date": "2018-01-22",
+        "packages": [
+          "drake"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/269#issuecomment-451810510",
-        "date": "2019-01-07"
+        "date": "2019-01-07",
+        "packages": [
+          "emld"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "tataphani",
+    "name": "Phanikumar tata",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/673#issuecomment-3188906942",
+        "date": "2025-08-14",
+        "packages": [
+          "sasquatch"
+        ]
       }
     ]
   },
@@ -3351,15 +5027,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/218#issuecomment-404634185",
-        "date": "2018-07-12"
+        "date": "2018-07-12",
+        "packages": [
+          "infx"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/285#issuecomment-477931686",
-        "date": "2019-03-29"
+        "date": "2019-03-29",
+        "packages": [
+          "rromeo"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/342#issuecomment-546690572",
-        "date": "2019-10-27"
+        "date": "2019-10-27",
+        "packages": [
+          "eia"
+        ]
       }
     ]
   },
@@ -3369,7 +5054,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/550#issuecomment-1235901756",
-        "date": "2022-09-02"
+        "date": "2022-09-02",
+        "packages": [
+          "melt"
+        ]
       }
     ]
   },
@@ -3379,15 +5067,25 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/237#issuecomment-419934233",
-        "date": "2018-09-10"
+        "date": "2018-09-10",
+        "packages": [
+          "spatsoc"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/246#issuecomment-487576002",
-        "date": "2019-04-29"
+        "date": "2019-04-29",
+        "packages": [
+          "MODISTools"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/599#issuecomment-1931925780",
-        "date": "2024-02-07"
+        "date": "2024-02-07",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
       }
     ]
   },
@@ -3397,15 +5095,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/406#issuecomment-736581094",
-        "date": "2020-12-01"
+        "date": "2020-12-01",
+        "packages": [
+          "pixelclasser"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/577#issuecomment-1494333794",
-        "date": "2023-04-03"
+        "date": "2023-04-03",
+        "packages": [
+          "birdsize"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/676#issuecomment-2564821715",
-        "date": "2024-12-29"
+        "date": "2024-12-29",
+        "packages": [
+          "butterfly"
+        ]
       }
     ]
   },
@@ -3415,7 +5122,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/239#issuecomment-425979995",
-        "date": "2018-10-01"
+        "date": "2018-10-01",
+        "packages": [
+          "treestartr"
+        ]
       }
     ]
   },
@@ -3425,11 +5135,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/141#issuecomment-328281360",
-        "date": "2017-09-09"
+        "date": "2017-09-09",
+        "packages": [
+          "comtradr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/524#issuecomment-1148226693",
-        "date": "2022-06-07"
+        "date": "2022-06-07",
+        "packages": [
+          "rhud"
+        ]
       }
     ]
   },
@@ -3439,7 +5155,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/744#issuecomment-4798042837",
-        "date": "2026-06-25"
+        "date": "2026-06-25",
+        "packages": [
+          "RAQSAPI"
+        ]
       }
     ]
   },
@@ -3449,11 +5168,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/338#issuecomment-530109813",
-        "date": "2019-09-10"
+        "date": "2019-09-10",
+        "packages": [
+          "baRcodeR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/458#issuecomment-974524115",
-        "date": "2021-11-19"
+        "date": "2021-11-19",
+        "packages": [
+          "phruta"
+        ]
       }
     ]
   },
@@ -3463,11 +5188,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/35#issuecomment-216434323",
-        "date": "2016-05-03"
+        "date": "2016-05-03",
+        "packages": [
+          "DoOR.data"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/34#issuecomment-221443248",
-        "date": "2016-05-25"
+        "date": "2016-05-25",
+        "packages": [
+          "DoOR.functions"
+        ]
       }
     ]
   },
@@ -3477,15 +5208,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/23#issuecomment-174452447",
-        "date": "2016-01-25"
+        "date": "2016-01-25",
+        "packages": [
+          "assertr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/25#issuecomment-183057509",
-        "date": "2016-02-11"
+        "date": "2016-02-11",
+        "packages": [
+          "robotstxt"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/224#issuecomment-405196994",
-        "date": "2018-07-16"
+        "date": "2018-07-16",
+        "packages": [
+          "arkdb"
+        ]
       }
     ]
   },
@@ -3495,7 +5235,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/717#issuecomment-4976930464",
-        "date": "2026-07-15"
+        "date": "2026-07-15",
+        "packages": [
+          "coevolve"
+        ]
       }
     ]
   },
@@ -3505,7 +5248,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/730#issuecomment-3634114889",
-        "date": "2025-12-09"
+        "date": "2025-12-09",
+        "packages": [
+          "ernest"
+        ]
       }
     ]
   },
@@ -3515,7 +5261,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/113#issuecomment-305827917",
-        "date": "2017-06-02"
+        "date": "2017-06-02",
+        "packages": [
+          "gitlabr"
+        ]
       }
     ]
   },
@@ -3525,15 +5274,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/22#issuecomment-165296951",
-        "date": "2015-12-17"
+        "date": "2015-12-17",
+        "packages": [
+          "rnaturalearth"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/55#issuecomment-237179594",
-        "date": "2016-08-03"
+        "date": "2016-08-03",
+        "packages": [
+          "gtfsr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/176#issuecomment-365423529",
-        "date": "2018-02-13"
+        "date": "2018-02-13",
+        "packages": [
+          "PostcodesioR"
+        ]
       }
     ]
   },
@@ -3543,11 +5301,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/498#issuecomment-1048525426",
-        "date": "2022-02-23"
+        "date": "2022-02-23",
+        "packages": [
+          "EDIutils"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/710#issuecomment-3146483865",
-        "date": "2025-08-02"
+        "date": "2025-08-02",
+        "packages": [
+          "mantis"
+        ]
       }
     ]
   },
@@ -3557,7 +5321,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/153#issuecomment-353288001",
-        "date": "2017-12-21"
+        "date": "2017-12-21",
+        "packages": [
+          "EndoMineR"
+        ]
       }
     ]
   },
@@ -3567,11 +5334,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/522#issuecomment-1404603154",
-        "date": "2023-01-26"
+        "date": "2023-01-26",
+        "packages": [
+          "wmm"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/775#issuecomment-7021406904",
-        "date": "2026-11-19"
+        "date": "2026-11-19",
+        "packages": [
+          "grumpy"
+        ]
       }
     ]
   },
@@ -3581,7 +5354,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/553#issuecomment-1250959076",
-        "date": "2022-09-19"
+        "date": "2022-09-19",
+        "packages": [
+          "dataset"
+        ]
       }
     ]
   },
@@ -3591,7 +5367,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/659#issuecomment-2482059470",
-        "date": "2024-11-18"
+        "date": "2024-11-18",
+        "packages": [
+          "fireexposuR"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/752#issuecomment-4974433480",
+        "date": "2026-07-14",
+        "packages": [
+          "metasurvey"
+        ]
       }
     ]
   },
@@ -3601,7 +5387,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/287#issuecomment-487374751",
-        "date": "2019-04-28"
+        "date": "2019-04-28",
+        "packages": [
+          "MtreeRing"
+        ]
       }
     ]
   },
@@ -3611,11 +5400,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/115#issuecomment-308699222",
-        "date": "2017-06-15"
+        "date": "2017-06-15",
+        "packages": [
+          "roadoi"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/195#issuecomment-371829557",
-        "date": "2018-03-09"
+        "date": "2018-03-09",
+        "packages": [
+          "suppdata"
+        ]
       }
     ]
   },
@@ -3625,7 +5420,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/395#issuecomment-746784728",
-        "date": "2020-12-16"
+        "date": "2020-12-16",
+        "packages": [
+          "osmextract"
+        ]
       }
     ]
   },
@@ -3635,7 +5433,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/233#issuecomment-643235673",
-        "date": "2020-06-12"
+        "date": "2020-06-12",
+        "packages": [
+          "taxlist"
+        ]
       }
     ]
   },
@@ -3645,11 +5446,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/264#issuecomment-452390625",
-        "date": "2019-01-08"
+        "date": "2019-01-08",
+        "packages": [
+          "ramlegacy"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/284#issuecomment-480078647",
-        "date": "2019-04-04"
+        "date": "2019-04-04",
+        "packages": [
+          "cde"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/428#issuecomment-789207902",
+        "date": "2021-03-02",
+        "packages": [
+          "dataaimsr"
+        ]
       }
     ]
   },
@@ -3659,7 +5473,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/568#issuecomment-1436327280",
-        "date": "2023-02-20"
+        "date": "2023-02-20",
+        "packages": [
+          "ohun"
+        ]
       }
     ]
   },
@@ -3669,7 +5486,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/598#issuecomment-1832968340",
-        "date": "2023-11-30"
+        "date": "2023-11-30",
+        "packages": [
+          "weatherOz"
+        ]
       }
     ]
   },
@@ -3679,11 +5499,18 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/284#issuecomment-484999013",
-        "date": "2019-04-19"
+        "date": "2019-04-19",
+        "packages": [
+          "cde"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/401#issuecomment-754186112",
-        "date": "2021-01-04"
+        "date": "2021-01-04",
+        "packages": [
+          "tarchetypes",
+          "targets"
+        ]
       }
     ]
   },
@@ -3693,7 +5520,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/763#issuecomment-4697761588",
-        "date": "2026-06-13"
+        "date": "2026-06-13",
+        "packages": [
+          "EpiStrainDynamics"
+        ]
       }
     ]
   },
@@ -3703,7 +5533,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/556#issuecomment-1369469742",
-        "date": "2023-01-03"
+        "date": "2023-01-03",
+        "packages": [
+          "dfms"
+        ]
       }
     ]
   },
@@ -3713,7 +5546,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/195#issuecomment-372372090",
-        "date": "2018-03-12"
+        "date": "2018-03-12",
+        "packages": [
+          "suppdata"
+        ]
       }
     ]
   },
@@ -3723,11 +5559,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/486#issuecomment-1008708506",
-        "date": "2022-01-10"
+        "date": "2022-01-10",
+        "packages": [
+          "gittargets"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/642#issuecomment-2238886129",
-        "date": "2024-07-19"
+        "date": "2024-07-19",
+        "packages": [
+          "eDNAjoint"
+        ]
       }
     ]
   },
@@ -3737,27 +5579,52 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/17#issuecomment-116782430",
-        "date": "2015-06-29"
+        "date": "2015-06-29",
+        "packages": [
+          "rotl"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/10#issuecomment-148854448",
-        "date": "2015-10-16"
+        "date": "2015-10-16",
+        "packages": [
+          "stplanr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/28#issuecomment-201015322",
-        "date": "2016-03-24"
+        "date": "2016-03-24",
+        "packages": [
+          "rgeospatialquality"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/124#issuecomment-319798217",
-        "date": "2017-08-02"
+        "date": "2017-08-02",
+        "packages": [
+          "bib2df"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/373#issuecomment-673753322",
+        "date": "2020-08-14",
+        "packages": [
+          "SymbiotaR2"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/463#issuecomment-949779801",
-        "date": "2021-10-22"
+        "date": "2021-10-22",
+        "packages": [
+          "cffr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/660#issuecomment-2737661049",
-        "date": "2025-03-19"
+        "date": "2025-03-19",
+        "packages": [
+          "forcis"
+        ]
       }
     ]
   },
@@ -3767,15 +5634,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/87#issuecomment-272673260",
-        "date": "2017-01-15"
+        "date": "2017-01-15",
+        "packages": [
+          "visdat"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/243#issuecomment-414011263",
-        "date": "2018-08-17"
+        "date": "2018-08-17",
+        "packages": [
+          "colocr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/261#issuecomment-441508293",
-        "date": "2018-11-26"
+        "date": "2018-11-26",
+        "packages": [
+          "DataSpaceR"
+        ]
       }
     ]
   },
@@ -3785,7 +5661,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/741#issuecomment-4118226239",
-        "date": "2026-03-24"
+        "date": "2026-03-24",
+        "packages": [
+          "logolink"
+        ]
       }
     ]
   },
@@ -3795,7 +5674,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/559#issuecomment-1420752820",
-        "date": "2023-02-07"
+        "date": "2023-02-07",
+        "packages": [
+          "concstats"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "shandiya",
+    "name": "Shandiya Balasubramaniam",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/785#issuecomment-5806466814",
+        "date": "2026-09-24",
+        "packages": [
+          "nert"
+        ]
       }
     ]
   },
@@ -3805,7 +5700,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/185#issuecomment-366535862",
-        "date": "2018-02-18"
+        "date": "2018-02-18",
+        "packages": [
+          "hydroscoper"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/356#issuecomment-738321532",
+        "date": "2020-12-09",
+        "packages": [
+          "circle"
+        ]
       }
     ]
   },
@@ -3814,8 +5719,18 @@
     "name": "Sheila",
     "reviews": [
       {
+        "url": "https://github.com/ropensci/software-review/issues/590#issuecomment-1606138219",
+        "date": "2023-06-25",
+        "packages": [
+          "mregions2"
+        ]
+      },
+      {
         "url": "https://github.com/ropensci/software-review/issues/658#issuecomment-2510378080",
-        "date": "2024-12-02"
+        "date": "2024-12-02",
+        "packages": [
+          "mbquartR"
+        ]
       }
     ]
   },
@@ -3825,7 +5740,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/659#issuecomment-2557858010",
-        "date": "2024-12-20"
+        "date": "2024-12-20",
+        "packages": [
+          "fireexposuR"
+        ]
       }
     ]
   },
@@ -3835,7 +5753,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/728#issuecomment-3778298123",
-        "date": "2026-01-21"
+        "date": "2026-01-21",
+        "packages": [
+          "Athlytics"
+        ]
       }
     ]
   },
@@ -3845,7 +5766,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/704#issuecomment-4033414777",
-        "date": "2026-03-10"
+        "date": "2026-03-10",
+        "packages": [
+          "priorsense"
+        ]
       }
     ]
   },
@@ -3855,7 +5779,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/172#issuecomment-368403247",
-        "date": "2018-02-26"
+        "date": "2018-02-26",
+        "packages": [
+          "coinmarketcapr"
+        ]
       }
     ]
   },
@@ -3865,7 +5792,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/6#issuecomment-91702935",
-        "date": "2015-04-10"
+        "date": "2015-04-10",
+        "packages": [
+          "rrlite"
+        ]
       }
     ]
   },
@@ -3875,7 +5805,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/114#issuecomment-318153231",
-        "date": "2017-07-26"
+        "date": "2017-07-26",
+        "packages": [
+          "cyphr"
+        ]
       }
     ]
   },
@@ -3885,11 +5818,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/492#issuecomment-1010488630",
-        "date": "2022-01-12"
+        "date": "2022-01-12",
+        "packages": [
+          "gbifdb"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/663#issuecomment-2487486356",
-        "date": "2024-11-20"
+        "date": "2024-11-20",
+        "packages": [
+          "rredlist"
+        ]
       }
     ]
   },
@@ -3899,7 +5838,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/698#issuecomment-2929323136",
-        "date": "2025-06-02"
+        "date": "2025-06-02",
+        "packages": [
+          "PFW"
+        ]
       }
     ]
   },
@@ -3909,7 +5851,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/222#issuecomment-401840072",
-        "date": "2018-07-02"
+        "date": "2018-07-02",
+        "packages": [
+          "epubr"
+        ]
       }
     ]
   },
@@ -3919,7 +5864,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/416#issuecomment-781539128",
-        "date": "2021-02-18"
+        "date": "2021-02-18",
+        "packages": [
+          "terrainr"
+        ]
       }
     ]
   },
@@ -3929,15 +5877,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/207#issuecomment-387224205",
-        "date": "2018-05-07"
+        "date": "2018-05-07",
+        "packages": [
+          "rppo"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/218#issuecomment-406727601",
-        "date": "2018-07-20"
+        "date": "2018-07-20",
+        "packages": [
+          "infx"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/426#issuecomment-803681050",
-        "date": "2021-03-21"
+        "date": "2021-03-21",
+        "packages": [
+          "dataspice"
+        ]
       }
     ]
   },
@@ -3947,7 +5904,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/595#issuecomment-1658535279",
-        "date": "2023-07-31"
+        "date": "2023-07-31",
+        "packages": [
+          "rangr"
+        ]
       }
     ]
   },
@@ -3957,7 +5917,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/714#issuecomment-3146555712",
-        "date": "2025-08-02"
+        "date": "2025-08-02",
+        "packages": [
+          "openFDA"
+        ]
       }
     ]
   },
@@ -3967,7 +5930,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/521#issuecomment-1100715168",
-        "date": "2022-04-16"
+        "date": "2022-04-16",
+        "packages": [
+          "unifir"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "TanguyBarthelemy",
+    "name": "Tanguy Barthelemy",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/709#issuecomment-3836476185",
+        "date": "2026-02-02",
+        "packages": [
+          "reviser"
+        ]
       }
     ]
   },
@@ -3977,17 +5956,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/95#issuecomment-288040371",
-        "date": "2017-03-21"
+        "date": "2017-03-21",
+        "packages": [
+          "lingtypology"
+        ]
       }
     ]
   },
   {
-    "github": "statsmaths",
+    "github": "taylor-arnold",
     "name": "Taylor Arnold",
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/120#issuecomment-309288846",
-        "date": "2017-06-18"
+        "date": "2017-06-18",
+        "packages": [
+          "bittrex"
+        ]
       }
     ]
   },
@@ -3997,7 +5982,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/92#issuecomment-285137772",
-        "date": "2017-03-08"
+        "date": "2017-03-08",
+        "packages": [
+          "wordVectors"
+        ]
       }
     ]
   },
@@ -4007,11 +5995,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/45#issuecomment-232009513",
-        "date": "2016-07-12"
+        "date": "2016-07-12",
+        "packages": [
+          "monkeylearn"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/201#issuecomment-371750012",
-        "date": "2018-03-09"
+        "date": "2018-03-09",
+        "packages": [
+          "ess"
+        ]
       }
     ]
   },
@@ -4021,11 +6015,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/262#issuecomment-448226972",
-        "date": "2018-12-18"
+        "date": "2018-12-18",
+        "packages": [
+          "nlrx"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/332#issuecomment-523800538",
-        "date": "2019-08-22"
+        "date": "2019-08-22",
+        "packages": [
+          "rmangal"
+        ]
       }
     ]
   },
@@ -4035,7 +6035,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/56#issuecomment-234017233",
-        "date": "2016-07-20"
+        "date": "2016-07-20",
+        "packages": [
+          "ezknitr"
+        ]
       }
     ]
   },
@@ -4045,7 +6048,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/174#issuecomment-363258405",
-        "date": "2018-02-05"
+        "date": "2018-02-05",
+        "packages": [
+          "tidync"
+        ]
       }
     ]
   },
@@ -4055,7 +6061,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/185#issuecomment-363928653",
-        "date": "2018-02-07"
+        "date": "2018-02-07",
+        "packages": [
+          "hydroscoper"
+        ]
       }
     ]
   },
@@ -4065,7 +6074,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/566#issuecomment-1467178633",
-        "date": "2023-03-14"
+        "date": "2023-03-14",
+        "packages": [
+          "predictNMB"
+        ]
       }
     ]
   },
@@ -4075,15 +6087,25 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/94#issuecomment-283799109",
-        "date": "2017-03-02"
+        "date": "2017-03-02",
+        "packages": [
+          "charlatan"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/401#issuecomment-756246001",
-        "date": "2021-01-07"
+        "date": "2021-01-07",
+        "packages": [
+          "tarchetypes",
+          "targets"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/730#issuecomment-3720857961",
-        "date": "2026-01-07"
+        "date": "2026-01-07",
+        "packages": [
+          "ernest"
+        ]
       }
     ]
   },
@@ -4093,7 +6115,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/685#issuecomment-2966106515",
-        "date": "2025-06-12"
+        "date": "2025-06-12",
+        "packages": [
+          "SSARP"
+        ]
       }
     ]
   },
@@ -4103,19 +6128,44 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/29#issuecomment-202509439",
-        "date": "2016-03-28"
+        "date": "2016-03-28",
+        "packages": [
+          "rebi"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/130#issuecomment-322058010",
-        "date": "2017-08-13"
+        "date": "2017-08-13",
+        "packages": [
+          "codemetar"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/214#issuecomment-395287639",
-        "date": "2018-06-07"
+        "date": "2018-06-07",
+        "packages": [
+          "skynet"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/290#issuecomment-488776017",
-        "date": "2019-05-02"
+        "date": "2019-05-02",
+        "packages": [
+          "tidypmc"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "TransGirlCodes",
+    "name": "TRΛNS-GIRL.C0DΞS",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/onboarding/issues/212#issuecomment-392789129",
+        "date": "2018-05-29",
+        "packages": [
+          "phylogram"
+        ]
       }
     ]
   },
@@ -4125,11 +6175,30 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/115#issuecomment-305503360",
-        "date": "2017-06-01"
+        "date": "2017-06-01",
+        "packages": [
+          "roadoi"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/380#issuecomment-650730349",
-        "date": "2020-06-28"
+        "date": "2020-06-28",
+        "packages": [
+          "medrxivr"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "lamtung16",
+    "name": "Tung L Nguyen",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/692#issuecomment-2956099128",
+        "date": "2025-06-09",
+        "packages": [
+          "hdcuremodels"
+        ]
       }
     ]
   },
@@ -4139,7 +6208,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/192#issuecomment-368083209",
-        "date": "2018-02-23"
+        "date": "2018-02-23",
+        "packages": [
+          "qualtRics"
+        ]
       }
     ]
   },
@@ -4149,7 +6221,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/743#issuecomment-4461050473",
-        "date": "2026-05-15"
+        "date": "2026-05-15",
+        "packages": [
+          "RAMEN"
+        ]
       }
     ]
   },
@@ -4159,7 +6234,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/575#issuecomment-1566746683",
-        "date": "2023-05-29"
+        "date": "2023-05-29",
+        "packages": [
+          "pangoling"
+        ]
       }
     ]
   },
@@ -4168,12 +6246,18 @@
     "name": "Verena Praher",
     "reviews": [
       {
-        "url": "https://github.com/ropensci/onboarding/issues/112#issuecomment-303023248",
-        "date": "2017-05-22"
+        "url": "https://github.com/ropensci/onboarding/issues/112#issuecomment-303462505",
+        "date": "2017-05-23",
+        "packages": [
+          "patentsview"
+        ]
       },
       {
         "url": "https://github.com/ropensci/onboarding/issues/224#issuecomment-401610301",
-        "date": "2018-07-01"
+        "date": "2018-07-01",
+        "packages": [
+          "arkdb"
+        ]
       }
     ]
   },
@@ -4183,7 +6267,11 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/599#issuecomment-1936698026",
-        "date": "2024-02-09"
+        "date": "2024-02-09",
+        "packages": [
+          "agroclimatico",
+          "agromet"
+        ]
       }
     ]
   },
@@ -4193,7 +6281,23 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/620#issuecomment-2000346572",
-        "date": "2024-03-15"
+        "date": "2024-03-15",
+        "packages": [
+          "karel"
+        ]
+      }
+    ]
+  },
+  {
+    "github": "BroVic",
+    "name": "Victor Ordu",
+    "reviews": [
+      {
+        "url": "https://github.com/ropensci/software-review/issues/626#issuecomment-2384109536",
+        "date": "2024-09-30",
+        "packages": [
+          "gigs"
+        ]
       }
     ]
   },
@@ -4203,7 +6307,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/360#issuecomment-633133455",
-        "date": "2020-05-23"
+        "date": "2020-05-23",
+        "packages": [
+          "mcbette"
+        ]
       }
     ]
   },
@@ -4213,11 +6320,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/619#issuecomment-1875919666",
-        "date": "2024-01-03"
+        "date": "2024-01-03",
+        "packages": [
+          "quadkeyr"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/732#issuecomment-3985657285",
-        "date": "2026-03-02"
+        "date": "2026-03-02",
+        "packages": [
+          "ActiGlobe"
+        ]
       }
     ]
   },
@@ -4227,7 +6340,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/571#issuecomment-1406660259",
-        "date": "2023-01-27"
+        "date": "2023-01-27",
+        "packages": [
+          "waywiser"
+        ]
       }
     ]
   },
@@ -4237,7 +6353,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/485#issuecomment-1064345329",
-        "date": "2022-03-10"
+        "date": "2022-03-10",
+        "packages": [
+          "ReLTER"
+        ]
       }
     ]
   },
@@ -4247,7 +6366,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/212#issuecomment-388705955",
-        "date": "2018-05-14"
+        "date": "2018-05-14",
+        "packages": [
+          "phylogram"
+        ]
       }
     ]
   },
@@ -4257,7 +6379,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/521#issuecomment-1110187724",
-        "date": "2022-04-26"
+        "date": "2022-04-26",
+        "packages": [
+          "unifir"
+        ]
       }
     ]
   },
@@ -4267,15 +6392,24 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/230#issuecomment-401647335",
-        "date": "2018-07-02"
+        "date": "2018-07-02",
+        "packages": [
+          "DataPackageR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/327#issuecomment-536078591",
-        "date": "2019-09-27"
+        "date": "2019-09-27",
+        "packages": [
+          "Rclean"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/706#issuecomment-3097915075",
-        "date": "2025-07-21"
+        "date": "2025-07-21",
+        "packages": [
+          "rixpress"
+        ]
       }
     ]
   },
@@ -4285,7 +6419,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/292#issuecomment-489447591",
-        "date": "2019-05-05"
+        "date": "2019-05-05",
+        "packages": [
+          "citesdb"
+        ]
       }
     ]
   },
@@ -4295,7 +6432,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/765#issuecomment-4769658018",
-        "date": "2026-06-22"
+        "date": "2026-06-22",
+        "packages": [
+          "ciecl"
+        ]
+      },
+      {
+        "url": "https://github.com/ropensci/software-review/issues/752#issuecomment-4974433480",
+        "date": "2026-07-14",
+        "packages": [
+          "metasurvey"
+        ]
       }
     ]
   },
@@ -4305,7 +6452,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/674#issuecomment-2597655892",
-        "date": "2025-01-17"
+        "date": "2025-01-17",
+        "packages": [
+          "mapmetadata"
+        ]
       }
     ]
   },
@@ -4315,7 +6465,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/627#issuecomment-2037644081",
-        "date": "2024-04-04"
+        "date": "2024-04-04",
+        "packages": [
+          "dendroNetwork"
+        ]
       }
     ]
   },
@@ -4325,7 +6478,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/178#issuecomment-364270840",
-        "date": "2018-02-08"
+        "date": "2018-02-08",
+        "packages": [
+          "oneKP"
+        ]
       }
     ]
   },
@@ -4335,7 +6491,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/608#issuecomment-1879736435",
-        "date": "2024-01-06"
+        "date": "2024-01-06",
+        "packages": [
+          "rgeeExtra"
+        ]
       }
     ]
   },
@@ -4345,11 +6504,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/onboarding/issues/187#issuecomment-372158820",
-        "date": "2018-03-11"
+        "date": "2018-03-11",
+        "packages": [
+          "phylotaR"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/359#issuecomment-645586474",
-        "date": "2020-06-17"
+        "date": "2020-06-17",
+        "packages": [
+          "BaseSet"
+        ]
       }
     ]
   },
@@ -4359,11 +6524,17 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/325#issuecomment-527114388",
-        "date": "2019-09-02"
+        "date": "2019-09-02",
+        "packages": [
+          "photosearcher"
+        ]
       },
       {
         "url": "https://github.com/ropensci/software-review/issues/684#issuecomment-2726993486",
-        "date": "2025-03-15"
+        "date": "2025-03-15",
+        "packages": [
+          "gtexr"
+        ]
       }
     ]
   },
@@ -4373,7 +6544,10 @@
     "reviews": [
       {
         "url": "https://github.com/ropensci/software-review/issues/674#issuecomment-2619400647",
-        "date": "2025-01-28"
+        "date": "2025-01-28",
+        "packages": [
+          "mapmetadata"
+        ]
       }
     ]
   }
