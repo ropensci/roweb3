@@ -6,7 +6,7 @@ author:
 date: "2026-12-17"
 tags:
   - newsletter
-description:
+description: Welcome Mauro, 2025-2026 Champions cohort wrap-up, Yani fellowship, new packages and package news
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
@@ -63,7 +63,10 @@ Now let's dive into the activity at and around rOpenSci!
 
 ## rOpenSci HQ
 
-Welcome aboard [Mauro Lepore](https://ropensci.org/author/mauro-lepore/) as our new Peer Review Manager!  Mauro is a long-running contributor to the rOpenSci community, as a Software Peer-Review editor and editor-in-chief, and Champions program instructor and mentor.
+### Welcome Mauro!
+
+Welcome aboard [Mauro Lepore](/author/mauro-lepore/) as our new Peer Review Manager!  
+Mauro is a long-running contributor to the rOpenSci community, as a Software Peer-Review editor and editor-in-chief, and Champions program instructor and mentor.
 
 ### rOpenSci Champions Program: 2025–2026 Cohort Wrap-up
 
@@ -91,6 +94,7 @@ Stay tuned for more rOpenSci stories.
 
 As we approach the end of the year, we want to thank all authors, reviewers, and
 editors for your contributions to [software peer review](/software-review/). 
+Note that our [software-review page](/software-review/) now has walls of fame listing all reviewers and authors! :medal:
 We've learned a lot, and we'll now take a short break. 
 We'll pause work on new submissions on December 18, 2026, 
 and we'll resume on January 4, 2027.
