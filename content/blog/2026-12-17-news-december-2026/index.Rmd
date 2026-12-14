@@ -63,6 +63,8 @@ Now let's dive into the activity at and around rOpenSci!
 
 ## rOpenSci HQ
 
+Welcome aboard [Mauro Lepore](https://ropensci.org/author/mauro-lepore/) as our new Peer Review Manager!  Mauro is a long-running contributor to the rOpenSci community, as a Software Peer-Review editor and editor-in-chief, and Champions program instructor and mentor.
+
 ### rOpenSci Champions Program: 2025–2026 Cohort Wrap-up
 
 As the 2025–2026 Champions cohort comes to a close, we've published a blog post highlighting the activities, learning experiences, and achievements throughout the program. The post offers a look back at the cohort's journey, the projects developed by Champions, and the community activities that brought participants together.
