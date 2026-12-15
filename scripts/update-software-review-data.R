@@ -552,8 +552,6 @@ guest_submissions <- guest_submissions[
   !guest_submissions$submission %in% submission_urls[no_submission_date],
 ]
 
-guest_logins <- guest_submissions$github[!duplicated(tolower(guest_submissions$github))]
-
 # Authors ----
 author_login_by_record_id <- setNames(
   sub("^@", "", vapply(author_records, field_value, "", authors_fields[["github"]])),
@@ -660,9 +658,11 @@ profile_name <- function(login) {
   }
 }
 
-reviewer_keys <- unique(tolower(reviews$github))
-reviewers <- lapply(reviewer_keys, function(key) {
-  own_reviews <- reviews[tolower(reviews$github) == key, ]
+# People ----
+# The rows of each person, logins being case-insensitive.
+rows_by_person <- function(rows) unname(split(rows, tolower(rows$github)))
+
+reviewers <- lapply(rows_by_person(reviews), function(own_reviews) {
   own_reviews <- own_reviews[order(own_reviews$date, own_reviews$review_url), ]
   login <- own_reviews$github[[1]]
   list(
@@ -683,28 +683,23 @@ reviewers <- lapply(reviewer_keys, function(key) {
 })
 
 issue_number <- function(url) as.integer(sub(".*/issues/", "", url))
-guest_editors <- lapply(guest_logins, function(login) {
-  own_submissions <- unique(
-    guest_submissions$submission[tolower(guest_submissions$github) == tolower(login)]
-  )
+guest_editors <- lapply(rows_by_person(guest_submissions), function(own_submissions) {
+  login <- own_submissions$github[[1]]
+  urls <- unique(own_submissions$submission)
   list(
     github = login,
     name = profile_name(login),
-    submissions = lapply(
-      own_submissions[order(issue_number(own_submissions))],
-      \(url) {
-        list(
-          url = url,
-          date = submission_dates[[url]],
-          packages = package_names(url, approved_packages)
-        )
-      }
-    )
+    submissions = lapply(urls[order(issue_number(urls))], function(url) {
+      list(
+        url = url,
+        date = submission_dates[[url]],
+        packages = package_names(url, approved_packages)
+      )
+    })
   )
 })
 
-authors <- lapply(unique(tolower(authorships$github)), function(key) {
-  own_packages <- authorships[tolower(authorships$github) == key, ]
+authors <- lapply(rows_by_person(authorships), function(own_packages) {
   own_packages <- own_packages[
     order(own_packages$date, own_packages$submission, own_packages$package),
   ]
