@@ -261,31 +261,33 @@ if (file.exists(output_path)) {
   }
 }
 
-# The review comment or, for a review written as an issue, the issue: its
-# author and creation date. Fetched once per run (memoised in memory only,
-# never cached across runs: authors are checked for renamed accounts).
-fetch_review_item <- memoise::memoise(function(review_url) {
+# The comment or issue at `url` on GitHub: its author and creation date, both
+# "" if it does not exist (any longer). Memoised in memory only, for this run:
+# authors are checked for renamed accounts.
+fetch_github_item <- memoise::memoise(function(url) {
   parts <- regmatches(
-    review_url,
+    url,
     regexec(
       "github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)(#issuecomment-([0-9]+))?",
-      review_url
+      url
     )
   )[[1]]
-  is_comment <- nzchar(parts[[6]])
+  owner <- parts[[2]]
+  repo <- parts[[3]]
+  comment_id <- parts[[6]]
   github_item <- tryCatch(
-    if (is_comment) {
+    if (nzchar(comment_id)) {
       gh::gh(
         "GET /repos/{owner}/{repo}/issues/comments/{comment_id}",
-        owner = parts[[2]],
-        repo = parts[[3]],
-        comment_id = parts[[6]]
+        owner = owner,
+        repo = repo,
+        comment_id = comment_id
       )
     } else {
       gh::gh(
         "GET /repos/{owner}/{repo}/issues/{issue_number}",
-        owner = parts[[2]],
-        repo = parts[[3]],
+        owner = owner,
+        repo = repo,
         issue_number = parts[[4]]
       )
     },
@@ -307,7 +309,7 @@ for (i in which(reviews$date == "")) {
   reviews$date[[i]] <- if (url %in% names(known_dates)) {
     known_dates[[url]]
   } else {
-    fetch_review_item(url)$date
+    fetch_github_item(url)$date
   }
 }
 
@@ -324,7 +326,7 @@ reviews <- reviews[!no_date, ]
 # Reviewer logins ----
 review_authors <- vapply(
   reviews$review_url,
-  \(url) fetch_review_item(url)$author,
+  \(url) fetch_github_item(url)$author,
   "",
   USE.NAMES = FALSE
 )
@@ -540,24 +542,6 @@ if (file.exists(guest_editors_path)) {
     }
   }
 }
-
-issue_date <- function(issue_url) {
-  parts <- regmatches(
-    issue_url,
-    regexec("github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)", issue_url)
-  )[[1]]
-  issue <- tryCatch(
-    gh::gh(
-      "GET /repos/{owner}/{repo}/issues/{issue_number}",
-      owner = parts[[2]],
-      repo = parts[[3]],
-      issue_number = parts[[4]]
-    ),
-    error = function(e) NULL
-  )
-  if (is.null(issue)) "" else substr(issue$created_at, 1, 10)
-}
-
 submission_urls <- unique(guest_submissions$submission)
 submission_dates <- vapply(
   submission_urls,
@@ -567,7 +551,7 @@ submission_dates <- vapply(
     } else if (url %in% names(known_submission_dates)) {
       known_submission_dates[[url]]
     } else {
-      issue_date(url)
+      fetch_github_item(url)$date
     }
   },
   ""
