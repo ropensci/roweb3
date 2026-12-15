@@ -47,7 +47,7 @@ Stay tuned for more rOpenSci stories.
 
 ### Software peer review
 
-As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). Note that our [software-review page](/software-review/) now has walls of fame listing all reviewers and authors! :medal: We've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and we'll resume on January 4, 2027.
+As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). Note that our [software-review page](/software-review/) now has walls of fame listing all reviewers and authors! :trophy: We've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and we'll resume on January 4, 2027.
 
 ### Bioconductor 3.24 builds on R-Universe
 
