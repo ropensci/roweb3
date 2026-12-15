@@ -97,7 +97,7 @@ reviews_written_by_others <- c(
 # "6/approved-gold-v0.2".
 approved_label_pattern <- "^6/approved"
 
-output_path <- "data/software-review/reviewers.json"
+reviewers_path <- "data/software-review/reviewers.json"
 guest_editors_path <- "data/software-review/guest-editors.json"
 authors_path <- "data/software-review/authors.json"
 script_path <- "scripts/update-software-review-data.R"
@@ -267,8 +267,8 @@ reviews$date <- substr(reviews$date, 1, 10)
 
 # Dates ----
 known_dates <- character()
-if (file.exists(output_path)) {
-  for (reviewer in jsonlite::read_json(output_path)) {
+if (file.exists(reviewers_path)) {
+  for (reviewer in jsonlite::read_json(reviewers_path)) {
     for (review in reviewer$reviews) {
       known_dates[[review$url]] <- review$date
     }
@@ -723,43 +723,32 @@ authors <- lapply(unique(tolower(authorships$github)), function(key) {
   )
 })
 
-# Sort by name, ignoring case and accents ----
+# Write, sorted by name (ignoring case and accents) ----
 sort_key <- function(x) tolower(iconv(x, "UTF-8", "ASCII//TRANSLIT", sub = ""))
-sort_by_name <- function(people) {
+write_people <- function(people, path) {
   names_and_logins <- vapply(
     people,
     \(person) paste(sort_key(person$name), tolower(person$github)),
     ""
   )
-  people[order(names_and_logins, method = "radix")]
+  dir.create(dirname(path), showWarnings = FALSE, recursive = TRUE)
+  jsonlite::write_json(
+    people[order(names_and_logins, method = "radix")],
+    path,
+    auto_unbox = TRUE,
+    pretty = TRUE
+  )
 }
 
-# Write ----
-dir.create(dirname(output_path), showWarnings = FALSE, recursive = TRUE)
-jsonlite::write_json(
-  sort_by_name(reviewers),
-  output_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
-)
+write_people(reviewers, reviewers_path)
 cli::cli_inform(
-  "{length(reviewers)} reviewers, {nrow(reviews)} reviews written to {.file {output_path}}."
+  "{length(reviewers)} reviewers, {nrow(reviews)} reviews written to {.file {reviewers_path}}."
 )
-jsonlite::write_json(
-  sort_by_name(guest_editors),
-  guest_editors_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
-)
+write_people(guest_editors, guest_editors_path)
 cli::cli_inform(
   "{length(guest_editors)} guest editors, {nrow(guest_submissions)} submissions written to {.file {guest_editors_path}}."
 )
-jsonlite::write_json(
-  sort_by_name(authors),
-  authors_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
-)
+write_people(authors, authors_path)
 cli::cli_inform(
   "{length(authors)} authors, {nrow(authorships)} packages written to {.file {authors_path}}."
 )
