@@ -138,7 +138,18 @@ fetch_records <- function(
       httr2::req_perform() |>
       tryCatch(
         httr2_http_403 = table_not_found,
-        httr2_http_404 = table_not_found
+        httr2_http_404 = table_not_found,
+        # Any other failure: invalid token (401), server or network error.
+        httr2_error = \(e) {
+          cli::cli_abort(
+            c(
+              "Could not read the Airtable table {.val {table}}.",
+              i = "Check the {.envvar AIRTABLE_ID} and {.envvar AIRTABLE_API_KEY} environment variables."
+            ),
+            parent = e,
+            call = NULL
+          )
+        }
       ) |>
       httr2::resp_body_json()
     records <- c(records, response$records)
