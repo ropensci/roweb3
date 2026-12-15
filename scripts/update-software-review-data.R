@@ -145,7 +145,7 @@ fetch_records <- function(
     offset <- response$offset
     if (is.null(offset)) break
   }
-  message(length(records), " rows in the Airtable table ", table)
+  cli::cli_inform("{length(records)} rows in the Airtable table {.val {table}}.")
 
   seen_fields <- unique(unlist(lapply(records, \(record) names(record$fields))))
   missing_fields <- setdiff(fields, seen_fields)
@@ -726,12 +726,8 @@ jsonlite::write_json(
   auto_unbox = TRUE,
   pretty = TRUE
 )
-message(
-  length(reviewers),
-  " reviewers, ",
-  nrow(reviews),
-  " reviews written to ",
-  output_path
+cli::cli_inform(
+  "{length(reviewers)} reviewers, {nrow(reviews)} reviews written to {.file {output_path}}."
 )
 jsonlite::write_json(
   sort_by_name(guest_editors),
@@ -739,12 +735,8 @@ jsonlite::write_json(
   auto_unbox = TRUE,
   pretty = TRUE
 )
-message(
-  length(guest_editors),
-  " guest editors, ",
-  nrow(guest_submissions),
-  " submissions written to ",
-  guest_editors_path
+cli::cli_inform(
+  "{length(guest_editors)} guest editors, {nrow(guest_submissions)} submissions written to {.file {guest_editors_path}}."
 )
 jsonlite::write_json(
   sort_by_name(authors),
@@ -752,10 +744,6 @@ jsonlite::write_json(
   auto_unbox = TRUE,
   pretty = TRUE
 )
-message(
-  length(authors),
-  " authors, ",
-  nrow(authorships),
-  " packages written to ",
-  authors_path
+cli::cli_inform(
+  "{length(authors)} authors, {nrow(authorships)} packages written to {.file {authors_path}}."
 )
