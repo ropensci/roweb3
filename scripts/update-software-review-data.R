@@ -96,24 +96,19 @@ reviews_written_by_others <- c(
 output_path <- "data/software-review/reviewers.json"
 guest_editors_path <- "data/software-review/guest-editors.json"
 authors_path <- "data/software-review/authors.json"
+script_path <- "scripts/update-software-review-data.R"
+
+if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
+  cli::cli_abort(
+    "Set the {.envvar AIRTABLE_ID} and {.envvar AIRTABLE_API_KEY} environment variables."
+  )
+}
+
+# Helpers ----
+# cli shortens vectors of more than 20 values in messages: show them all.
+all_values <- function(x) cli::cli_vec(x, list("vec-trunc" = Inf))
 
 # Airtable records ----
-if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  stop("Set the AIRTABLE_ID and AIRTABLE_API_KEY environment variables.")
-}
-
-table_not_found <- function(table) {
-  function(e) {
-    stop(
-      sprintf(
-        "Airtable table %s not found (or not readable with this token). Update the table names at the top of scripts/update-software-review-data.R.",
-        dQuote(table, FALSE)
-      ),
-      call. = FALSE
-    )
-  }
-}
-
 # Fails the run for a field found in no record: Airtable leaves empty fields
 # out of each record, so such a field is probably misnamed.
 fetch_records <- function(
@@ -122,6 +117,16 @@ fetch_records <- function(
   base_id = Sys.getenv("AIRTABLE_ID"),
   token = Sys.getenv("AIRTABLE_API_KEY")
 ) {
+  table_not_found <- function(e) {
+    cli::cli_abort(
+      c(
+        "Airtable table {.val {table}} not found (or not readable with this token).",
+        i = "Update the table names at the top of {.file {script_path}}."
+      ),
+      parent = e,
+      call = NULL
+    )
+  }
   records <- list()
   offset <- NULL
   repeat {
@@ -132,8 +137,8 @@ fetch_records <- function(
       httr2::req_retry(max_tries = 3) |>
       httr2::req_perform() |>
       tryCatch(
-        httr2_http_403 = table_not_found(table),
-        httr2_http_404 = table_not_found(table)
+        httr2_http_403 = table_not_found,
+        httr2_http_404 = table_not_found
       ) |>
       httr2::resp_body_json()
     records <- c(records, response$records)
@@ -145,15 +150,11 @@ fetch_records <- function(
   seen_fields <- unique(unlist(lapply(records, \(record) names(record$fields))))
   missing_fields <- setdiff(fields, seen_fields)
   if (length(missing_fields) > 0) {
-    stop(
-      sprintf(
-        "Field(s) %s not found in the Airtable table %s. Fields found: %s. Update the field names at the top of scripts/update-software-review-data.R.",
-        toString(missing_fields),
-        table,
-        toString(sort(seen_fields))
-      ),
-      call. = FALSE
-    )
+    cli::cli_abort(c(
+      "{cli::qty(length(missing_fields))}Field{?s} {.field {missing_fields}} not found in the Airtable table {.val {table}}.",
+      i = "Fields found: {.field {all_values(sort(seen_fields))}}.",
+      i = "Update the field names at the top of {.file {script_path}}."
+    ))
   }
   records
 }
@@ -239,10 +240,9 @@ if (any(no_login)) {
 reviews <- reviews[reviews$github != "" & reviews$review_url != "", ]
 reviews$github <- sub("^@", "", reviews$github)
 if (any(grepl("^rec[A-Za-z0-9]{14}$", reviews$github))) {
-  stop(sprintf(
-    "The field %s of the Airtable table %s contains record IDs (linked records), not GitHub logins. Update the field names at the top of scripts/update-software-review-data.R.",
-    reviewers_fields[["github"]],
-    reviewers_table
+  cli::cli_abort(c(
+    "The field {.field {reviewers_fields[['github']]}} of the Airtable table {.val {reviewers_table}} contains record IDs (linked records), not GitHub logins.",
+    i = "Update the field names at the top of {.file {script_path}}."
   ))
 }
 reviews <- reviews[
@@ -462,13 +462,10 @@ approved_keys <- as.character(unlist(lapply(software_review_issues, \(issue) {
   if (any(grepl(approved_label_pattern, label_names))) issue$number
 })))
 if (length(approved_keys) == 0) {
-  stop(
-    sprintf(
-      "No issue of ropensci/software-review has a label matching %s. Update approved_label_pattern in scripts/update-software-review-data.R.",
-      dQuote(approved_label_pattern, FALSE)
-    ),
-    call. = FALSE
-  )
+  cli::cli_abort(c(
+    "No issue of ropensci/software-review has a label matching {.val {approved_label_pattern}}.",
+    i = "Update {.code approved_label_pattern} in {.file {script_path}}."
+  ))
 }
 approved_without_package <- setdiff(approved_keys, packages$key)
 if (length(approved_without_package) > 0) {
@@ -648,10 +645,8 @@ fetch_profile_names <- function(logins) {
     # Renamed or deleted accounts are not found: the fallbacks apply.
     errors <- Filter(\(error) !identical(error$type, "NOT_FOUND"), response$errors)
     if (length(errors) > 0) {
-      stop(
-        "GitHub GraphQL error when fetching profile names: ",
-        errors[[1]]$message,
-        call. = FALSE
+      cli::cli_abort(
+        "GitHub GraphQL error when fetching profile names: {errors[[1]]$message}"
       )
     }
     vapply(
