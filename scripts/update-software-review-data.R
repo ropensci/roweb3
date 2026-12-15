@@ -49,6 +49,11 @@
 #   deadname someone. Without a profile name (or with one that is only the
 #   login, e.g. "obrl_soil" for obrl-soil), the name field of the reviewers
 #   table is shown if it has letters, and without that the GitHub login.
+# - GitHub rate limit: the workflow's GITHUB_TOKEN allows 1,000 REST requests
+#   per hour. A run makes one per review (for its author), one per new guest-editor
+#   submission and one per 100 issues of ropensci/software-review; names are
+#   fetched 100 people per GraphQL query. If GitHub refuses a request (e.g.
+#   rate limit), the run fails rather than skipping reviews.
 
 # Airtable table and field names ----
 reviews_table <- "reviews"
@@ -628,22 +633,52 @@ authorships <- authorships[
 ]
 
 # Names ----
-# Memoised in memory, for this run only, so that people who are reviewers,
-# guest editors or authors at once are fetched once. Logins are case-insensitive.
-fetch_profile_name <- memoise::memoise(function(lowercase_login) {
-  profile <- tryCatch(
-    gh::gh("GET /users/{username}", username = lowercase_login),
-    error = function(e) NULL
-  )
-  trimws(profile$name %||% "")
-})
+# The names of GitHub profiles, by lowercase login ("" without a name or a
+# profile), 100 logins per GraphQL query: one REST request per person would
+# exceed the rate limit of the workflow's GITHUB_TOKEN.
+fetch_profile_names <- function(logins) {
+  batches <- split(logins, ceiling(seq_along(logins) / 100))
+  names_by_batch <- lapply(batches, function(batch) {
+    variables <- setNames(as.list(batch), paste0("login", seq_along(batch)))
+    query <- sprintf(
+      "query(%s) { %s }",
+      toString(sprintf("$%s: String!", names(variables))),
+      paste(
+        sprintf("%s: user(login: $%s) { name }", names(variables), names(variables)),
+        collapse = " "
+      )
+    )
+    response <- gh::gh_gql(query, variables = variables)
+    # Renamed or deleted accounts are not found: the fallbacks apply.
+    errors <- Filter(\(error) !identical(error$type, "NOT_FOUND"), response$errors)
+    if (length(errors) > 0) {
+      stop(
+        "GitHub GraphQL error when fetching profile names: ",
+        errors[[1]]$message,
+        call. = FALSE
+      )
+    }
+    vapply(
+      names(variables),
+      \(alias) trimws(response$data[[alias]]$name %||% ""),
+      ""
+    )
+  })
+  setNames(as.character(unlist(names_by_batch, use.names = FALSE)), logins)
+}
+github_name_by_login <- fetch_profile_names(unique(tolower(c(
+  reviews$github,
+  guest_submissions$github,
+  authorships$github
+))))
+
 # Spaces count: "Roman Flury" is a name, even for the login romanflury.
 only_login <- function(name, login) {
   normalize <- \(x) chartr("_", "-", tolower(x))
   normalize(name) == normalize(login)
 }
 profile_name <- function(login) {
-  github_name <- fetch_profile_name(tolower(login))
+  github_name <- github_name_by_login[[tolower(login)]]
   airtable_name <- airtable_name_by_login[tolower(login)]
   if (nzchar(github_name) && !only_login(github_name, login)) {
     github_name
