@@ -93,6 +93,10 @@ reviews_written_by_others <- c(
   "https://github.com/ropensci/software-review/issues/752#issuecomment-4974433480"
 )
 
+# The label of approved submissions: "6/approved", or a variant such as
+# "6/approved-gold-v0.2".
+approved_label_pattern <- "^6/approved"
+
 output_path <- "data/software-review/reviewers.json"
 guest_editors_path <- "data/software-review/guest-editors.json"
 authors_path <- "data/software-review/authors.json"
@@ -441,9 +445,7 @@ if (any(incomplete_packages)) {
 packages <- packages[!incomplete_packages & !legacy_packages, ]
 
 # Reviews name their package whatever its status. Authors and guest editors
-# only get approved packages: those whose issue has a "6/approved" label, or a
-# variant such as "6/approved-gold-v0.2".
-approved_label_pattern <- "^6/approved"
+# only get approved packages.
 software_review_issues <- gh::gh(
   "GET /repos/ropensci/software-review/issues",
   state = "all",
