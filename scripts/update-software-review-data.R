@@ -302,7 +302,10 @@ fetch_github_item <- memoise::memoise(function(url) {
       )
     },
     http_error_404 = \(e) NULL,
-    http_error_410 = \(e) NULL
+    http_error_410 = \(e) NULL,
+    error = \(e) {
+      cli::cli_abort("Could not fetch {.url {url}} from GitHub.", parent = e, call = NULL)
+    }
   )
   if (is.null(github_item)) {
     list(author = "", date = "")
