@@ -231,10 +231,8 @@ reviews$review_url <- ifelse(
 
 no_login <- reviews$github == "" & reviews$review_url != ""
 if (any(no_login)) {
-  warning(
-    "Review(s) without a reviewer GitHub login in Airtable, skipped: ",
-    toString(reviews$review_url[no_login]),
-    call. = FALSE
+  cli::cli_warn(
+    "Review{?s} without a reviewer GitHub login in Airtable, skipped: {.url {all_values(reviews$review_url[no_login])}}."
   )
 }
 reviews <- reviews[reviews$github != "" & reviews$review_url != "", ]
@@ -317,10 +315,8 @@ for (i in which(reviews$date == "")) {
 
 no_date <- reviews$date == ""
 if (any(no_date)) {
-  warning(
-    "Review(s) without a date in Airtable whose GitHub comment could not be found, skipped: ",
-    toString(reviews$review_url[no_date]),
-    call. = FALSE
+  cli::cli_warn(
+    "Review{?s} without a date in Airtable whose GitHub comment could not be found, skipped: {.url {all_values(reviews$review_url[no_date])}}."
   )
 }
 reviews <- reviews[!no_date, ]
@@ -334,30 +330,25 @@ review_authors <- vapply(
 )
 not_fetched <- review_authors == ""
 if (any(not_fetched)) {
-  warning(
-    "Review(s) whose GitHub comment (or issue) could not be fetched, so their reviewer login was not checked: ",
-    toString(reviews$review_url[not_fetched]),
-    call. = FALSE
+  cli::cli_warn(
+    "Review{?s} whose GitHub comment (or issue) could not be found, so the reviewer login was not checked: {.url {all_values(reviews$review_url[not_fetched])}}."
   )
 }
 login_mismatch <- !not_fetched &
   tolower(review_authors) != tolower(reviews$github) &
   !reviews$review_url %in% reviews_written_by_others
 if (any(login_mismatch)) {
-  warning(
-    sprintf(
-      "Review(s) written on GitHub by another account than the reviewer login in Airtable (renamed, reclaimed or deleted account, or wrong reviewer): %s. Find each review in the Airtable table reviews; if the GitHub author is the reviewer, update the github field of that reviewer in the Airtable table %s, and check its name field for an outdated name.",
-      # Only the current GitHub author: the Airtable login can be a deadname,
-      # and the logs of the weekly workflow are public.
-      toString(sprintf(
-        "%s (written by GitHub user %s)",
-        reviews$review_url[login_mismatch],
-        dQuote(review_authors[login_mismatch], FALSE)
-      )),
-      reviewers_table
-    ),
-    call. = FALSE
+  # Only the current GitHub author: the Airtable login can be a deadname,
+  # and the logs of the weekly workflow are public.
+  mismatches <- sprintf(
+    "%s (written by GitHub user \"%s\")",
+    reviews$review_url[login_mismatch],
+    review_authors[login_mismatch]
   )
+  cli::cli_warn(c(
+    "{cli::qty(length(mismatches))}Review{?s} written on GitHub by another account than the reviewer login in Airtable (renamed, reclaimed or deleted account, or wrong reviewer): {all_values(mismatches)}.",
+    i = "Find each review in the Airtable table {.val {reviews_table}}; if the GitHub author is the reviewer, update the {.field {reviewers_fields[['github']]}} field of that reviewer in the Airtable table {.val {reviewers_table}}, and check its {.field {reviewers_fields[['name']]}} field for an outdated name."
+  ))
 }
 
 # Packages ----
@@ -403,14 +394,8 @@ reviews$linked_package_name[is.na(reviews$linked_package_name)] <- ""
 unlinked_issue_reviews <- submission_key(reviews$review_url) == "" &
   reviews$linked_package_name == ""
 if (any(unlinked_issue_reviews)) {
-  warning(
-    sprintf(
-      "Review(s) outside ropensci/software-review not linked to a package in the %s field of the Airtable table %s, shown without a package name: %s",
-      reviews_fields[["package"]],
-      reviews_table,
-      toString(reviews$review_url[unlinked_issue_reviews])
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{cli::qty(sum(unlinked_issue_reviews))}Review{?s} outside ropensci/software-review not linked to a package in the {.field {reviews_fields[['package']]}} field of the Airtable table {.val {reviews_table}}, shown without a package name: {.url {all_values(reviews$review_url[unlinked_issue_reviews])}}."
   )
 }
 
@@ -435,13 +420,8 @@ legacy_packages <- packages$key == "" & packages$date == ""
 incomplete_packages <- !legacy_packages &
   (packages$name == "" | packages$key == "" | packages$date == "")
 if (any(incomplete_packages)) {
-  warning(
-    sprintf(
-      "Row(s) of the Airtable table %s without a package name, a ropensci/software-review issue URL or a submission date, skipped: %s",
-      packages_table,
-      toString(dQuote(packages$name[incomplete_packages], FALSE))
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{cli::qty(sum(incomplete_packages))}Row{?s} of the Airtable table {.val {packages_table}} without a package name, a ropensci/software-review issue URL or a submission date, skipped: {.val {all_values(packages$name[incomplete_packages])}}."
   )
 }
 packages <- packages[!incomplete_packages & !legacy_packages, ]
@@ -469,16 +449,12 @@ if (length(approved_keys) == 0) {
 }
 approved_without_package <- setdiff(approved_keys, packages$key)
 if (length(approved_without_package) > 0) {
-  warning(
-    sprintf(
-      "Approved submission(s) missing from the Airtable table %s, so their package names and authors are not shown: %s",
-      packages_table,
-      toString(paste0(
-        "https://github.com/ropensci/software-review/issues/",
-        sort(as.integer(approved_without_package))
-      ))
-    ),
-    call. = FALSE
+  missing_urls <- paste0(
+    "https://github.com/ropensci/software-review/issues/",
+    sort(as.integer(approved_without_package))
+  )
+  cli::cli_warn(
+    "{cli::qty(length(missing_urls))}Approved submission{?s} missing from the Airtable table {.val {packages_table}}, so their package names and authors are not shown: {.url {all_values(missing_urls)}}."
   )
 }
 all_packages <- packages
@@ -519,13 +495,8 @@ guest_submissions <- data.frame(
 )
 incomplete <- guest_submissions$github == "" | guest_submissions$submission == ""
 if (any(incomplete)) {
-  warning(
-    sprintf(
-      "%d row(s) of the Airtable table %s without a guest editor GitHub login or a submission URL, skipped.",
-      sum(incomplete),
-      guest_editors_table
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{sum(incomplete)} row{?s} of the Airtable table {.val {guest_editors_table}} without a guest editor GitHub login or a submission URL, skipped."
   )
 }
 guest_submissions <- guest_submissions[!incomplete, ]
@@ -557,10 +528,8 @@ submission_dates <- vapply(
 )
 no_submission_date <- submission_dates == ""
 if (any(no_submission_date)) {
-  warning(
-    "Submission(s) whose GitHub issue could not be found, skipped: ",
-    toString(submission_urls[no_submission_date]),
-    call. = FALSE
+  cli::cli_warn(
+    "Submission{?s} whose GitHub issue could not be found, skipped: {.url {all_values(submission_urls[no_submission_date])}}."
   )
 }
 guest_submissions <- guest_submissions[
@@ -603,22 +572,17 @@ authorships <- do.call(
 # cell are not GitHub logins.
 invalid_login <- !grepl("^[A-Za-z0-9][A-Za-z0-9-]*$", authorships$github)
 if (any(invalid_login)) {
-  warning(
-    sprintf(
-      "Author(s) whose %s field in the Airtable table %s is not a GitHub login, skipped, for the package(s): %s. Find them in the %s field of these packages.",
-      authors_fields[["github"]],
-      authors_table,
-      # The cell itself is not shown: it can hold a name (e.g. pasted template
-      # text), and the logs of the weekly workflow are public.
-      toString(unique(sprintf(
-        "%s (%s)",
-        authorships$package[invalid_login],
-        authorships$submission[invalid_login]
-      ))),
-      toString(packages_fields[c("author", "other_authors")])
-    ),
-    call. = FALSE
-  )
+  # The cell itself is not shown: it can hold a name (e.g. pasted template
+  # text), and the logs of the weekly workflow are public.
+  invalid_packages <- unique(sprintf(
+    "%s (%s)",
+    authorships$package[invalid_login],
+    authorships$submission[invalid_login]
+  ))
+  cli::cli_warn(c(
+    "{cli::qty(sum(invalid_login))}Author{?s} whose {.field {authors_fields[['github']]}} field in the Airtable table {.val {authors_table}} is not a GitHub login, skipped, for the {cli::qty(length(invalid_packages))}package{?s}: {all_values(invalid_packages)}.",
+    i = "Find them in the {.field {packages_fields[c('author', 'other_authors')]}} fields of these packages."
+  ))
 }
 authorships <- authorships[!invalid_login, ]
 authorships <- authorships[
