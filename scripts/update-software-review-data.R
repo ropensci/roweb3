@@ -442,7 +442,7 @@ if (any(incomplete_packages)) {
     "{cli::qty(sum(incomplete_packages))}Row{?s} of the Airtable table {.val {packages_table}} without a package name, a ropensci/software-review issue URL or a submission date, skipped: {.val {all_values(packages$name[incomplete_packages])}}."
   )
 }
-packages <- packages[!incomplete_packages & !legacy_packages, ]
+complete_packages <- packages[!incomplete_packages & !legacy_packages, ]
 
 # Reviews name their package whatever its status. Authors and guest editors
 # only get approved packages.
@@ -463,7 +463,7 @@ if (length(approved_keys) == 0) {
     i = "Update {.code approved_label_pattern} in {.file {script_path}}."
   ))
 }
-approved_without_package <- setdiff(approved_keys, packages$key)
+approved_without_package <- setdiff(approved_keys, complete_packages$key)
 if (length(approved_without_package) > 0) {
   missing_urls <- paste0(
     "https://github.com/ropensci/software-review/issues/",
@@ -473,14 +473,13 @@ if (length(approved_without_package) > 0) {
     "{cli::qty(length(missing_urls))}Approved submission{?s} missing from the Airtable table {.val {packages_table}}, so their package names and authors are not shown: {.url {all_values(missing_urls)}}."
   )
 }
-all_packages <- packages
-packages <- packages[packages$key %in% approved_keys, ]
+approved_packages <- complete_packages[complete_packages$key %in% approved_keys, ]
 
 # Several packages can share a submission, e.g. agroclimatico and agromet.
-package_names <- function(url, from = packages) {
-  as.list(sort(unique(from$name[from$key == submission_key(url)])))
+package_names <- function(url, packages) {
+  as.list(sort(unique(packages$name[packages$key == submission_key(url)])))
 }
-package_date <- function(url) {
+package_date <- function(url, packages) {
   dates <- packages$date[packages$key == submission_key(url)]
   if (length(dates) == 0) "" else min(dates)
 }
@@ -532,8 +531,9 @@ submission_urls <- unique(guest_submissions$submission)
 submission_dates <- vapply(
   submission_urls,
   \(url) {
-    if (nzchar(package_date(url))) {
-      package_date(url)
+    approved_date <- package_date(url, approved_packages)
+    if (nzchar(approved_date)) {
+      approved_date
     } else if (url %in% names(known_submission_dates)) {
       known_submission_dates[[url]]
     } else {
@@ -570,17 +570,17 @@ author_ids_by_package_id <- setNames(
 )
 authorships <- do.call(
   rbind,
-  lapply(seq_len(nrow(packages)), function(i) {
-    author_ids <- author_ids_by_package_id[[packages$record_id[[i]]]]
+  lapply(seq_len(nrow(approved_packages)), function(i) {
+    author_ids <- author_ids_by_package_id[[approved_packages$record_id[[i]]]]
     data.frame(
       github = unname(ifelse(
         author_ids %in% names(author_login_by_record_id),
         author_login_by_record_id[author_ids],
         ""
       )),
-      submission = rep(packages$submission[[i]], length(author_ids)),
-      date = rep(packages$date[[i]], length(author_ids)),
-      package = rep(packages$name[[i]], length(author_ids))
+      submission = rep(approved_packages$submission[[i]], length(author_ids)),
+      date = rep(approved_packages$date[[i]], length(author_ids)),
+      package = rep(approved_packages$name[[i]], length(author_ids))
     )
   })
 )
@@ -675,7 +675,7 @@ reviewers <- lapply(reviewer_keys, function(key) {
         packages = if (nzchar(own_reviews$linked_package_name[[i]])) {
           list(own_reviews$linked_package_name[[i]])
         } else {
-          package_names(own_reviews$submission[[i]], from = all_packages)
+          package_names(own_reviews$submission[[i]], complete_packages)
         }
       )
     })
@@ -696,7 +696,7 @@ guest_editors <- lapply(guest_logins, function(login) {
         list(
           url = url,
           date = submission_dates[[url]],
-          packages = package_names(url)
+          packages = package_names(url, approved_packages)
         )
       }
     )
