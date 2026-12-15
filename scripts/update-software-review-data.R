@@ -112,6 +112,23 @@ if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY")
 # cli shortens vectors of more than 20 values in messages: show them all.
 all_values <- function(x) cli::cli_vec(x, list("vec-trunc" = Inf))
 
+# The dates of the reviews or submissions (`items`) of a JSON file of
+# data/software-review, by URL.
+known_dates <- function(path, items) {
+  if (!file.exists(path)) {
+    return(character())
+  }
+  entries <- unlist(
+    lapply(jsonlite::read_json(path), \(person) person[[items]]),
+    recursive = FALSE
+  )
+  # Older versions of guest-editors.json have URLs without dates.
+  entries <- Filter(\(entry) is.list(entry) && nzchar(entry$date %||% ""), entries)
+  urls <- vapply(entries, \(entry) entry$url, "")
+  dates <- setNames(vapply(entries, \(entry) entry$date, ""), urls)
+  dates[!duplicated(urls, fromLast = TRUE)]
+}
+
 # Airtable records ----
 # Fails the run for a field found in no record: Airtable leaves empty fields
 # out of each record, so such a field is probably misnamed.
@@ -266,14 +283,7 @@ reviews <- reviews[
 reviews$date <- substr(reviews$date, 1, 10)
 
 # Dates ----
-known_dates <- character()
-if (file.exists(reviewers_path)) {
-  for (reviewer in jsonlite::read_json(reviewers_path)) {
-    for (review in reviewer$reviews) {
-      known_dates[[review$url]] <- review$date
-    }
-  }
-}
+known_review_dates <- known_dates(reviewers_path, "reviews")
 
 # The comment or issue at `url` on GitHub: its author and creation date, both
 # "" if it does not exist (any longer). Memoised in memory only, for this run:
@@ -324,8 +334,8 @@ fetch_github_item <- memoise::memoise(function(url) {
 
 for (i in which(reviews$date == "")) {
   url <- reviews$review_url[[i]]
-  reviews$date[[i]] <- if (url %in% names(known_dates)) {
-    known_dates[[url]]
+  reviews$date[[i]] <- if (url %in% names(known_review_dates)) {
+    known_review_dates[[url]]
   } else {
     fetch_github_item(url)$date
   }
@@ -516,17 +526,7 @@ if (any(incomplete)) {
 }
 guest_submissions <- guest_submissions[!incomplete, ]
 
-known_submission_dates <- character()
-if (file.exists(guest_editors_path)) {
-  for (guest_editor in jsonlite::read_json(guest_editors_path)) {
-    for (submission in guest_editor$submissions) {
-      # Older versions of the file have URLs without dates.
-      if (is.list(submission) && nzchar(submission$date %||% "")) {
-        known_submission_dates[[submission$url]] <- submission$date
-      }
-    }
-  }
-}
+known_submission_dates <- known_dates(guest_editors_path, "submissions")
 submission_urls <- unique(guest_submissions$submission)
 submission_dates <- vapply(
   submission_urls,
