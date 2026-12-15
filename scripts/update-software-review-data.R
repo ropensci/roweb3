@@ -114,8 +114,11 @@ table_not_found <- function(table) {
   }
 }
 
+# Fails the run for a field found in no record: Airtable leaves empty fields
+# out of each record, so such a field is probably misnamed.
 fetch_records <- function(
   table,
+  fields,
   base_id = Sys.getenv("AIRTABLE_ID"),
   token = Sys.getenv("AIRTABLE_API_KEY")
 ) {
@@ -138,12 +141,7 @@ fetch_records <- function(
     if (is.null(offset)) break
   }
   message(length(records), " rows in the Airtable table ", table)
-  records
-}
 
-# Airtable leaves empty fields out of each record:
-# a field absent from all records is probably misnamed.
-check_fields <- function(records, fields, table) {
   seen_fields <- unique(unlist(lapply(records, \(record) names(record$fields))))
   missing_fields <- setdiff(fields, seen_fields)
   if (length(missing_fields) > 0) {
@@ -157,6 +155,7 @@ check_fields <- function(records, fields, table) {
       call. = FALSE
     )
   }
+  records
 }
 
 # Linked records and lookup fields come as lists: keep the first value.
@@ -168,16 +167,11 @@ field_values <- function(record, field) {
   trimws(as.character(unlist(record$fields[[field]])))
 }
 
-review_records <- fetch_records(reviews_table)
-check_fields(review_records, reviews_fields, reviews_table)
-reviewer_records <- fetch_records(reviewers_table)
-check_fields(reviewer_records, reviewers_fields, reviewers_table)
-guest_editor_records <- fetch_records(guest_editors_table)
-check_fields(guest_editor_records, guest_editors_fields, guest_editors_table)
-package_records <- fetch_records(packages_table)
-check_fields(package_records, packages_fields, packages_table)
-author_records <- fetch_records(authors_table)
-check_fields(author_records, authors_fields, authors_table)
+review_records <- fetch_records(reviews_table, reviews_fields)
+reviewer_records <- fetch_records(reviewers_table, reviewers_fields)
+guest_editor_records <- fetch_records(guest_editors_table, guest_editors_fields)
+package_records <- fetch_records(packages_table, packages_fields)
+author_records <- fetch_records(authors_table, authors_fields)
 
 login_by_record_id <- setNames(
   vapply(reviewer_records, field_value, "", reviewers_fields[["github"]]),
