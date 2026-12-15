@@ -42,6 +42,7 @@ jobs:
             any::gh
             any::jsonlite
             any::memoise
+            any::purrr
 
       - name: Update the software-review data from Airtable
         env:

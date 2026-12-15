@@ -506,7 +506,7 @@ guest_submissions <- guest_submissions[
 ]
 
 # Authors ----
-author_ids <- Map(c, approved_packages$author, approved_packages$other_authors)
+author_ids <- purrr::map2(approved_packages$author, approved_packages$other_authors, c)
 authorships <- data.frame(
   github = lookup(unlist(author_ids), author_rows, "github"),
   submission = rep(approved_packages$submission, lengths(author_ids)),
