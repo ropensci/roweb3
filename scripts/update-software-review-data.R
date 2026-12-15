@@ -122,24 +122,6 @@ first_match <- function(values, pattern) {
   )
 }
 
-# The dates of the reviews or submissions (`items`) of a JSON file of
-# data/software-review, by URL.
-known_dates <- function(path, items) {
-  if (!file.exists(path)) {
-    return(character())
-  }
-  entries <- unlist(
-    lapply(jsonlite::read_json(path), \(person) person[[items]]),
-    recursive = FALSE
-  )
-  # Older versions of guest-editors.json have URLs without dates.
-  entries <- Filter(\(entry) is.list(entry) && nzchar(entry$date %||% ""), entries)
-  urls <- vapply(entries, \(entry) entry$url, "")
-  dates <- setNames(vapply(entries, \(entry) entry$date, ""), urls)
-  dates[!duplicated(urls, fromLast = TRUE)]
-}
-
-# Airtable records ----
 # Fails the run for a field found in no record: Airtable leaves empty fields
 # out of each record, so such a field is probably misnamed.
 fetch_records <- function(
@@ -210,6 +192,71 @@ field_values <- function(record, field) {
   trimws(as.character(unlist(record$fields[[field]])))
 }
 
+# The comment or issue at `url` on GitHub: its author and creation date, both
+# "" if it does not exist (any longer). Memoised in memory only, for this run:
+# authors are checked for renamed accounts.
+fetch_github_item <- memoise::memoise(function(url) {
+  parts <- regmatches(
+    url,
+    regexec(
+      "github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)(#issuecomment-([0-9]+))?",
+      url
+    )
+  )[[1]]
+  owner <- parts[[2]]
+  repo <- parts[[3]]
+  comment_id <- parts[[6]]
+  github_item <- tryCatch(
+    if (nzchar(comment_id)) {
+      gh::gh(
+        "GET /repos/{owner}/{repo}/issues/comments/{comment_id}",
+        owner = owner,
+        repo = repo,
+        comment_id = comment_id
+      )
+    } else {
+      gh::gh(
+        "GET /repos/{owner}/{repo}/issues/{issue_number}",
+        owner = owner,
+        repo = repo,
+        issue_number = parts[[4]]
+      )
+    },
+    http_error_404 = \(e) NULL,
+    http_error_410 = \(e) NULL,
+    error = \(e) {
+      cli::cli_abort("Could not fetch {.url {url}} from GitHub.", parent = e, call = NULL)
+    }
+  )
+  if (is.null(github_item)) {
+    list(author = "", date = "")
+  } else {
+    list(
+      # A deleted account shows as "ghost".
+      author = github_item$user$login %||% "ghost",
+      date = substr(github_item$created_at, 1, 10)
+    )
+  }
+})
+
+# The dates of the reviews or submissions (`items`) of a JSON file of
+# data/software-review, by URL.
+known_dates <- function(path, items) {
+  if (!file.exists(path)) {
+    return(character())
+  }
+  entries <- unlist(
+    lapply(jsonlite::read_json(path), \(person) person[[items]]),
+    recursive = FALSE
+  )
+  # Older versions of guest-editors.json have URLs without dates.
+  entries <- Filter(\(entry) is.list(entry) && nzchar(entry$date %||% ""), entries)
+  urls <- vapply(entries, \(entry) entry$url, "")
+  dates <- setNames(vapply(entries, \(entry) entry$date, ""), urls)
+  dates[!duplicated(urls, fromLast = TRUE)]
+}
+
+# Airtable records ----
 review_records <- fetch_records(reviews_table, reviews_fields)
 reviewer_records <- fetch_records(reviewers_table, reviewers_fields)
 guest_editor_records <- fetch_records(guest_editors_table, guest_editors_fields)
@@ -286,53 +333,6 @@ reviews$date <- substr(reviews$date, 1, 10)
 
 # Dates ----
 known_review_dates <- known_dates(reviewers_path, "reviews")
-
-# The comment or issue at `url` on GitHub: its author and creation date, both
-# "" if it does not exist (any longer). Memoised in memory only, for this run:
-# authors are checked for renamed accounts.
-fetch_github_item <- memoise::memoise(function(url) {
-  parts <- regmatches(
-    url,
-    regexec(
-      "github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)(#issuecomment-([0-9]+))?",
-      url
-    )
-  )[[1]]
-  owner <- parts[[2]]
-  repo <- parts[[3]]
-  comment_id <- parts[[6]]
-  github_item <- tryCatch(
-    if (nzchar(comment_id)) {
-      gh::gh(
-        "GET /repos/{owner}/{repo}/issues/comments/{comment_id}",
-        owner = owner,
-        repo = repo,
-        comment_id = comment_id
-      )
-    } else {
-      gh::gh(
-        "GET /repos/{owner}/{repo}/issues/{issue_number}",
-        owner = owner,
-        repo = repo,
-        issue_number = parts[[4]]
-      )
-    },
-    http_error_404 = \(e) NULL,
-    http_error_410 = \(e) NULL,
-    error = \(e) {
-      cli::cli_abort("Could not fetch {.url {url}} from GitHub.", parent = e, call = NULL)
-    }
-  )
-  if (is.null(github_item)) {
-    list(author = "", date = "")
-  } else {
-    list(
-      # A deleted account shows as "ghost".
-      author = github_item$user$login %||% "ghost",
-      date = substr(github_item$created_at, 1, 10)
-    )
-  }
-})
 
 for (i in which(reviews$date == "")) {
   url <- reviews$review_url[[i]]
