@@ -98,9 +98,7 @@ guest_editors_path <- "data/software-review/guest-editors.json"
 authors_path <- "data/software-review/authors.json"
 
 # Airtable records ----
-airtable_id <- Sys.getenv("AIRTABLE_ID")
-airtable_key <- Sys.getenv("AIRTABLE_API_KEY")
-if (!nzchar(airtable_id) || !nzchar(airtable_key)) {
+if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
   stop("Set the AIRTABLE_ID and AIRTABLE_API_KEY environment variables.")
 }
 
@@ -116,14 +114,18 @@ table_not_found <- function(table) {
   }
 }
 
-fetch_records <- function(table) {
+fetch_records <- function(
+  table,
+  base_id = Sys.getenv("AIRTABLE_ID"),
+  token = Sys.getenv("AIRTABLE_API_KEY")
+) {
   records <- list()
   offset <- NULL
   repeat {
     response <- httr2::request("https://api.airtable.com/v0") |>
-      httr2::req_url_path_append(airtable_id, table) |>
+      httr2::req_url_path_append(base_id, table) |>
       httr2::req_url_query(pageSize = 100, offset = offset) |>
-      httr2::req_auth_bearer_token(airtable_key) |>
+      httr2::req_auth_bearer_token(token) |>
       httr2::req_retry(max_tries = 3) |>
       httr2::req_perform() |>
       tryCatch(
