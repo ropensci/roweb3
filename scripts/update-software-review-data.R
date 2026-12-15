@@ -112,6 +112,16 @@ if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY")
 # cli shortens vectors of more than 20 values in messages: show them all.
 all_values <- function(x) cli::cli_vec(x, list("vec-trunc" = Inf))
 
+# The first match of `pattern` in each of `values`, "" without a match.
+first_match <- function(values, pattern) {
+  url_match <- regexpr(pattern, values, perl = TRUE)
+  ifelse(
+    url_match > 0,
+    substring(values, url_match, url_match + attr(url_match, "match.length") - 1),
+    ""
+  )
+}
+
 # The dates of the reviews or submissions (`items`) of a JSON file of
 # data/software-review, by URL.
 known_dates <- function(path, items) {
@@ -245,14 +255,6 @@ reviews <- data.frame(
 # Review URLs come in several shapes, e.g. "[<review-url>](https://...)"
 # or with trailing characters: keep the comment URL itself or, for a review
 # written as an issue of another ropensci repository, the issue URL.
-first_match <- function(values, pattern) {
-  url_match <- regexpr(pattern, values, perl = TRUE)
-  ifelse(
-    url_match > 0,
-    substring(values, url_match, url_match + attr(url_match, "match.length") - 1),
-    ""
-  )
-}
 comment_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+#issuecomment-[0-9]+"
 review_issue_pattern <- "https://github\\.com/ropensci/(?!onboarding/|software-review/)[^/]+/issues/[0-9]+(?![0-9#])"
 reviews$review_url <- ifelse(
@@ -382,13 +384,9 @@ if (any(login_mismatch)) {
 # Packages ----
 # The submission issue, as "https://github.com/ropensci/<repo>/issues/<number>",
 # and its number, the key that matches reviews and submissions to packages.
-submission_issue_url <- function(value) {
-  pattern <- "https://github\\.com/ropensci/(onboarding|software-review)/issues/[0-9]+"
-  url_match <- regmatches(value, regexpr(pattern, value))
-  if (length(url_match) == 0) "" else url_match
-}
+submission_issue_pattern <- "https://github\\.com/ropensci/(onboarding|software-review)/issues/[0-9]+"
 submission_key <- function(url) {
-  vapply(url, \(one_url) sub(".*/issues/", "", submission_issue_url(one_url)), "", USE.NAMES = FALSE)
+  sub(".*/issues/", "", first_match(url, submission_issue_pattern))
 }
 
 # A review written as an issue of another repository gets the submission of
@@ -396,7 +394,10 @@ submission_key <- function(url) {
 submission_by_package_id <- setNames(
   vapply(
     package_records,
-    \(record) submission_issue_url(field_value(record, packages_fields[["submission"]])),
+    \(record) first_match(
+      field_value(record, packages_fields[["submission"]]),
+      submission_issue_pattern
+    ),
     ""
   ),
   vapply(package_records, `[[`, "", "id")
@@ -432,7 +433,10 @@ packages <- data.frame(
   name = vapply(package_records, field_value, "", packages_fields[["name"]]),
   submission = vapply(
     package_records,
-    \(record) submission_issue_url(field_value(record, packages_fields[["submission"]])),
+    \(record) first_match(
+      field_value(record, packages_fields[["submission"]]),
+      submission_issue_pattern
+    ),
     ""
   ),
   date = substr(
@@ -503,20 +507,16 @@ linked_login <- function(record_id) {
   }
 }
 
-submission_url <- function(record) {
-  submission_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
-
-  value <- field_value(record, guest_editors_fields[["submission"]])
-  url_match <- regmatches(value, regexpr(submission_url_pattern, value))
-  if (length(url_match) == 0) "" else url_match
-}
 guest_submissions <- data.frame(
   github = vapply(
     guest_editor_records,
     \(record) linked_login(field_value(record, guest_editors_fields[["editor"]])),
     ""
   ),
-  submission = vapply(guest_editor_records, submission_url, "")
+  submission = first_match(
+    vapply(guest_editor_records, field_value, "", guest_editors_fields[["submission"]]),
+    "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
+  )
 )
 incomplete <- guest_submissions$github == "" | guest_submissions$submission == ""
 if (any(incomplete)) {
