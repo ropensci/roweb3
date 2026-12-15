@@ -291,7 +291,8 @@ fetch_github_item <- memoise::memoise(function(url) {
         issue_number = parts[[4]]
       )
     },
-    error = function(e) NULL
+    http_error_404 = \(e) NULL,
+    http_error_410 = \(e) NULL
   )
   if (is.null(github_item)) {
     list(author = "", date = "")
