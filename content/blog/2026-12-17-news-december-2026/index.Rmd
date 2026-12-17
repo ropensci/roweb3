@@ -6,7 +6,7 @@ author:
 date: "2026-12-17"
 tags:
   - newsletter
-description: Welcome Mauro, 2025-2026 Champions cohort wrap-up, Yani fellowship, new packages and package news
+description: Welcome Mauro, fundraising campaign, 2025-2026 Champions cohort wrap-up, Yani fellowship, new packages and package news
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
@@ -100,7 +100,7 @@ Stay tuned for more rOpenSci stories.
 
 As we approach the end of the year, we want to thank all authors, reviewers, and
 editors for your contributions to [software peer review](/software-review/). 
-As part of our efforts to highlight all the amazing people who contribute to this process, we've added 'walls of fame' to our [software-review page](/software-review/) listing all reviewers and authors!:trophy:
+As part of our efforts to highlight all the amazing people who contribute to this process, we've added 'walls of fame' to our [software-review page](/software-review/) listing all reviewers and authors! :trophy:
 
 It's been a good year over which we've learned a lot, and we'll now take a short break. 
 We'll pause work on new submissions on December 18, 2026, 
@@ -202,9 +202,6 @@ new <- dplyr::filter(
   !grepl("ropensci-archive\\/", url)
 )
 ```
-
-The following `r if(nrow(new)>1) english(nrow(new))` package`r if(nrow(new)>1) "s"` recently became a part of our software suite:
-
 ```{r}
 #| results: "asis"
 #| cache: true
@@ -303,9 +300,6 @@ text <- purrr::map_chr(
 cat(paste0(text, collapse = "\n\n"))
 ```
 
-Discover [more packages](/packages), read more about [Software Peer Review](/software-review).
-
-### New versions
 
 ```{r}
 #| label: news
@@ -591,7 +585,7 @@ parse_one_post <- function(path) {
     tech_note = "tech notes" %in% yaml$tags,
     socialImg = yaml$socialImg %||% "",
     socialAlt = yaml$socialAlt %||% "",
-    description = yaml$description %||% "",
+    description = trimws(yaml$description %||% ""),
     newsletter = "newsletter" %in% yaml$tags,
     slug = yaml$slug,
     dir = fs::path_dir(path),
@@ -784,7 +778,7 @@ It includes this great analogy on boundaries for open-source maintainers:
 Thanks for reading!
 If you want to get involved with rOpenSci, check out our [Contributing Guide](https://contributing.ropensci.org).
 This guide will help direct you to the right place, whether you want to make code contributions, non-code contributions, or contribute in other ways such as through sharing use cases.
-You can also support our work through [donations](/donate).
+You can also support our work through [donations](https://opentechftw.org/?initiative=56d8d867-71fe-4759-9009-d67b94474297).
 
 If you haven't subscribed to our newsletter yet, you can [do so through our signup form](/news/).
 Until it's time for our next newsletter, you can keep in touch with us through our [website](/), [Mastodon](https://hachyderm.io/@rOpenSci), or [LinkedIn](https://www.linkedin.com/company/ropensci/).

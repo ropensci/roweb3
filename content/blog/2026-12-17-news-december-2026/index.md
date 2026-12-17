@@ -6,11 +6,11 @@ author:
 date: "2026-12-17"
 tags:
   - newsletter
-description: Welcome Mauro, 2025-2026 Champions cohort wrap-up, Yani fellowship, new packages and package news
+description: Welcome Mauro, fundraising campaign, 2025-2026 Champions cohort wrap-up, Yani fellowship, new packages and package news
 params:
   last_newsletter: "2026-11-26"
   doi: "10.59350/wshhn-qp429"
-rmd_hash: 52ab6743d5d85d02
+rmd_hash: a9190f3dd9bb8902
 
 ---
 
@@ -24,6 +24,12 @@ Dear rOpenSci friends, it's time for our monthly news roundup! You can read this
 
 Welcome aboard [Mauro Lepore](/author/mauro-lepore/) as our new Peer Review Manager!  
 Mauro is a long-running contributor to the rOpenSci community, as a Software Peer-Review editor and editor-in-chief, and Champions program instructor and mentor.
+
+### #OpenTechFTW Year-End Fundraising Campaign
+
+rOpenSci is joining with other open-source software, hardware, and community groups for the [Open Tech FTW: Fund The Work](https://opentechftw.org/) year-end fundraising campaign. The community-led project aims to direct some of the extraordinary value of tech back to the people and projects that it is built on.
+
+Please contribute and share! Especially to your employer if your team builds on open source. Donors can split their contribution across projects, including rOpenSci, or give to the pooled fund. Appreciated stock, DAFs, and cash all accepted, and tax-deductible for 2026 if donated by December 31.
 
 ### rOpenSci Champions Program: 2025--2026 Cohort Wrap-up
 
@@ -47,11 +53,13 @@ Stay tuned for more rOpenSci stories.
 
 ### Software peer review
 
-As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). Note that our [software-review page](/software-review/) now has walls of fame listing all reviewers and authors! :trophy: We've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and we'll resume on January 4, 2027.
+As we approach the end of the year, we want to thank all authors, reviewers, and editors for your contributions to [software peer review](/software-review/). As part of our efforts to highlight all the amazing people who contribute to this process, we've added 'walls of fame' to our [software-review page](/software-review/) listing all reviewers and authors! :trophy:
+
+It's been a good year over which we've learned a lot, and we'll now take a short break. We'll pause work on new submissions on December 18, 2026, and will resume on January 4, 2027.
 
 ### Bioconductor 3.24 builds on R-Universe
 
-:dna: The [Bioconductor 3.24](https://bioconductor.org/news/bioc_3_24_release/) release last month marks another step in our collaboration, as Bioconductor continues to move its daily build, review and release workflows onto the R-Universe infrastructure we now share. New package submissions now go through the [BiocContributions](https://github.com/Bioconductor/BiocContributions) workflow, where GitHub Actions drives the review milestones and R-Universe is the build and check backend. Just before the release, the data experiment, workflow and book packages were added to both [bioc.r-universe.dev](https://bioc.r-universe.dev) (devel) and [bioc-release.r-universe.dev](https://bioc-release.r-universe.dev) (release), and Bioconductor is now testing the generation and propagation of source and binary packages through R-Universe. The [builds page](https://bioc-release.r-universe.dev/builds) shows BiocCheck and `R CMD check` results for every package in the release. Read more about the progress, and about Bioconductor's new best practices for data in packages, in the [Bioconductor R-universe Collaboration Update](https://blog.bioconductor.org/posts/2026-12-16-r-universe-collaboration-update/) on the Bioconductor blog.
+:dna: The [Bioconductor 3.24](https://bioconductor.org/news/bioc_3_24_release/) release last month marks another step in our collaboration, as Bioconductor continues to move its daily build, review, and release workflows onto the R-Universe infrastructure we now share. New package submissions now go through the [BiocContributions](https://github.com/Bioconductor/BiocContributions) workflow, where GitHub Actions drives the review milestones and R-Universe is the build and check backend. Just before the release, the data experiment, workflow and book packages were added to both [bioc.r-universe.dev](https://bioc.r-universe.dev) (devel) and [bioc-release.r-universe.dev](https://bioc-release.r-universe.dev) (release), and Bioconductor is now testing the generation and propagation of source and binary packages through R-Universe. The [builds page](https://bioc-release.r-universe.dev/builds) shows BiocCheck and `R CMD check` results for every package in the release. Read more about the progress, and about Bioconductor's new best practices for data in packages, in the [Bioconductor R-universe Collaboration Update](https://blog.bioconductor.org/posts/2026-12-16-r-universe-collaboration-update/) on the Bioconductor blog.
 
 ### useR! and LatinR join forces in Santiago, Chile, in 2027!
 
@@ -71,17 +79,11 @@ And remember, you can always cowork independently on work related to R, work on 
 
 ## Software :package:
 
-The following package recently became a part of our software suite:
-
-Discover [more packages](/packages), read more about [Software Peer Review](/software-review).
-
-### New versions
-
-The following twelve packages have had an update since the last newsletter: [tsbox](https://docs.ropensci.org/tsbox "Class-Agnostic Time Series") ([`v0.4.3`](https://github.com/ropensci/tsbox/releases/tag/v0.4.3)), [circle](https://docs.ropensci.org/circle "R Client Package for Circle CI") ([`v0.7.4`](https://github.com/ropensci/circle/releases/tag/v0.7.4)), [sits](https://docs.ropensci.org/sits "Satellite Image Time Series Analysis for Earth Observation Data Cubes") ([`v2.0.0`](https://github.com/e-sensing/sits/releases/tag/v2.0.0)), [spatsoc](https://docs.ropensci.org/spatsoc "Group Animal Relocation Data by Spatial and Temporal Relationship and Measure Intragroup Social Dynamics") ([`v0.2.14`](https://github.com/ropensci/spatsoc/releases/tag/v0.2.14)), [tidyhydat](https://docs.ropensci.org/tidyhydat "Extract and Tidy Canadian Hydrometric Data") ([`1.0.2`](https://github.com/ropensci/tidyhydat/releases/tag/1.0.2)), [prism](https://docs.ropensci.org/prism "Access Data from the Oregon State Prism Climate Project") ([`v0.4.0-beta.1`](https://github.com/ropensci/prism/releases/tag/v0.4.0-beta.1)), [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
+The following fourteen packages have had an update since the last newsletter: [DataSpaceR](https://docs.ropensci.org/DataSpaceR "Interface to the CAVD DataSpace") ([`v1.0.4`](https://github.com/ropensci/DataSpaceR/releases/tag/v1.0.4)), [brapiR2](https://docs.ropensci.org/brapiR2 "A Tidyverse-Native Client for the BrAPI v2 (Breeding API) Specification") ([`v0.2.2`](https://github.com/ropensci/brapiR2/releases/tag/v0.2.2)), [ckanr](https://docs.ropensci.org/ckanr "Client for the Comprehensive Knowledge Archive Network (CKAN)") ([`v1.0.0`](https://github.com/ropensci/ckanr/releases/tag/v1.0.0)), [tsbox](https://docs.ropensci.org/tsbox "Class-Agnostic Time Series") ([`v0.4.3`](https://github.com/ropensci/tsbox/releases/tag/v0.4.3)), [circle](https://docs.ropensci.org/circle "R Client Package for Circle CI") ([`v0.7.4`](https://github.com/ropensci/circle/releases/tag/v0.7.4)), [sits](https://docs.ropensci.org/sits "Satellite Image Time Series Analysis for Earth Observation Data Cubes") ([`v2.0.0`](https://github.com/e-sensing/sits/releases/tag/v2.0.0)), [spatsoc](https://docs.ropensci.org/spatsoc "Group Animal Relocation Data by Spatial and Temporal Relationship and Measure Intragroup Social Dynamics") ([`v0.2.14`](https://github.com/ropensci/spatsoc/releases/tag/v0.2.14)), [tidyhydat](https://docs.ropensci.org/tidyhydat "Extract and Tidy Canadian Hydrometric Data") ([`1.0.2`](https://github.com/ropensci/tidyhydat/releases/tag/1.0.2)), [prism](https://docs.ropensci.org/prism "Access Data from the Oregon State Prism Climate Project") ([`v0.4.0-beta.1`](https://github.com/ropensci/prism/releases/tag/v0.4.0-beta.1)), [ibger](https://docs.ropensci.org/ibger "Access the IBGE Aggregate Data API from R") ([`v0.2.2`](https://github.com/ropensci/ibger/releases/tag/v0.2.2)), [lingtypology](https://docs.ropensci.org/lingtypology "Linguistic Typology and Mapping") ([`v1.1.28`](https://github.com/ropensci/lingtypology/releases/tag/v1.1.28)), [rebird](https://docs.ropensci.org/rebird "R Client for the eBird Database of Bird Observations") ([`v1.4.0`](https://github.com/ropensci/rebird/releases/tag/v1.4.0)), [parzer](https://docs.ropensci.org/parzer "Parse Messy Geographic Coordinates") ([`v0.6.1`](https://github.com/ropensci/parzer/releases/tag/v0.6.1)), and [RAMEN](https://docs.ropensci.org/RAMEN "Regional Association of Methylome variability with the Exposome and geNome") ([`v3.0.0`](https://github.com/ropensci/RAMEN/releases/tag/v3.0.0)).
 
 ## Software Peer Review
 
-There are fifteen recently closed and active submissions and 6 submissions on hold. Issues are at different stages:
+There are sixteen recently closed and active submissions and 6 submissions on hold. Issues are at different stages:
 
 - One at ['5/awaiting-reviewer(s)-response'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%225/awaiting-reviewer(s)-response%22):
 
@@ -107,7 +109,9 @@ There are fifteen recently closed and active submissions and 6 submissions on ho
 
   - [tezr](https://github.com/ropensci/software-review/issues/774), Access Thesis Metadata from Turkiye's National Thesis Center. Submitted by [Emrah Er](https://github.com/emraher).
 
-- Two at ['2/seeking-reviewer(s)'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%222/seeking-reviewer(s)%22):
+- Three at ['2/seeking-reviewer(s)'](https://github.com/ropensci/software-review/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%222/seeking-reviewer(s)%22):
+
+  - [csquares](https://github.com/ropensci/software-review/issues/830), Concise Spatial Query and Representation System (c-Squares). Submitted by [Pepijn de Vries](https://pepijn-devries.github.io).
 
   - [tarpolyglot](https://github.com/ropensci/software-review/issues/805), Run Python, Julia, Rust, and C++ Inside targets Pipeline Steps. Submitted by [Pierre9344](https://github.com/Pierre9344).
 
@@ -117,7 +121,7 @@ There are fifteen recently closed and active submissions and 6 submissions on ho
 
   - [datasusr](https://github.com/ropensci/software-review/issues/843), Fast Access to Brazilian Public Health Data from DATASUS. Submitted by [Andre Leite Wanderley](https://castlab.org).
 
-  - [csquares](https://github.com/ropensci/software-review/issues/830), Concise Spatial Query and Representation System (c-Squares). Submitted by [Pepijn de Vries](https://pepijn-devries.github.io).
+  - [bridgr](https://github.com/ropensci/software-review/issues/791), Bridging Data Frequencies for Timely Economic Forecasts. Submitted by [Marc Burri](https://marcburri.github.io). (Stats).
 
   - [OptSurvCutR](https://github.com/ropensci/software-review/issues/777), Optimal Survival Cut-Point Discovery for Time-to-Event Analysis with OptSurvCutR. Submitted by [Payton Yau](https://github.com/paytonyau). (Stats).
 
@@ -129,7 +133,7 @@ Find out more about [Software Peer Review](/software-review) and how to get invo
 
 <!-- Do not forget to rebase your branch! -->
 
-- [From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge) by Yanina Bellini Saibene. .
+- [From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages](/blog/2026/12/03/15yo-julia-silge) by Yanina Bellini Saibene. Julia Silge shares her experience as an R package author and maintainer with rOpenSci, from the 2016 unconference to long-term stewardship.
 
 - [Third Cohort of the rOpenSci Champions Program: Project Summary](/blog/2026/12/10/champions-program-projects-cohort3) by Yanina Bellini Saibene. A summary of the projects, achievements, and outreach activities of the third cohort of rOpenSci Champions.
 
@@ -145,11 +149,11 @@ Some useful information for R package developers. :eyes:
 
 ### Wrapping command-line tools from R
 
-Athanasia Monika Mowinckel is running an [Advent Calendar](https://drmowinckels.io/advent/2026/) about wrapping command-line tools (CLIs) from R. Day 4 includes tips on [finding the executable](https://drmowinckels.io/advent/2026/day04/). Maybe one of the later days will include Athanasia's [ventro](https://drmowinckels.io/ventro/), to show a command line tool's own help inside R documentation, generated when the help page is viewed.
+Athanasia Monika Mowinckel is running an [Advent Calendar](https://drmowinckels.io/advent/2026/) about wrapping command-line tools (CLIs) from R. Day 4 includes tips on [finding the executable](https://drmowinckels.io/advent/2026/day04/). Maybe one of the later days will include Athanasia's [ventro](https://drmowinckels.io/ventro/), to show a command-line tool's own help inside R documentation, generated when the help page is viewed.
 
 ### Pre-compile vignettes with rawvignette
 
-The package [rawvignette](https://matthewkling.github.io/rawvignette/) by Matthew Kling offers a streamlined workflow for pre-compiled R package vignettes and pkgdown articles. Jeroen Ooms had posted about a [similar approach on the rOpenSci blog](https://ropensci.org/blog/2019/12/08/precompute-vignettes/). The README of rawvignette explains the [differences](https://matthewkling.github.io/rawvignette/#comparison-to-other-pre-compilation-approaches).
+The package [rawvignette](https://matthewkling.github.io/rawvignette/) by Matthew Kling offers a streamlined workflow for pre-compiled R package vignettes and pkgdown articles. Jeroen Ooms had posted about a [similar approach on the rOpenSci blog](/blog/2019/12/08/precompute-vignettes/). The README of rawvignette explains the [differences](https://matthewkling.github.io/rawvignette/#comparison-to-other-pre-compilation-approaches).
 
 Thanks Elio Campitelli for sharing!
 
@@ -172,7 +176,7 @@ Nic Crane shared a write-up of their [LatinR 2026 keynote](https://niccrane.com/
 
 ## Last words
 
-Thanks for reading! If you want to get involved with rOpenSci, check out our [Contributing Guide](https://contributing.ropensci.org). This guide will help direct you to the right place, whether you want to make code contributions, non-code contributions, or contribute in other ways such as through sharing use cases. You can also support our work through [donations](/donate).
+Thanks for reading! If you want to get involved with rOpenSci, check out our [Contributing Guide](https://contributing.ropensci.org). This guide will help direct you to the right place, whether you want to make code contributions, non-code contributions, or contribute in other ways such as through sharing use cases. You can also support our work through [donations](https://opentechftw.org/?initiative=56d8d867-71fe-4759-9009-d67b94474297).
 
 If you haven't subscribed to our newsletter yet, you can [do so through our signup form](/news/). Until it's time for our next newsletter, you can keep in touch with us through our [website](/), [Mastodon](https://hachyderm.io/@rOpenSci), or [LinkedIn](https://www.linkedin.com/company/ropensci/). See you soon!
 
