@@ -293,7 +293,7 @@ Note that main.min.css that contains all the CSS is stored under themes/ropensci
     * replace its content with the contents from your clipboard (after running `roblog::create_newsletter_content()`)
     * Send test email.
     * After checking it send to all recipients.
-* Toot about the newsletter from rOpenSci account, highlighting some numbers.
+* Share about the newsletter from rOpenSci's buffer account.
 
 Review criteria: anything looks weird? (need to fix upstream data or code?). Special focus on manually updated sections.
 
