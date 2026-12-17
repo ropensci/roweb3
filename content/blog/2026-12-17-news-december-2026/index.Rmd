@@ -742,7 +742,7 @@ Some useful information for R package developers.
 
 Athanasia Monika Mowinckel is running an [Advent Calendar](https://drmowinckels.io/advent/2026/) about wrapping command-line tools (CLIs) from R.
 Day 4 includes tips on [finding the executable](https://drmowinckels.io/advent/2026/day04/).
-Maybe one of the later days will include Athanasia's [ventro](https://drmowinckels.io/ventro/), to show a command line tool’s own help inside R documentation, generated when the help page is viewed.
+Maybe one of the later days will include Athanasia's [ventro](https://drmowinckels.io/ventro/), to show a command-line tool’s own help inside R documentation, generated when the help page is viewed.
 
 
 ### Pre-compile vignettes with rawvignette
