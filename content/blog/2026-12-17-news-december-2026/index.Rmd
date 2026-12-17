@@ -748,7 +748,7 @@ Maybe one of the later days will include Athanasia's [ventro](https://drmowincke
 ### Pre-compile vignettes with rawvignette
 
 The package [rawvignette](https://matthewkling.github.io/rawvignette/) by Matthew Kling offers a streamlined workflow for pre-compiled R package vignettes and pkgdown articles.
-Jeroen Ooms had posted about a [similar approach on the rOpenSci blog](https://ropensci.org/blog/2019/12/08/precompute-vignettes/).
+Jeroen Ooms had posted about a [similar approach on the rOpenSci blog](/blog/2019/12/08/precompute-vignettes/).
 The README of rawvignette explains the [differences](https://matthewkling.github.io/rawvignette/#comparison-to-other-pre-compilation-approaches).
 
 Thanks Elio Campitelli for sharing!
