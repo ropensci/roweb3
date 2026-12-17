@@ -14,7 +14,7 @@ tags:
 - maintenance
 - anniversary
 preface: This post is part of our 15th anniversary celebration series, in which community members share their stories with rOpenSci.
-description: " "
+description: "Julia Silge shares her experience as an R package author and maintainer with rOpenSci, from the 2016 unconference to long-term stewardship."
 params:
   doi: 10.59350/trk6a-vnv27
 ---
