@@ -100,8 +100,9 @@ Stay tuned for more rOpenSci stories.
 
 As we approach the end of the year, we want to thank all authors, reviewers, and
 editors for your contributions to [software peer review](/software-review/). 
-Note that our [software-review page](/software-review/) now has walls of fame listing all reviewers and authors! :trophy:
-We've learned a lot, and we'll now take a short break. 
+As part of our efforts to highlight all the amazing people who contribute to this process, we've added 'walls of fame' to our [software-review page](/software-review/) listing all reviewers and authors!:trophy:
+
+It's been a good year over which we've learned a lot, and we'll now take a short break. 
 We'll pause work on new submissions on December 18, 2026, 
 and will resume on January 4, 2027.
 
