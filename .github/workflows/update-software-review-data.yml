@@ -37,10 +37,12 @@ jobs:
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
+            any::cli
             any::httr2
             any::gh
             any::jsonlite
             any::memoise
+            any::purrr
 
       - name: Update the software-review data from Airtable
         env:

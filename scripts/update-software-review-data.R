@@ -49,6 +49,11 @@
 #   deadname someone. Without a profile name (or with one that is only the
 #   login, e.g. "obrl_soil" for obrl-soil), the name field of the reviewers
 #   table is shown if it has letters, and without that the GitHub login.
+# - GitHub rate limit: the workflow's GITHUB_TOKEN allows 1,000 REST requests
+#   per hour. A run makes one per review (for its author), one per new guest-editor
+#   submission and one per 100 issues of ropensci/software-review; names are
+#   fetched 100 people per GraphQL query. If GitHub refuses a request (e.g.
+#   rate limit), the run fails rather than skipping reviews.
 
 # Airtable table and field names ----
 reviews_table <- "reviews"
@@ -88,129 +93,26 @@ reviews_written_by_others <- c(
   "https://github.com/ropensci/software-review/issues/752#issuecomment-4974433480"
 )
 
-output_path <- "data/software-review/reviewers.json"
+# The label of approved submissions: "6/approved", or a variant such as
+# "6/approved-gold-v0.2".
+approved_label_pattern <- "^6/approved"
+
+reviewers_path <- "data/software-review/reviewers.json"
 guest_editors_path <- "data/software-review/guest-editors.json"
 authors_path <- "data/software-review/authors.json"
+script_path <- "scripts/update-software-review-data.R"
 
-# Airtable records ----
-airtable_id <- Sys.getenv("AIRTABLE_ID")
-airtable_key <- Sys.getenv("AIRTABLE_API_KEY")
-if (!nzchar(airtable_id) || !nzchar(airtable_key)) {
-  stop("Set the AIRTABLE_ID and AIRTABLE_API_KEY environment variables.")
+if (!nzchar(Sys.getenv("AIRTABLE_ID")) || !nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
+  cli::cli_abort(
+    "Set the {.envvar AIRTABLE_ID} and {.envvar AIRTABLE_API_KEY} environment variables."
+  )
 }
 
-table_not_found <- function(table) {
-  function(e) {
-    stop(
-      sprintf(
-        "Airtable table %s not found (or not readable with this token). Update the table names at the top of scripts/update-software-review-data.R.",
-        dQuote(table, FALSE)
-      ),
-      call. = FALSE
-    )
-  }
-}
+# Helpers ----
+# cli shortens vectors of more than 20 values in messages: show them all.
+all_values <- function(x) cli::cli_vec(x, list("vec-trunc" = Inf))
 
-fetch_records <- function(table) {
-  records <- list()
-  offset <- NULL
-  repeat {
-    response <- httr2::request("https://api.airtable.com/v0") |>
-      httr2::req_url_path_append(airtable_id, table) |>
-      httr2::req_url_query(pageSize = 100, offset = offset) |>
-      httr2::req_auth_bearer_token(airtable_key) |>
-      httr2::req_retry(max_tries = 3) |>
-      httr2::req_perform() |>
-      tryCatch(
-        httr2_http_403 = table_not_found(table),
-        httr2_http_404 = table_not_found(table)
-      ) |>
-      httr2::resp_body_json()
-    records <- c(records, response$records)
-    offset <- response$offset
-    if (is.null(offset)) break
-  }
-  message(length(records), " rows in the Airtable table ", table)
-  records
-}
-
-# Airtable leaves empty fields out of each record:
-# a field absent from all records is probably misnamed.
-check_fields <- function(records, fields, table) {
-  seen_fields <- unique(unlist(lapply(records, \(record) names(record$fields))))
-  missing_fields <- setdiff(fields, seen_fields)
-  if (length(missing_fields) > 0) {
-    stop(
-      sprintf(
-        "Field(s) %s not found in the Airtable table %s. Fields found: %s. Update the field names at the top of scripts/update-software-review-data.R.",
-        toString(missing_fields),
-        table,
-        toString(sort(seen_fields))
-      ),
-      call. = FALSE
-    )
-  }
-}
-
-# Linked records and lookup fields come as lists: keep the first value.
-field_value <- function(record, field) {
-  value <- unlist(record$fields[[field]])
-  if (length(value) == 0) "" else trimws(as.character(value[[1]]))
-}
-field_values <- function(record, field) {
-  trimws(as.character(unlist(record$fields[[field]])))
-}
-
-review_records <- fetch_records(reviews_table)
-check_fields(review_records, reviews_fields, reviews_table)
-reviewer_records <- fetch_records(reviewers_table)
-check_fields(reviewer_records, reviewers_fields, reviewers_table)
-guest_editor_records <- fetch_records(guest_editors_table)
-check_fields(guest_editor_records, guest_editors_fields, guest_editors_table)
-package_records <- fetch_records(packages_table)
-check_fields(package_records, packages_fields, packages_table)
-author_records <- fetch_records(authors_table)
-check_fields(author_records, authors_fields, authors_table)
-
-login_by_record_id <- setNames(
-  vapply(reviewer_records, field_value, "", reviewers_fields[["github"]]),
-  vapply(reviewer_records, `[[`, "", "id")
-)
-airtable_name_by_login <- setNames(
-  vapply(reviewer_records, field_value, "", reviewers_fields[["name"]]),
-  tolower(sub("^@", "", login_by_record_id))
-)
-# Placeholders such as "???" are not names.
-airtable_name_by_login <- airtable_name_by_login[
-  grepl("[[:alpha:]]", airtable_name_by_login)
-]
-reviewer_ids <- vapply(
-  review_records,
-  field_value,
-  "",
-  reviews_fields[["reviewer"]]
-)
-
-reviews <- data.frame(
-  github = unname(ifelse(
-    reviewer_ids %in% names(login_by_record_id),
-    login_by_record_id[reviewer_ids],
-    ""
-  )),
-  review_url = vapply(
-    review_records,
-    field_value,
-    "",
-    reviews_fields[["review_url"]]
-  ),
-  date = vapply(review_records, field_value, "", reviews_fields[["date"]]),
-  package_id = vapply(review_records, field_value, "", reviews_fields[["package"]])
-)
-
-# Clean the reviews ----
-# Review URLs come in several shapes, e.g. "[<review-url>](https://...)"
-# or with trailing characters: keep the comment URL itself or, for a review
-# written as an issue of another ropensci repository, the issue URL.
+# The first match of `pattern` in each of `values`, "" without a match.
 first_match <- function(values, pattern) {
   url_match <- regexpr(pattern, values, perl = TRUE)
   ifelse(
@@ -219,77 +121,129 @@ first_match <- function(values, pattern) {
     ""
   )
 }
-comment_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+#issuecomment-[0-9]+"
-review_issue_pattern <- "https://github\\.com/ropensci/(?!onboarding/|software-review/)[^/]+/issues/[0-9]+(?![0-9#])"
-reviews$review_url <- ifelse(
-  first_match(reviews$review_url, comment_url_pattern) != "",
-  first_match(reviews$review_url, comment_url_pattern),
-  first_match(reviews$review_url, review_issue_pattern)
-)
 
-no_login <- reviews$github == "" & reviews$review_url != ""
-if (any(no_login)) {
-  warning(
-    "Review(s) without a reviewer GitHub login in Airtable, skipped: ",
-    toString(reviews$review_url[no_login]),
-    call. = FALSE
-  )
+# The `column` of the rows whose record ID is in `ids` ("" for unknown IDs).
+lookup <- function(ids, rows, column) {
+  values <- rows[[column]][match(ids, rows$id)]
+  values[is.na(values)] <- ""
+  values
 }
-reviews <- reviews[reviews$github != "" & reviews$review_url != "", ]
-reviews$github <- sub("^@", "", reviews$github)
-if (any(grepl("^rec[A-Za-z0-9]{14}$", reviews$github))) {
-  stop(sprintf(
-    "The field %s of the Airtable table %s contains record IDs (linked records), not GitHub logins. Update the field names at the top of scripts/update-software-review-data.R.",
-    reviewers_fields[["github"]],
-    reviewers_table
-  ))
-}
-reviews <- reviews[
-  !duplicated(data.frame(tolower(reviews$github), reviews$review_url)),
-]
 
-# Airtable dates may come with a time: keep the day.
-reviews$date <- substr(reviews$date, 1, 10)
+# An Airtable table, as a data frame: the record ID (id), then one column per
+# field, named as in `fields`. Linked records and lookup fields come as lists:
+# the `multiple` fields keep all their values (a list column), the others
+# their first one ("" if empty).
+# Fails the run for a table that cannot be read, or a field found in no
+# record: Airtable leaves empty fields out of each record, so such a field is
+# probably misnamed.
+fetch_table <- function(
+  table,
+  fields,
+  multiple = character(),
+  base_id = Sys.getenv("AIRTABLE_ID"),
+  token = Sys.getenv("AIRTABLE_API_KEY")
+) {
+  table_not_found <- function(e) {
+    cli::cli_abort(
+      c(
+        "Airtable table {.val {table}} not found (or not readable with this token).",
+        i = "Update the table names at the top of {.file {script_path}}."
+      ),
+      parent = e,
+      call = NULL
+    )
+  }
+  records <- list()
+  offset <- NULL
+  repeat {
+    response <- httr2::request("https://api.airtable.com/v0") |>
+      httr2::req_url_path_append(base_id, table) |>
+      httr2::req_url_query(pageSize = 100, offset = offset) |>
+      httr2::req_auth_bearer_token(token) |>
+      httr2::req_retry(max_tries = 3) |>
+      httr2::req_perform() |>
+      tryCatch(
+        httr2_http_403 = table_not_found,
+        httr2_http_404 = table_not_found,
+        # Any other failure: invalid token (401), server or network error.
+        httr2_error = \(e) {
+          cli::cli_abort(
+            c(
+              "Could not read the Airtable table {.val {table}}.",
+              i = "Check the {.envvar AIRTABLE_ID} and {.envvar AIRTABLE_API_KEY} environment variables."
+            ),
+            parent = e,
+            call = NULL
+          )
+        }
+      ) |>
+      httr2::resp_body_json()
+    records <- c(records, response$records)
+    offset <- response$offset
+    if (is.null(offset)) break
+  }
+  cli::cli_inform("{length(records)} rows in the Airtable table {.val {table}}.")
 
-# Dates ----
-known_dates <- character()
-if (file.exists(output_path)) {
-  for (reviewer in jsonlite::read_json(output_path)) {
-    for (review in reviewer$reviews) {
-      known_dates[[review$url]] <- review$date
+  seen_fields <- unique(unlist(lapply(records, \(record) names(record$fields))))
+  missing_fields <- setdiff(fields, seen_fields)
+  if (length(missing_fields) > 0) {
+    cli::cli_abort(c(
+      "{cli::qty(length(missing_fields))}Field{?s} {.field {missing_fields}} not found in the Airtable table {.val {table}}.",
+      i = "Fields found: {.field {all_values(sort(seen_fields))}}.",
+      i = "Update the field names at the top of {.file {script_path}}."
+    ))
+  }
+
+  rows <- data.frame(id = vapply(records, \(record) record$id, ""))
+  for (column in names(fields)) {
+    values <- lapply(
+      records,
+      \(record) trimws(as.character(unlist(record$fields[[fields[[column]]]])))
+    )
+    rows[[column]] <- if (column %in% multiple) {
+      values
+    } else {
+      vapply(values, \(value) if (length(value) == 0) "" else value[[1]], "")
     }
   }
+  rows
 }
 
-# The review comment or, for a review written as an issue, the issue: its
-# author and creation date. Fetched once per run (memoised in memory only,
-# never cached across runs: authors are checked for renamed accounts).
-fetch_review_item <- memoise::memoise(function(review_url) {
+# The comment or issue at `url` on GitHub: its author and creation date, both
+# "" if it does not exist (any longer). Memoised in memory only, for this run:
+# authors are checked for renamed accounts.
+fetch_github_item <- memoise::memoise(function(url) {
   parts <- regmatches(
-    review_url,
+    url,
     regexec(
       "github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)(#issuecomment-([0-9]+))?",
-      review_url
+      url
     )
   )[[1]]
-  is_comment <- nzchar(parts[[6]])
+  owner <- parts[[2]]
+  repo <- parts[[3]]
+  comment_id <- parts[[6]]
   github_item <- tryCatch(
-    if (is_comment) {
+    if (nzchar(comment_id)) {
       gh::gh(
         "GET /repos/{owner}/{repo}/issues/comments/{comment_id}",
-        owner = parts[[2]],
-        repo = parts[[3]],
-        comment_id = parts[[6]]
+        owner = owner,
+        repo = repo,
+        comment_id = comment_id
       )
     } else {
       gh::gh(
         "GET /repos/{owner}/{repo}/issues/{issue_number}",
-        owner = parts[[2]],
-        repo = parts[[3]],
+        owner = owner,
+        repo = repo,
         issue_number = parts[[4]]
       )
     },
-    error = function(e) NULL
+    http_error_404 = \(e) NULL,
+    http_error_410 = \(e) NULL,
+    error = \(e) {
+      cli::cli_abort("Could not fetch {.url {url}} from GitHub.", parent = e, call = NULL)
+    }
   )
   if (is.null(github_item)) {
     list(author = "", date = "")
@@ -302,21 +256,94 @@ fetch_review_item <- memoise::memoise(function(review_url) {
   }
 })
 
+# The dates of the reviews or submissions (`items`) of a JSON file of
+# data/software-review, by URL.
+known_dates <- function(path, items) {
+  if (!file.exists(path)) {
+    return(character())
+  }
+  entries <- unlist(
+    lapply(jsonlite::read_json(path), \(person) person[[items]]),
+    recursive = FALSE
+  )
+  # Older versions of guest-editors.json have URLs without dates.
+  entries <- Filter(\(entry) is.list(entry) && nzchar(entry$date %||% ""), entries)
+  urls <- vapply(entries, \(entry) entry$url, "")
+  dates <- setNames(vapply(entries, \(entry) entry$date, ""), urls)
+  dates[!duplicated(urls, fromLast = TRUE)]
+}
+
+# Airtable records ----
+review_rows <- fetch_table(reviews_table, reviews_fields)
+reviewer_rows <- fetch_table(reviewers_table, reviewers_fields)
+guest_editor_rows <- fetch_table(guest_editors_table, guest_editors_fields)
+package_rows <- fetch_table(
+  packages_table,
+  packages_fields,
+  multiple = c("author", "other_authors")
+)
+author_rows <- fetch_table(authors_table, authors_fields)
+
+reviewer_rows$github <- sub("^@", "", reviewer_rows$github)
+author_rows$github <- sub("^@", "", author_rows$github)
+
+airtable_name_by_login <- setNames(reviewer_rows$name, tolower(reviewer_rows$github))
+# Placeholders such as "???" are not names.
+airtable_name_by_login <- airtable_name_by_login[
+  grepl("[[:alpha:]]", airtable_name_by_login)
+]
+
+# Reviews ----
+# Review URLs come in several shapes, e.g. "[<review-url>](https://...)"
+# or with trailing characters: keep the comment URL itself or, for a review
+# written as an issue of another ropensci repository, the issue URL.
+comment_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+#issuecomment-[0-9]+"
+review_issue_pattern <- "https://github\\.com/ropensci/(?!onboarding/|software-review/)[^/]+/issues/[0-9]+(?![0-9#])"
+comment_urls <- first_match(review_rows$review_url, comment_url_pattern)
+reviews <- data.frame(
+  github = lookup(review_rows$reviewer, reviewer_rows, "github"),
+  review_url = ifelse(
+    comment_urls != "",
+    comment_urls,
+    first_match(review_rows$review_url, review_issue_pattern)
+  ),
+  # Airtable dates may come with a time: keep the day.
+  date = substr(review_rows$date, 1, 10),
+  package_id = review_rows$package
+)
+
+no_login <- reviews$github == "" & reviews$review_url != ""
+if (any(no_login)) {
+  cli::cli_warn(
+    "Review{?s} without a reviewer GitHub login in Airtable, skipped: {.url {all_values(reviews$review_url[no_login])}}."
+  )
+}
+reviews <- reviews[reviews$github != "" & reviews$review_url != "", ]
+if (any(grepl("^rec[A-Za-z0-9]{14}$", reviews$github))) {
+  cli::cli_abort(c(
+    "The field {.field {reviewers_fields[['github']]}} of the Airtable table {.val {reviewers_table}} contains record IDs (linked records), not GitHub logins.",
+    i = "Update the field names at the top of {.file {script_path}}."
+  ))
+}
+reviews <- reviews[
+  !duplicated(data.frame(tolower(reviews$github), reviews$review_url)),
+]
+
+# Dates ----
+known_review_dates <- known_dates(reviewers_path, "reviews")
 for (i in which(reviews$date == "")) {
   url <- reviews$review_url[[i]]
-  reviews$date[[i]] <- if (url %in% names(known_dates)) {
-    known_dates[[url]]
+  reviews$date[[i]] <- if (url %in% names(known_review_dates)) {
+    known_review_dates[[url]]
   } else {
-    fetch_review_item(url)$date
+    fetch_github_item(url)$date
   }
 }
 
 no_date <- reviews$date == ""
 if (any(no_date)) {
-  warning(
-    "Review(s) without a date in Airtable whose GitHub comment could not be found, skipped: ",
-    toString(reviews$review_url[no_date]),
-    call. = FALSE
+  cli::cli_warn(
+    "Review{?s} without a date in Airtable whose GitHub comment could not be found, skipped: {.url {all_values(reviews$review_url[no_date])}}."
   )
 }
 reviews <- reviews[!no_date, ]
@@ -324,128 +351,80 @@ reviews <- reviews[!no_date, ]
 # Reviewer logins ----
 review_authors <- vapply(
   reviews$review_url,
-  \(url) fetch_review_item(url)$author,
+  \(url) fetch_github_item(url)$author,
   "",
   USE.NAMES = FALSE
 )
 not_fetched <- review_authors == ""
 if (any(not_fetched)) {
-  warning(
-    "Review(s) whose GitHub comment (or issue) could not be fetched, so their reviewer login was not checked: ",
-    toString(reviews$review_url[not_fetched]),
-    call. = FALSE
+  cli::cli_warn(
+    "Review{?s} whose GitHub comment (or issue) could not be found, so the reviewer login was not checked: {.url {all_values(reviews$review_url[not_fetched])}}."
   )
 }
 login_mismatch <- !not_fetched &
   tolower(review_authors) != tolower(reviews$github) &
   !reviews$review_url %in% reviews_written_by_others
 if (any(login_mismatch)) {
-  warning(
-    sprintf(
-      "Review(s) written on GitHub by another account than the reviewer login in Airtable (renamed, reclaimed or deleted account, or wrong reviewer): %s. Find each review in the Airtable table reviews; if the GitHub author is the reviewer, update the github field of that reviewer in the Airtable table %s, and check its name field for an outdated name.",
-      # Only the current GitHub author: the Airtable login can be a deadname,
-      # and the logs of the weekly workflow are public.
-      toString(sprintf(
-        "%s (written by GitHub user %s)",
-        reviews$review_url[login_mismatch],
-        dQuote(review_authors[login_mismatch], FALSE)
-      )),
-      reviewers_table
-    ),
-    call. = FALSE
+  # Only the current GitHub author: the Airtable login can be a deadname,
+  # and the logs of the weekly workflow are public.
+  mismatches <- sprintf(
+    "%s (written by GitHub user \"%s\")",
+    reviews$review_url[login_mismatch],
+    review_authors[login_mismatch]
   )
+  cli::cli_warn(c(
+    "{cli::qty(length(mismatches))}Review{?s} written on GitHub by another account than the reviewer login in Airtable (renamed, reclaimed or deleted account, or wrong reviewer): {all_values(mismatches)}.",
+    i = "Find each review in the Airtable table {.val {reviews_table}}; if the GitHub author is the reviewer, update the {.field {reviewers_fields[['github']]}} field of that reviewer in the Airtable table {.val {reviewers_table}}, and check its {.field {reviewers_fields[['name']]}} field for an outdated name."
+  ))
 }
 
 # Packages ----
 # The submission issue, as "https://github.com/ropensci/<repo>/issues/<number>",
 # and its number, the key that matches reviews and submissions to packages.
-submission_issue_url <- function(value) {
-  pattern <- "https://github\\.com/ropensci/(onboarding|software-review)/issues/[0-9]+"
-  url_match <- regmatches(value, regexpr(pattern, value))
-  if (length(url_match) == 0) "" else url_match
-}
+submission_issue_pattern <- "https://github\\.com/ropensci/(onboarding|software-review)/issues/[0-9]+"
 submission_key <- function(url) {
-  vapply(url, \(one_url) sub(".*/issues/", "", submission_issue_url(one_url)), "", USE.NAMES = FALSE)
+  sub(".*/issues/", "", first_match(url, submission_issue_pattern))
 }
+package_rows$submission <- first_match(package_rows$submission, submission_issue_pattern)
+package_rows$date <- substr(package_rows$date, 1, 10)
+package_rows$key <- submission_key(package_rows$submission)
 
-# A review written as an issue of another repository gets the submission of
-# the package it is linked to in the reviews table.
-submission_by_package_id <- setNames(
-  vapply(
-    package_records,
-    \(record) submission_issue_url(field_value(record, packages_fields[["submission"]])),
-    ""
-  ),
-  vapply(package_records, `[[`, "", "id")
-)
+# A review written as an issue of another repository gets the submission and
+# package name of the package row it is linked to in the reviews table, which
+# may have no submission (a legacy package such as geojsonio, older than
+# software review).
+review_keys <- submission_key(reviews$review_url)
 reviews$submission <- ifelse(
-  submission_key(reviews$review_url) != "",
+  review_keys != "",
   sub("#.*", "", reviews$review_url),
-  unname(submission_by_package_id[reviews$package_id])
-)
-reviews$submission[is.na(reviews$submission)] <- ""
-# Such a review takes its package name from the linked row, which may have no
-# submission (a legacy package such as geojsonio, older than software review).
-name_by_package_id <- setNames(
-  vapply(package_records, field_value, "", packages_fields[["name"]]),
-  vapply(package_records, `[[`, "", "id")
+  lookup(reviews$package_id, package_rows, "submission")
 )
 reviews$linked_package_name <- ifelse(
-  submission_key(reviews$review_url) == "",
-  unname(name_by_package_id[reviews$package_id]),
+  review_keys == "",
+  lookup(reviews$package_id, package_rows, "name"),
   ""
 )
-reviews$linked_package_name[is.na(reviews$linked_package_name)] <- ""
-unlinked_issue_reviews <- submission_key(reviews$review_url) == "" &
-  reviews$linked_package_name == ""
+unlinked_issue_reviews <- review_keys == "" & reviews$linked_package_name == ""
 if (any(unlinked_issue_reviews)) {
-  warning(
-    sprintf(
-      "Review(s) outside ropensci/software-review not linked to a package in the %s field of the Airtable table %s, shown without a package name: %s",
-      reviews_fields[["package"]],
-      reviews_table,
-      toString(reviews$review_url[unlinked_issue_reviews])
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{cli::qty(sum(unlinked_issue_reviews))}Review{?s} outside ropensci/software-review not linked to a package in the {.field {reviews_fields[['package']]}} field of the Airtable table {.val {reviews_table}}, shown without a package name: {.url {all_values(reviews$review_url[unlinked_issue_reviews])}}."
   )
 }
 
-packages <- data.frame(
-  record_id = vapply(package_records, `[[`, "", "id"),
-  name = vapply(package_records, field_value, "", packages_fields[["name"]]),
-  submission = vapply(
-    package_records,
-    \(record) submission_issue_url(field_value(record, packages_fields[["submission"]])),
-    ""
-  ),
-  date = substr(
-    vapply(package_records, field_value, "", packages_fields[["date"]]),
-    1,
-    10
-  )
-)
-packages$key <- submission_key(packages$submission)
 # Rows with neither a submission URL nor a date are legacy packages, older than
 # software review (e.g. geojsonio): only their reviews can use them.
-legacy_packages <- packages$key == "" & packages$date == ""
+legacy_packages <- package_rows$key == "" & package_rows$date == ""
 incomplete_packages <- !legacy_packages &
-  (packages$name == "" | packages$key == "" | packages$date == "")
+  (package_rows$name == "" | package_rows$key == "" | package_rows$date == "")
 if (any(incomplete_packages)) {
-  warning(
-    sprintf(
-      "Row(s) of the Airtable table %s without a package name, a ropensci/software-review issue URL or a submission date, skipped: %s",
-      packages_table,
-      toString(dQuote(packages$name[incomplete_packages], FALSE))
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{cli::qty(sum(incomplete_packages))}Row{?s} of the Airtable table {.val {packages_table}} without a package name, a ropensci/software-review issue URL or a submission date, skipped: {.val {all_values(package_rows$name[incomplete_packages])}}."
   )
 }
-packages <- packages[!incomplete_packages & !legacy_packages, ]
+complete_packages <- package_rows[!incomplete_packages & !legacy_packages, ]
 
 # Reviews name their package whatever its status. Authors and guest editors
-# only get approved packages: those whose issue has a "6/approved" label, or a
-# variant such as "6/approved-gold-v0.2".
-approved_label_pattern <- "^6/approved"
+# only get approved packages.
 software_review_issues <- gh::gh(
   "GET /repos/ropensci/software-review/issues",
   state = "all",
@@ -454,188 +433,101 @@ software_review_issues <- gh::gh(
   .progress = FALSE
 )
 approved_keys <- as.character(unlist(lapply(software_review_issues, \(issue) {
-  label_names <- vapply(issue$labels, `[[`, "", "name")
+  label_names <- vapply(issue$labels, \(label) label$name, "")
   if (any(grepl(approved_label_pattern, label_names))) issue$number
 })))
 if (length(approved_keys) == 0) {
-  stop(
-    sprintf(
-      "No issue of ropensci/software-review has a label matching %s. Update approved_label_pattern in scripts/update-software-review-data.R.",
-      dQuote(approved_label_pattern, FALSE)
-    ),
-    call. = FALSE
-  )
+  cli::cli_abort(c(
+    "No issue of ropensci/software-review has a label matching {.val {approved_label_pattern}}.",
+    i = "Update {.code approved_label_pattern} in {.file {script_path}}."
+  ))
 }
-approved_without_package <- setdiff(approved_keys, packages$key)
+approved_without_package <- setdiff(approved_keys, complete_packages$key)
 if (length(approved_without_package) > 0) {
-  warning(
-    sprintf(
-      "Approved submission(s) missing from the Airtable table %s, so their package names and authors are not shown: %s",
-      packages_table,
-      toString(paste0(
-        "https://github.com/ropensci/software-review/issues/",
-        sort(as.integer(approved_without_package))
-      ))
-    ),
-    call. = FALSE
+  missing_urls <- paste0(
+    "https://github.com/ropensci/software-review/issues/",
+    sort(as.integer(approved_without_package))
+  )
+  cli::cli_warn(
+    "{cli::qty(length(missing_urls))}Approved submission{?s} missing from the Airtable table {.val {packages_table}}, so their package names and authors are not shown: {.url {all_values(missing_urls)}}."
   )
 }
-all_packages <- packages
-packages <- packages[packages$key %in% approved_keys, ]
+approved_packages <- complete_packages[complete_packages$key %in% approved_keys, ]
 
 # Several packages can share a submission, e.g. agroclimatico and agromet.
-package_names <- function(url, from = packages) {
-  as.list(sort(unique(from$name[from$key == submission_key(url)])))
+package_names <- function(url, packages) {
+  as.list(sort(unique(packages$name[packages$key == submission_key(url)])))
 }
-package_date <- function(url) {
+package_date <- function(url, packages) {
   dates <- packages$date[packages$key == submission_key(url)]
   if (length(dates) == 0) "" else min(dates)
 }
 
 # Guest editors ----
-linked_login <- function(record_id) {
-  if (record_id %in% names(login_by_record_id)) {
-    sub("^@", "", login_by_record_id[[record_id]])
-  } else {
-    ""
-  }
-}
-
-submission_url <- function(record) {
-  submission_url_pattern <- "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
-
-  value <- field_value(record, guest_editors_fields[["submission"]])
-  url_match <- regmatches(value, regexpr(submission_url_pattern, value))
-  if (length(url_match) == 0) "" else url_match
-}
 guest_submissions <- data.frame(
-  github = vapply(
-    guest_editor_records,
-    \(record) linked_login(field_value(record, guest_editors_fields[["editor"]])),
-    ""
-  ),
-  submission = vapply(guest_editor_records, submission_url, "")
+  github = lookup(guest_editor_rows$editor, reviewer_rows, "github"),
+  submission = first_match(
+    guest_editor_rows$submission,
+    "https://github\\.com/[^/]+/[^/]+/issues/[0-9]+"
+  )
 )
 incomplete <- guest_submissions$github == "" | guest_submissions$submission == ""
 if (any(incomplete)) {
-  warning(
-    sprintf(
-      "%d row(s) of the Airtable table %s without a guest editor GitHub login or a submission URL, skipped.",
-      sum(incomplete),
-      guest_editors_table
-    ),
-    call. = FALSE
+  cli::cli_warn(
+    "{sum(incomplete)} row{?s} of the Airtable table {.val {guest_editors_table}} without a guest editor GitHub login or a submission URL, skipped."
   )
 }
 guest_submissions <- guest_submissions[!incomplete, ]
 
-known_submission_dates <- character()
-if (file.exists(guest_editors_path)) {
-  for (guest_editor in jsonlite::read_json(guest_editors_path)) {
-    for (submission in guest_editor$submissions) {
-      # Older versions of the file have URLs without dates.
-      if (is.list(submission) && nzchar(submission$date %||% "")) {
-        known_submission_dates[[submission$url]] <- submission$date
-      }
-    }
-  }
-}
-
-issue_date <- function(issue_url) {
-  parts <- regmatches(
-    issue_url,
-    regexec("github\\.com/([^/]+)/([^/]+)/issues/([0-9]+)", issue_url)
-  )[[1]]
-  issue <- tryCatch(
-    gh::gh(
-      "GET /repos/{owner}/{repo}/issues/{issue_number}",
-      owner = parts[[2]],
-      repo = parts[[3]],
-      issue_number = parts[[4]]
-    ),
-    error = function(e) NULL
-  )
-  if (is.null(issue)) "" else substr(issue$created_at, 1, 10)
-}
-
+known_submission_dates <- known_dates(guest_editors_path, "submissions")
 submission_urls <- unique(guest_submissions$submission)
 submission_dates <- vapply(
   submission_urls,
   \(url) {
-    if (nzchar(package_date(url))) {
-      package_date(url)
+    approved_date <- package_date(url, approved_packages)
+    if (nzchar(approved_date)) {
+      approved_date
     } else if (url %in% names(known_submission_dates)) {
       known_submission_dates[[url]]
     } else {
-      issue_date(url)
+      fetch_github_item(url)$date
     }
   },
   ""
 )
 no_submission_date <- submission_dates == ""
 if (any(no_submission_date)) {
-  warning(
-    "Submission(s) whose GitHub issue could not be found, skipped: ",
-    toString(submission_urls[no_submission_date]),
-    call. = FALSE
+  cli::cli_warn(
+    "Submission{?s} whose GitHub issue could not be found, skipped: {.url {all_values(submission_urls[no_submission_date])}}."
   )
 }
 guest_submissions <- guest_submissions[
   !guest_submissions$submission %in% submission_urls[no_submission_date],
 ]
 
-guest_logins <- guest_submissions$github[!duplicated(tolower(guest_submissions$github))]
-
 # Authors ----
-author_login_by_record_id <- setNames(
-  sub("^@", "", vapply(author_records, field_value, "", authors_fields[["github"]])),
-  vapply(author_records, `[[`, "", "id")
-)
-author_ids_by_package_id <- setNames(
-  lapply(package_records, \(record) {
-    c(
-      field_values(record, packages_fields[["author"]]),
-      field_values(record, packages_fields[["other_authors"]])
-    )
-  }),
-  vapply(package_records, `[[`, "", "id")
-)
-authorships <- do.call(
-  rbind,
-  lapply(seq_len(nrow(packages)), function(i) {
-    author_ids <- author_ids_by_package_id[[packages$record_id[[i]]]]
-    data.frame(
-      github = unname(ifelse(
-        author_ids %in% names(author_login_by_record_id),
-        author_login_by_record_id[author_ids],
-        ""
-      )),
-      submission = rep(packages$submission[[i]], length(author_ids)),
-      date = rep(packages$date[[i]], length(author_ids)),
-      package = rep(packages$name[[i]], length(author_ids))
-    )
-  })
+author_ids <- purrr::map2(approved_packages$author, approved_packages$other_authors, c)
+authorships <- data.frame(
+  github = lookup(unlist(author_ids), author_rows, "github"),
+  submission = rep(approved_packages$submission, lengths(author_ids)),
+  date = rep(approved_packages$date, lengths(author_ids)),
+  package = rep(approved_packages$name, lengths(author_ids))
 )
 # Placeholders ("github_handle1"), several logins or template text in one
 # cell are not GitHub logins.
 invalid_login <- !grepl("^[A-Za-z0-9][A-Za-z0-9-]*$", authorships$github)
 if (any(invalid_login)) {
-  warning(
-    sprintf(
-      "Author(s) whose %s field in the Airtable table %s is not a GitHub login, skipped, for the package(s): %s. Find them in the %s field of these packages.",
-      authors_fields[["github"]],
-      authors_table,
-      # The cell itself is not shown: it can hold a name (e.g. pasted template
-      # text), and the logs of the weekly workflow are public.
-      toString(unique(sprintf(
-        "%s (%s)",
-        authorships$package[invalid_login],
-        authorships$submission[invalid_login]
-      ))),
-      toString(packages_fields[c("author", "other_authors")])
-    ),
-    call. = FALSE
-  )
+  # The cell itself is not shown: it can hold a name (e.g. pasted template
+  # text), and the logs of the weekly workflow are public.
+  invalid_packages <- unique(sprintf(
+    "%s (%s)",
+    authorships$package[invalid_login],
+    authorships$submission[invalid_login]
+  ))
+  cli::cli_warn(c(
+    "{cli::qty(sum(invalid_login))}Author{?s} whose {.field {authors_fields[['github']]}} field in the Airtable table {.val {authors_table}} is not a GitHub login, skipped, for the {cli::qty(length(invalid_packages))}package{?s}: {all_values(invalid_packages)}.",
+    i = "Find them in the {.field {packages_fields[c('author', 'other_authors')]}} fields of these packages."
+  ))
 }
 authorships <- authorships[!invalid_login, ]
 authorships <- authorships[
@@ -643,22 +535,50 @@ authorships <- authorships[
 ]
 
 # Names ----
-# Memoised in memory, for this run only, so that people who are reviewers,
-# guest editors or authors at once are fetched once. Logins are case-insensitive.
-fetch_profile_name <- memoise::memoise(function(lowercase_login) {
-  profile <- tryCatch(
-    gh::gh("GET /users/{username}", username = lowercase_login),
-    error = function(e) NULL
-  )
-  trimws(profile$name %||% "")
-})
+# The names of GitHub profiles, by lowercase login ("" without a name or a
+# profile), 100 logins per GraphQL query: one REST request per person would
+# exceed the rate limit of the workflow's GITHUB_TOKEN.
+fetch_profile_names <- function(logins) {
+  batches <- split(logins, ceiling(seq_along(logins) / 100))
+  names_by_batch <- lapply(batches, function(batch) {
+    variables <- setNames(as.list(batch), paste0("login", seq_along(batch)))
+    query <- sprintf(
+      "query(%s) { %s }",
+      toString(sprintf("$%s: String!", names(variables))),
+      paste(
+        sprintf("%s: user(login: $%s) { name }", names(variables), names(variables)),
+        collapse = " "
+      )
+    )
+    response <- gh::gh_gql(query, variables = variables)
+    # Renamed or deleted accounts are not found: the fallbacks apply.
+    errors <- Filter(\(error) !identical(error$type, "NOT_FOUND"), response$errors)
+    if (length(errors) > 0) {
+      cli::cli_abort(
+        "GitHub GraphQL error when fetching profile names: {errors[[1]]$message}"
+      )
+    }
+    vapply(
+      names(variables),
+      \(alias) trimws(response$data[[alias]]$name %||% ""),
+      ""
+    )
+  })
+  setNames(as.character(unlist(names_by_batch, use.names = FALSE)), logins)
+}
+github_name_by_login <- fetch_profile_names(unique(tolower(c(
+  reviews$github,
+  guest_submissions$github,
+  authorships$github
+))))
+
 # Spaces count: "Roman Flury" is a name, even for the login romanflury.
 only_login <- function(name, login) {
   normalize <- \(x) chartr("_", "-", tolower(x))
   normalize(name) == normalize(login)
 }
 profile_name <- function(login) {
-  github_name <- fetch_profile_name(tolower(login))
+  github_name <- github_name_by_login[[tolower(login)]]
   airtable_name <- airtable_name_by_login[tolower(login)]
   if (nzchar(github_name) && !only_login(github_name, login)) {
     github_name
@@ -669,9 +589,11 @@ profile_name <- function(login) {
   }
 }
 
-reviewer_keys <- unique(tolower(reviews$github))
-reviewers <- lapply(reviewer_keys, function(key) {
-  own_reviews <- reviews[tolower(reviews$github) == key, ]
+# People ----
+# The rows of each person, logins being case-insensitive.
+rows_by_person <- function(rows) unname(split(rows, tolower(rows$github)))
+
+reviewers <- lapply(rows_by_person(reviews), function(own_reviews) {
   own_reviews <- own_reviews[order(own_reviews$date, own_reviews$review_url), ]
   login <- own_reviews$github[[1]]
   list(
@@ -684,7 +606,7 @@ reviewers <- lapply(reviewer_keys, function(key) {
         packages = if (nzchar(own_reviews$linked_package_name[[i]])) {
           list(own_reviews$linked_package_name[[i]])
         } else {
-          package_names(own_reviews$submission[[i]], from = all_packages)
+          package_names(own_reviews$submission[[i]], complete_packages)
         }
       )
     })
@@ -692,28 +614,23 @@ reviewers <- lapply(reviewer_keys, function(key) {
 })
 
 issue_number <- function(url) as.integer(sub(".*/issues/", "", url))
-guest_editors <- lapply(guest_logins, function(login) {
-  own_submissions <- unique(
-    guest_submissions$submission[tolower(guest_submissions$github) == tolower(login)]
-  )
+guest_editors <- lapply(rows_by_person(guest_submissions), function(own_submissions) {
+  login <- own_submissions$github[[1]]
+  urls <- unique(own_submissions$submission)
   list(
     github = login,
     name = profile_name(login),
-    submissions = lapply(
-      own_submissions[order(issue_number(own_submissions))],
-      \(url) {
-        list(
-          url = url,
-          date = submission_dates[[url]],
-          packages = package_names(url)
-        )
-      }
-    )
+    submissions = lapply(urls[order(issue_number(urls))], function(url) {
+      list(
+        url = url,
+        date = submission_dates[[url]],
+        packages = package_names(url, approved_packages)
+      )
+    })
   )
 })
 
-authors <- lapply(unique(tolower(authorships$github)), function(key) {
-  own_packages <- authorships[tolower(authorships$github) == key, ]
+authors <- lapply(rows_by_person(authorships), function(own_packages) {
   own_packages <- own_packages[
     order(own_packages$date, own_packages$submission, own_packages$package),
   ]
@@ -732,55 +649,32 @@ authors <- lapply(unique(tolower(authorships$github)), function(key) {
   )
 })
 
-# Sort by name, ignoring case and accents ----
+# Write, sorted by name (ignoring case and accents) ----
 sort_key <- function(x) tolower(iconv(x, "UTF-8", "ASCII//TRANSLIT", sub = ""))
-sort_by_name <- function(people) {
+write_people <- function(people, path) {
   names_and_logins <- vapply(
     people,
     \(person) paste(sort_key(person$name), tolower(person$github)),
     ""
   )
-  people[order(names_and_logins, method = "radix")]
+  dir.create(dirname(path), showWarnings = FALSE, recursive = TRUE)
+  jsonlite::write_json(
+    people[order(names_and_logins, method = "radix")],
+    path,
+    auto_unbox = TRUE,
+    pretty = TRUE
+  )
 }
 
-# Write ----
-dir.create(dirname(output_path), showWarnings = FALSE, recursive = TRUE)
-jsonlite::write_json(
-  sort_by_name(reviewers),
-  output_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
+write_people(reviewers, reviewers_path)
+cli::cli_inform(
+  "{length(reviewers)} reviewers, {nrow(reviews)} reviews written to {.file {reviewers_path}}."
 )
-message(
-  length(reviewers),
-  " reviewers, ",
-  nrow(reviews),
-  " reviews written to ",
-  output_path
+write_people(guest_editors, guest_editors_path)
+cli::cli_inform(
+  "{length(guest_editors)} guest editors, {nrow(guest_submissions)} submissions written to {.file {guest_editors_path}}."
 )
-jsonlite::write_json(
-  sort_by_name(guest_editors),
-  guest_editors_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
-)
-message(
-  length(guest_editors),
-  " guest editors, ",
-  nrow(guest_submissions),
-  " submissions written to ",
-  guest_editors_path
-)
-jsonlite::write_json(
-  sort_by_name(authors),
-  authors_path,
-  auto_unbox = TRUE,
-  pretty = TRUE
-)
-message(
-  length(authors),
-  " authors, ",
-  nrow(authorships),
-  " packages written to ",
-  authors_path
+write_people(authors, authors_path)
+cli::cli_inform(
+  "{length(authors)} authors, {nrow(authorships)} packages written to {.file {authors_path}}."
 )
